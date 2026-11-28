@@ -100,555 +100,557 @@
  "5": "<code>praxis.Time</code>",
  "49":
  "<code>Apodictic.ActsInOrder {praxis : ActionFrame} {agent : praxis.Agent} {time : praxis.Time}\n  {stock : Stock praxis agent time} (allocation : Allocation stock) : Prop</code><span class=\"sep\"></span><code class=\"docstring\">**Acts in order of urgency** — nothing serviceable and more\nurgent is passed over for something less urgent, in what the agent\nACTUALLY does with the stock he holds.\n\nSay the agent serves an end. Say he prefers to it another end he\nbelieves the good can serve. Then he serves that end too. This is the\nactual-action twin of `ServedInOrder`. That claim is subjunctive: it\nis asserted of a plan over sub-stocks the agent may not hold. This one\nis asserted of one allocation of one stock at one time. The TEMPORAL\nreading of the law (`Apodictic.Temporal`) spends it in place of a\nstanding plan.\n\nSource: Rothbard, *MES*, ch. 1, §5.B, p. 24, in the passage that\nnarrates the acquisition of horses one by one: \"The first horse will\nfulfill the most urgent wants that a horse can serve; this follows\nfrom the universal fact that action uses scarce means to satisfy the\nmost urgent of the not yet satisfied wants\". Mises, *Human Action*,\nch. IV, §2, states the same agreement and gives its ground: \"Every\naction is always in perfect agreement with the scale of values or\nwants because these scales are nothing but an instrument for the\ninterpretation of a man's acting.\"\n\nStatus: our-reconstruction. The words are Rothbard's. The claim is\nnot quite his. Both authors deny that a value scale exists apart from\nthe action it is read from. Mises: \"The scale of value manifests\nitself only in real acting; it can be discerned only from the\nobservation of real acting. It is therefore impermissible to contrast\nit with real acting and to use it as a yardstick for the appraisal of\nreal actions\" (ch. V, §4). Rothbard: \"praxeology may deal with\nutilities only as deduced from the concrete actions of human beings\"\n(p. 882). On their account the sentence holds of every act by\ninterpretation. No act could contradict it. Here `PrefersEnd` is a\nranking kept distinct from the allocation. So the claim constrains the\nact. Take an act that serves a lesser end while passing over a\npreferred end he believes the good can serve. That act refutes it.\nOnly the ordering half of Rothbard's sentence is taken. Its \"scarce\nmeans\" half is not.\n\nDoes not say:\n\n1. Anything about sub-stocks the agent does not hold, or about any\n   other time. In particular, nothing about how this allocation\n   relates to one made at another time with a different stock. That\n   relation, if any, is a theorem's to state and pay for.\n2. That action reveals preference. This claim runs from the ranking to\n   the act. The bridge from an act to a preference\n   (`DemonstratedPreference`) is stated of trades only. Allocations\n   are not trades. A bridge that read the ranking off the act would\n   make this claim hold by construction. That is the authors' reading\n   above.\n3. That the ends a good can serve are comparable\n   (`Stock.ComparableServiceable`). Nor anything about the order\n   between two ends both served.\n4. That the scale at this time bears on the scale at any other\n   (constancy). Mises denies it: \"value judgments are not immutable\"\n   (ch. V, §4). The library does not assert it as a claim. As a\n   condition it appears once, for one pair of holdings in one trade\n   (`Trade.RankingHolds`). Where the temporal reading would need it,\n   the library instead builds a frame in which the ladder fails on the\n   later scale (`Apodictic.Model.later_judged_ladder_fails`).\n5. How much is served. Not that every unit is used. Not that as many\n   ends are served as the stock allows. An agent who serves nothing\n   satisfies it.\n6. Anything about ends the agent does not believe the good can serve.\n   Passing those over is a matter of belief, not of this claim. </code>",
- "482":
+ "483":
  "<code>Apodictic.Action.means {praxis : ActionFrame} (self : Action praxis) : praxis.Means</code><span class=\"sep\"></span><code class=\"docstring\">The means employed. </code>",
- "481":
+ "482":
  "<code>praxis.Believes self.agent self.time self.means self.chosen</code><span class=\"sep\"></span><code class=\"docstring\">The agent believes the means used will bring about the chosen\nend. </code>",
- "480":
+ "481":
  "<code>self.chosen ∉ self.forgone</code><span class=\"sep\"></span><code class=\"docstring\">The chosen end is not among the forgone. </code>",
+ "480":
+ "<code>Set.Nonempty.{u} {α : Type u} (s : Set α) : Prop</code><span class=\"sep\"></span><code class=\"docstring\">The property `s.Nonempty` expresses the fact that the set `s` is not empty. It should be used\nin theorem assumptions instead of `∃ x, x ∈ s` or `s ≠ ∅` as it gives access to a nice API thanks\nto the dot notation. </code>",
  "48":
  "<code>Not (a : Prop) : Prop</code><span class=\"sep\"></span><code class=\"docstring\">`Not p`, or `¬p`, is the negation of `p`. It is defined to be `p → False`,\nso if your goal is `¬p` you can use `intro h` to turn the goal into\n`h : p ⊢ False`, and if you have `hn : ¬p` and `h : p` then `hn h : False`\nand `(hn h).elim` will prove anything.\nFor more information: [Propositional Logic](https://lean-lang.org/theorem_proving_in_lean4/propositions_and_proofs.html#propositional-logic)\n\n\nConventions for notations in identifiers:\n\n * The recommended spelling of `¬` in identifiers is `not`.</code>",
- "479":
- "<code>Set.Nonempty.{u} {α : Type u} (s : Set α) : Prop</code><span class=\"sep\"></span><code class=\"docstring\">The property `s.Nonempty` expresses the fact that the set `s` is not empty. It should be used\nin theorem assumptions instead of `∃ x, x ∈ s` or `s ≠ ∅` as it gives access to a nice API thanks\nto the dot notation. </code>",
- "478": "<code>Action praxis</code>",
- "477":
+ "479": "<code>Action praxis</code>",
+ "478":
  "<code>self.forgone.Nonempty</code><span class=\"sep\"></span><code class=\"docstring\">Action is choice: something is always given up, if only doing\nnothing. </code>",
- "476":
+ "477":
  "<code>Set praxis.End</code><span class=\"sep\"></span><code class=\"docstring\">The ends given up by acting — the raw material of opportunity\ncost. Just a set: saying \"the next-best alternative\" would\npresuppose a ranking of the ends given up, and this definition uses\nnone. </code>",
- "475":
+ "476":
  "<code>praxis.Means</code><span class=\"sep\"></span><code class=\"docstring\">The means employed. </code>",
- "474":
+ "475":
  "<code>praxis.End</code><span class=\"sep\"></span><code class=\"docstring\">The end aimed at. </code>",
- "473":
+ "474":
  "<code>praxis.Time</code><span class=\"sep\"></span><code class=\"docstring\">When the action happens. </code>",
- "472":
+ "473":
  "<code>praxis.Agent</code><span class=\"sep\"></span><code class=\"docstring\">The acting person. </code>",
- "471":
+ "472":
  "<code>Apodictic.Action.mk {praxis : ActionFrame} (agent : praxis.Agent) (time : praxis.Time) (chosen : praxis.End)\n  (means : praxis.Means) (forgone : Set praxis.End) (forgone_nonempty : forgone.Nonempty)\n  (chosen_not_forgone : chosen ∉ forgone) (belief : praxis.Believes agent time means chosen) : Action praxis</code>",
- "470":
+ "471":
  "<code>∀ want ∈ self.served, want ∈ stock.serves</code><span class=\"sep\"></span><code class=\"docstring\">A unit is only ever put to an end the good is believed able to\nserve. </code>",
+ "470":
+ "<code>Finset praxis.End</code><span class=\"sep\"></span><code class=\"docstring\">The ends the agent serves with the units he holds. </code>",
  "47":
  "<code>Apodictic.ActionFrame.End (self : ActionFrame) : Type</code><span class=\"sep\"></span><code class=\"docstring\">Ends: states of affairs an agent may value. </code>",
  "469":
- "<code>Finset praxis.End</code><span class=\"sep\"></span><code class=\"docstring\">The ends the agent serves with the units he holds. </code>",
- "468":
  "<code>Apodictic.Allocation.mk {praxis : ActionFrame} {agent : praxis.Agent} {time : praxis.Time}\n  {stock : Stock praxis agent time} (served : Finset praxis.End)\n  (servesOnlyWhatItCan : ∀ want ∈ served, want ∈ stock.serves) : Allocation stock</code>",
- "467":
+ "468":
  "<code>∀ (subStock : Finset praxis.Means), ∀ want ∈ self.wouldServe subStock, want ∈ stock.serves</code><span class=\"sep\"></span><code class=\"docstring\">A unit is only ever put to an end the good is believed able to\nserve. </code>",
- "466":
+ "467":
  "<code>Finset praxis.Means → Finset praxis.End</code><span class=\"sep\"></span><code class=\"docstring\">The ends the agent would serve with exactly the units in\n`subStock`, and no others. </code>",
- "465":
+ "466":
  "<code>Apodictic.AllocationPlan.mk {praxis : ActionFrame} {agent : praxis.Agent} {time : praxis.Time}\n  {stock : Stock praxis agent time} (wouldServe : Finset praxis.Means → Finset praxis.End)\n  (servesOnlyWhatItCan : ∀ (subStock : Finset praxis.Means), ∀ want ∈ wouldServe subStock, want ∈ stock.serves) :\n  AllocationPlan stock</code>",
- "464":
+ "465":
  "<code>Iff (a b : Prop) : Prop</code><span class=\"sep\"></span><code class=\"docstring\">If and only if, or logical bi-implication. `a ↔ b` means that `a` implies `b` and vice versa.\nBy `propext`, this implies that `a` and `b` are equal and hence any expression involving `a`\nis equivalent to the corresponding expression with `b` instead.\n\n\nConventions for notations in identifiers:\n\n * The recommended spelling of `↔` in identifiers is `iff`.\n\n * The recommended spelling of `&lt;-&gt;` in identifiers is `iff` (prefer `↔` over `&lt;-&gt;`).</code>",
- "463":
+ "464":
  "<code>Apodictic.ActionFrame.Believes (self : ActionFrame) : self.Agent → self.Time → self.Means → self.End → Prop</code><span class=\"sep\"></span><code class=\"docstring\">`Believes agent time means want`: at that time, the agent\nbelieves that using those means helps bring about the end `want`.\nNothing links a means to an end here except what the agent\nbelieves. </code>",
- "462":
+ "463":
  "<code>∀ unit ∈ self.units, ∀ (want : praxis.End), praxis.Believes agent time unit want ↔ want ∈ self.serves</code><span class=\"sep\"></span><code class=\"docstring\">Every unit is believed to serve exactly the ends listed in\n`serves`. </code>",
- "461":
+ "462":
  "<code>Set praxis.End</code><span class=\"sep\"></span><code class=\"docstring\">The ends this good can serve, by the agent's lights. </code>",
- "460":
+ "461":
  "<code>Finset praxis.Means</code><span class=\"sep\"></span><code class=\"docstring\">The units of the good on hand. </code>",
+ "460":
+ "<code>Apodictic.Stock.mk {praxis : ActionFrame} {agent : praxis.Agent} {time : praxis.Time} (units : Finset praxis.Means)\n  (serves : Set praxis.End)\n  (unitsAlike : ∀ unit ∈ units, ∀ (want : praxis.End), praxis.Believes agent time unit want ↔ want ∈ serves) :\n  Stock praxis agent time</code>",
  "46":
  "<code>Set.{u} (α : Type u) : Type u</code><span class=\"sep\"></span><code class=\"docstring\">A set is a collection of elements of some type `α`.\n\nAlthough `Set` is defined as `α → Prop`, this is an implementation detail which should not be\nrelied on. Instead, `setOf` and membership of a set (`∈`) should be used to convert between sets\nand predicates.\n</code>",
- "459":
- "<code>Apodictic.Stock.mk {praxis : ActionFrame} {agent : praxis.Agent} {time : praxis.Time} (units : Finset praxis.Means)\n  (serves : Set praxis.End)\n  (unitsAlike : ∀ unit ∈ units, ∀ (want : praxis.End), praxis.Believes agent time unit want ↔ want ∈ serves) :\n  Stock praxis agent time</code>",
- "458": "<code>Set End</code>",
- "457": "<code>Agent → Time → Set End → Set End → Prop</code>",
- "456":
+ "459": "<code>Set End</code>",
+ "458": "<code>Agent → Time → Set End → Set End → Prop</code>",
+ "457":
  "<code>self.Agent → self.Time → Set self.End → Set self.End → Prop</code><span class=\"sep\"></span><code class=\"docstring\">`Prefers agent time X Y`: at that time, the agent values the\nbundle of ends `X` above the bundle `Y`. This is the ranking behind\nthe agent's choices. It is read as strict. But that reading is not\nbuilt in: NO properties are imposed on this relation here, strict or\notherwise. A theorem that needs one says so. Asymmetry, for one,\nenters as a claim the theorems that use it carry\n(`AsymmetricPreference`).\n\nThe ranking is kept apart from what the agent actually does. Three\nclaims tie the two. Two run from an act to the ranking.\n`DemonstratedPreference` is stated of a trade.\n`DemonstratedTimePreference` is stated of an act across dates. One\nruns the other way, from the ranking to what he does with a stock.\n`ActsInOrder` is stated of an actual allocation. Each is asserted of\nthe one trade, act or allocation a theorem is handed, never of every\nact. That follows a rule of method set out under *The other\nfindings*.\n\nThe relation ranges over SETS of ends rather than single ends. The\ntradition draws no line between an end and a composite of ends. An\nend is \"atomic\", a single end, only relative to an action: it is one\nthis action does not divide further. That is the same relativity as\nthe size of a unit of supply, which is whatever enters the action\nas one thing (*MES* p. 28; see `Stock`). So there is ONE ranking, over bundles at whatever grain the problem has. An\nend in the ordinary sense is a bundle with one member\n(`PrefersEnd`). Independence of uses (`IndependentUses`, under *The\nconditions*) is bundle preference breaking down into preference\nbetween ends. A preference between two bundles that differ in exactly\none end carries down to a preference between those two ends. A\nrelation\non single ends has no bundles to break down, so it could not state\nthat condition at all. Ranging over bundles is what lets independence\nof uses be a named hypothesis, instead of something the vocabulary\nquietly enforces.\n\nAudit note on shape: an assumption can hide in the shape of a\nstructure, which fields it has and their types, where no signature\nshows it. Here a bundle is a `Set`, so it carries no multiplicity and\nno order. That is noted here, not judged. </code>",
- "455": "<code>End</code>",
- "454": "<code>Means</code>",
- "453": "<code>Time</code>",
- "452": "<code>Agent</code>",
- "451": "<code>Agent → Time → Means → End → Prop</code>",
- "450":
+ "456": "<code>End</code>",
+ "455": "<code>Means</code>",
+ "454": "<code>Time</code>",
+ "453": "<code>Agent</code>",
+ "452": "<code>Agent → Time → Means → End → Prop</code>",
+ "451":
  "<code>self.Agent → self.Time → self.Means → self.End → Prop</code><span class=\"sep\"></span><code class=\"docstring\">`Believes agent time means want`: at that time, the agent\nbelieves that using those means helps bring about the end `want`.\nNothing links a means to an end here except what the agent\nbelieves. </code>",
+ "450":
+ "<code>Type</code><span class=\"sep\"></span><code class=\"docstring\">When action happens. It is explicit from the start. No order is\nassumed on it here. </code>",
  "45": "<code>Set praxis.End</code>",
  "449":
- "<code>Type</code><span class=\"sep\"></span><code class=\"docstring\">When action happens. It is explicit from the start. No order is\nassumed on it here. </code>",
- "448":
  "<code>Type</code><span class=\"sep\"></span><code class=\"docstring\">Means: scarce resources an agent may employ. </code>",
- "447":
+ "448":
  "<code>Type</code><span class=\"sep\"></span><code class=\"docstring\">Ends: states of affairs an agent may value. </code>",
- "446":
+ "447":
  "<code>Type</code><span class=\"sep\"></span><code class=\"docstring\">Acting persons. </code>",
- "445":
+ "446":
  "<code>Apodictic.ActionFrame.mk (Agent End Means Time : Type) (Believes : Agent → Time → Means → End → Prop)\n  (Prefers : Agent → Time → Set End → Set End → Prop) : ActionFrame</code>",
- "444":
+ "445":
  "<code>Apodictic.Model.horses_swapDominant (k : ℕ) : SwapDominant (Model.horsePlan k)</code><span class=\"sep\"></span><code class=\"docstring\">**The man's plan is swap-dominant.** This is the claim itself,\nproved of this frame and this plan. Serving the `n` most urgent wants\nbeats any one-swap alternative. That is because a want a horse can\nserve, but the plan would leave out, is less urgent than every want the\nplan would serve. It has a larger rank number. </code>",
- "443":
+ "444":
  "<code>Apodictic.Model.horses_homogeneous (k : ℕ) : (Model.horsePlan k).Homogeneous</code><span class=\"sep\"></span><code class=\"docstring\">**Interchangeability holds of the plan.** The plan takes a set of\nhorses. The ends it gives depend only on how many horses are in the\nset, never on which. </code>",
- "442":
+ "443":
  "<code>Apodictic.marginal_utility_chain {praxis : ActionFrame} [DecidableEq praxis.End] {agent : praxis.Agent}\n  {time : praxis.Time} {stock : Stock praxis agent time} (plan : AllocationPlan stock) (dominance : SwapDominant plan)\n  (independent : praxis.IndependentUses agent time) (small medium large : Finset praxis.Means)\n  (_firstStep : stock.OneMore small medium) (secondStep : stock.OneMore medium large) (addedFirst : praxis.End) :\n  addedFirst ∈ marginalEnds plan small medium →\n    ∀ addedSecond✝ ∈ marginalEnds plan medium large, praxis.PrefersEnd agent time addedFirst addedSecond✝</code><span class=\"sep\"></span><code class=\"docstring\">**The law of marginal utility, along a chain of named units.**\nTake three sub-stocks, `small` inside `medium` inside `large`. Each is\none unit more than the last (`stock.OneMore`). Every\nend the first step adds is preferred to every end the second step\nadds.\n\nNo interchangeability of units (`plan.Homogeneous`) is needed, because\nthe chain names which units are involved. The theorem is one\napplication of `urgency_principle`.\n\nTwo things go unused. The first is `_firstStep`. It is listed in the\nstatement and does no work at all. The underscore records that. Each\nhypothesis that does no work is recorded as a finding. This one shows\nthat the chain form needs nothing of how `small` stands to `medium`:\nnot that the first step adds one unit, nor even that `small` lies\ninside `medium`. The second is half of a hypothesis: that an end is\nmarginal at the first step, that is, among the ends that step adds\n(`marginalEnds plan small medium`). That has two halves. Only one is\nused: that the end is served at `medium`. That it is not served at `small` is not used. The\nproof records this by naming that half `_notNeeded`. That name is\ninside the proof, not in the statement.\n\nThe linter (`#lint only unusedArguments`) catches neither. The\nunderscore silences it on `_firstStep`. And it judges each hypothesis\nwhole, so it cannot see that half of one goes unused. </code>",
- "441":
+ "442":
  "<code>Apodictic.Model.Horses : ActionFrame</code><span class=\"sep\"></span><code class=\"docstring\">The frame: one man, one instant, horses for means, ranked wants\nfor ends, and every horse able to serve any want on the scale. </code>",
- "440": "<code>Model.Horses.End</code>",
+ "441": "<code>Model.Horses.End</code>",
+ "440": "<code>n + 1 &lt; k</code>",
  "44":
  "<code>∀ (X Y : Set praxis.End), praxis.Prefers agent time X Y → ¬praxis.Prefers agent time Y X</code><span class=\"sep\"></span><code class=\"docstring\">The asymmetry itself. </code>",
- "439": "<code>n + 1 &lt; k</code>",
- "438": "<code>n &lt; k</code>",
- "437":
+ "439": "<code>n &lt; k</code>",
+ "438":
  "<code>Apodictic.Model.horses_law_applies (k n : ℕ) (h : n &lt; k) (h' : n + 1 &lt; k) (addedFirst : Model.Horses.End) :\n  addedFirst ∈ marginalEnds (Model.horsePlan k) (Finset.range n) (Finset.range (n + 1)) →\n    ∀ addedSecond ∈ marginalEnds (Model.horsePlan k) (Finset.range (n + 1)) (Finset.range (n + 2)),\n      Model.Horses.PrefersEnd () () addedFirst addedSecond</code><span class=\"sep\"></span><code class=\"docstring\">**The law itself, applied to the horses.** Every hypothesis of\n`marginal_utility_chain` is met at this frame. The claim is swap\ndominance (`SwapDominant`), proved by `horses_swapDominant`. The\nconditions are that wants can be told apart, independence of uses\n(`horses_independent`) and the two one-horse steps\n(`horses_one_more`). Lean accepts this proof only because each\nhypothesis is supplied with a proof of it. So the claim and the\nconditions can all hold at once, and the law is not empty. That is the\nwhole argument that they are consistent. </code>",
- "436":
+ "437":
  "<code>Apodictic.Model.seabiscuit : Model.Horse</code><span class=\"sep\"></span><code class=\"docstring\">Seabiscuit — the horse Rothbard names as the sixth acquired, put\nto pleasure riding (*MES* p. 27). </code>",
- "435":
+ "436":
  "<code>Apodictic.Model.manOWar : Model.Horse</code><span class=\"sep\"></span><code class=\"docstring\">Man o' War — the horse Rothbard names as having arrived earlier,\nengaged in \"the more important duty (to him) of leading a wagon\"\n(*MES* p. 27). Which of the earlier horses he is makes no difference\nto anything claimed here. </code>",
- "434":
+ "435":
  "<code>Finset.erase.{u_1} {α : Type u_1} [DecidableEq α] (s : Finset α) (a : α) : Finset α</code><span class=\"sep\"></span><code class=\"docstring\">`erase s a` is the set `s - {a}`, that is, the elements of `s` which are\nnot equal to `a`. </code>",
- "433":
+ "434":
  "<code>Apodictic.Model.which_horse_does_not_matter :\n  (Model.horsePlan 6).wouldServe ((Finset.range 6).erase Model.manOWar) =\n    (Model.horsePlan 6).wouldServe ((Finset.range 6).erase Model.seabiscuit)</code><span class=\"sep\"></span><code class=\"docstring\">**Rothbard's own conclusion, p. 27.** It is the one he names two\nhorses to make. Man o' War was leading a wagon. Seabiscuit was out for\npleasure riding. After losing Man o' War, the man would serve exactly\nthe ends he would serve after losing Seabiscuit. In Rothbard's\ntelling, he simply moves Seabiscuit to the wagon. Which of the two\ngoes makes no difference to which end is given up.\n\nThis is what interchangeability amounts to: the proof is\ninterchangeability of units (`horses_homogeneous`) applied to the two\nsets of five horses left. It is also why the plan is encoded as it is.\nThe plan (`AllocationPlan`) takes a set of horses, not a number. It\ngives the ends he would serve with exactly those horses. So the two\nsets of five are two different inputs, and they could give different\nends. That any two sets of the same size give the same ends is a\nseparate named condition (`Homogeneous`), and it can fail\n(`unitsAlike_not_entail_homogeneous`). A plan that took only a number\nwould build Rothbard's point in, so that it could not fail. Rothbard's\npoint has to be statable before it can be true. </code>",
- "432":
+ "433":
  "<code>Finset.range (n : ℕ) : Finset ℕ</code><span class=\"sep\"></span><code class=\"docstring\">`range n` is the set of natural numbers less than `n`. </code>",
- "431":
+ "432":
  "<code>Apodictic.Model.horsePlan (k : ℕ) : AllocationPlan (Model.horseStock k)</code><span class=\"sep\"></span><code class=\"docstring\">The man's plan: with any `n` horses he serves the `n` most urgent\nwants — ranks `1` through `n`. Which horses they are does not enter,\nwhich is what makes the plan homogeneous below. </code>",
- "430":
+ "431":
  "<code>Apodictic.Model.pleasureRiding : Model.Want</code><span class=\"sep\"></span><code class=\"docstring\">The sixth-ranked end: pleasure riding. Rothbard names it as the\nleast urgent of the wants the six horses serve, and so as the one\ngiven up when a horse is lost (*MES* p. 25). </code>",
+ "430":
+ "<code>Apodictic.Model.loss_of_a_horse_ends_pleasure_riding :\n  Model.pleasureRiding ∈ marginalEnds (Model.horsePlan 6) (Finset.range 5) (Finset.range 6)</code><span class=\"sep\"></span><code class=\"docstring\">**Rothbard's own conclusion, p. 25.** With six horses the man\nwould serve the six most urgent wants. With five he would not serve\nthe sixth-ranked want. So the sixth-ranked want is one he gives up\nwhen a horse goes. In Rothbard's telling it is pleasure riding: \"the\nloss of a horse will cause him to give up pleasure riding\".\n\nHere it is a calculation about the plan, not a further assumption. </code>",
  "43":
  "<code>Apodictic.AsymmetricPreference.mk {praxis : ActionFrame} {agent : praxis.Agent} {time : praxis.Time}\n  (asym : ∀ (X Y : Set praxis.End), praxis.Prefers agent time X Y → ¬praxis.Prefers agent time Y X) :\n  AsymmetricPreference praxis agent time</code>",
  "429":
- "<code>Apodictic.Model.loss_of_a_horse_ends_pleasure_riding :\n  Model.pleasureRiding ∈ marginalEnds (Model.horsePlan 6) (Finset.range 5) (Finset.range 6)</code><span class=\"sep\"></span><code class=\"docstring\">**Rothbard's own conclusion, p. 25.** With six horses the man\nwould serve the six most urgent wants. With five he would not serve\nthe sixth-ranked want. So the sixth-ranked want is one he gives up\nwhen a horse goes. In Rothbard's telling it is pleasure riding: \"the\nloss of a horse will cause him to give up pleasure riding\".\n\nHere it is a calculation about the plan, not a further assumption. </code>",
- "428":
  "<code>Apodictic.Model.Want : Type</code><span class=\"sep\"></span><code class=\"docstring\">A want the horses can serve, named by its place on the man's value\nscale: rank 1 is the most urgent, and the lower the number the more\nurgent the want. There is no rank 0 — the scale starts at one, as\nRothbard's does. </code>",
- "427": "<code>Set Model.Want</code>",
- "426":
+ "428": "<code>Set Model.Want</code>",
+ "427":
  "<code>Apodictic.Model.rankPrefers (X Y : Set Model.Want) : Prop</code><span class=\"sep\"></span><code class=\"docstring\">Preference between bundles of wants. A bundle is a set of wants.\n`X` is preferred to `Y` exactly when two things hold. First, the two\nbundles differ by a single swap: `X` has one want `Y` lacks, `Y` has\none want `X` lacks, and otherwise they are the same. Second, the want\nonly `X` has is the more urgent of the two. Here more urgent just means\na smaller rank number. </code>",
- "425":
+ "426":
  "<code>Apodictic.Model.ChristmasClub.presentPlan : AllocationPlan Model.ChristmasClub.presentStock</code><span class=\"sep\"></span><code class=\"docstring\">What he would buy with cash at hand: the impulse, with any. </code>",
- "424":
+ "425":
  "<code>PromisePays Model.ChristmasClub.futurePlan promisedPlan\n  {Model.ChristmasClub.Good.promiseA, Model.ChristmasClub.Good.promiseB} money</code>",
- "423":
+ "424":
  "<code>Apodictic.Model.ChristmasClub.Good : Type</code><span class=\"sep\"></span><code class=\"docstring\">Two ounces now, two promises of an ounce at date 1, and two goods\nstanding for whole holdings in the deposit: the hoard (two ounces) and\nthe bond (the club's promise of two). </code>",
- "422": "<code>Finset Model.ChristmasClub.Good</code>",
- "421": "<code>Stock Model.ChristmasClub.frame.toActionFrame () 0</code>",
- "420":
+ "423": "<code>Finset Model.ChristmasClub.Good</code>",
+ "422": "<code>Stock Model.ChristmasClub.frame.toActionFrame () 0</code>",
+ "421":
  "<code>Apodictic.Model.ChristmasClub.outside_zero_rate {promised : Stock Model.ChristmasClub.frame.toActionFrame () 0}\n  (promisedPlan : AllocationPlan promised) (money : Finset Model.ChristmasClub.Good) (s l : ℕ × ℕ)\n  (pays :\n    PromisePays Model.ChristmasClub.futurePlan promisedPlan\n      {Model.ChristmasClub.Good.promiseA, Model.ChristmasClub.Good.promiseB} money) :\n  ¬BuysSameSatisfaction Model.ChristmasClub.presentPlan promisedPlan\n      {Model.ChristmasClub.Good.ounce, Model.ChristmasClub.Good.ounce'} money s l</code><span class=\"sep\"></span><code class=\"docstring\">**So the zero-rate theorem does not reach him.** Take any money the\nclub's promise pays in. `BuysSameSatisfaction`\nbetween his cash and that money fails. </code>",
+ "420":
+ "<code>Apodictic.Model.ChristmasClub.Good.ounce' : Model.ChristmasClub.Good</code>",
  "42":
  "<code>Apodictic.DemonstratedPreference {praxis : ActionFrame} (trade : Trade praxis) : Prop</code><span class=\"sep\"></span><code class=\"docstring\">**Demonstrated preference, in exchange** — the agent of a trade\nprefers the holding he chose to what refusing would have left him\nwith. He prefers it at the time of trading. The holding he chose is\nthe set of ends its goods serve, by his beliefs at that time.\n\nThis is the bridge from what an agent DOES to the ranking `Prefers`.\nThe vocabulary otherwise keeps the two apart. It is asserted of the\ntrade handed to a theorem, not of every trade.\n\nSource: Rothbard, *MES*, p. 307: \"Any action demonstrates choice based\non preference: preference for one alternative over others.\" p. 85, of\nexchange: \"both people make it because they expect that it will\nbenefit them; otherwise they would not have agreed to the exchange.\"\np. 260: \"We deduce the existence of a specific value scale on the\nbasis of the real act\". The doctrine is named \"demonstrated\npreference\" at p. 882, n. 8, citing Rothbard, *Toward a Reconstruction\nof Utility and Welfare Economics* (1956), pp. 224 ff.\n\nStatus: explicit-in-tradition as doctrine; our-reconstruction as a\nclaim. For Rothbard the scale is DEDUCED from the act (p. 260). So the\nsentence cannot fail: it defines what the scale says. Here `Prefers`\nexists apart from the act. So the claim constrains it. A trade made\nagainst the agent's own ranking at that moment refutes it. A slip can\nbe such a trade. So can a compulsion he would disown.\n\nDoes not say:\n\n1. That the agent is better off afterwards. The comparison is made\n   with his beliefs and his scale AT THE TRADE. It does not touch what\n   the holding does for him later, or how he ranks it later\n   (`Trade.BeliefsHold`, `Trade.RankingHolds`).\n2. Anything about the two goods alone. It ranks whole holdings. The\n   descent to \"Y over X\" is a theorem's to pay for\n   (`Trade.SeparableFromRest`, `Trade.KeptServesOtherEnds`).\n3. That the trade was voluntary. Under a threat the claim still holds:\n   the victim prefers handing over to what refusing would cost. It\n   then demonstrates nothing about the goods. `Trade.Voluntary` is what\n   makes `refusal` the old holding.\n4. Anything about other acts, other agents, or other times. It does\n   not say that every act demonstrates preference. </code>",
  "419":
- "<code>Apodictic.Model.ChristmasClub.Good.ounce' : Model.ChristmasClub.Good</code>",
- "418":
  "<code>Apodictic.Model.ChristmasClub.Good.ounce : Model.ChristmasClub.Good</code>",
- "417":
+ "418":
  "<code>Apodictic.Model.ChristmasClub.Good.promiseB : Model.ChristmasClub.Good</code>",
- "416":
+ "417":
  "<code>Apodictic.Model.ChristmasClub.Good.promiseA : Model.ChristmasClub.Good</code>",
- "415":
+ "416":
  "<code>Apodictic.Model.ChristmasClub.deposit : Trade Model.ChristmasClub.frame.toActionFrame</code><span class=\"sep\"></span><code class=\"docstring\">The deposit: he gives the hoard, gets the bond, keeps nothing else;\nrefusing would have left him the cash, spent on the impulse. </code>",
- "414":
+ "415":
  "<code>Apodictic.Model.ChristmasClub.futurePlan : AllocationPlan Model.ChristmasClub.futureStock</code><span class=\"sep\"></span><code class=\"docstring\">What he would buy with promises: by count only. </code>",
- "413":
+ "414":
  "<code>Apodictic.Model.ChristmasClub.frame : MoneyFrame</code><span class=\"sep\"></span><code class=\"docstring\">The frame. </code>",
- "412":
+ "413":
  "<code>Apodictic.Model.ChristmasClub.zero_rate_with_every_claim :\n  TimePreference Model.ChristmasClub.frame.toDatedFrame () 0 ∧\n    AsymmetricPreference Model.ChristmasClub.frame.toActionFrame () 0 ∧\n      MoreMoneyPreferredWhenSpent Model.ChristmasClub.futurePlan 1 ∧\n        DemonstratedPreference Model.ChristmasClub.deposit ∧\n          Model.ChristmasClub.deposit.Voluntary ∧\n            {Model.ChristmasClub.Good.promiseA, Model.ChristmasClub.Good.promiseB}.card =\n              {Model.ChristmasClub.Good.ounce, Model.ChristmasClub.Good.ounce'}.card</code><span class=\"sep\"></span><code class=\"docstring\">**A zero rate, struck voluntarily, with every claim holding.** Two\nounces lent, a promise of two got. </code>",
- "411": "<code>Apodictic.Model.Loan.Good.promiseB : Model.Loan.Good</code>",
- "410": "<code>Apodictic.Model.Loan.Good.promiseA : Model.Loan.Good</code>",
+ "412": "<code>Apodictic.Model.Loan.Good.promiseB : Model.Loan.Good</code>",
+ "411": "<code>Apodictic.Model.Loan.Good.promiseA : Model.Loan.Good</code>",
+ "410": "<code>Apodictic.Model.Loan.Good.ounce : Model.Loan.Good</code>",
  "41":
  "<code>Apodictic.PureInterest.buysMore_of_unrestricted {praxis : MoneyFrame} {agent : praxis.Agent} {now : praxis.Time}\n  {stock : Stock praxis.toActionFrame agent now} (plan : AllocationPlan stock)\n  (rule : PureInterest.MoreMoneyPreferredUnrestricted plan)\n  (asymmetric : AsymmetricPreference praxis.toActionFrame agent now) (promise : Finset praxis.Means)\n  (promiseIn : promise ⊆ stock.units) (isMoney : ∀ unit ∈ promise, praxis.Money unit)\n  (free : FreeToHoldWithin promise) : BuysMoreThanItsParts plan promise</code><span class=\"sep\"></span><code class=\"docstring\">**The unrestricted rule says money never satiates.** With\nasymmetry, it gives `BuysMoreThanItsParts` of every free sum of money.\nSuppose a strict part bought what the whole buys. Then the rule would\nhave the agent prefer one bundle to itself. Asymmetry forbids that. So\nthe rule as stated asserts, unseen, that every extra unit of free money\nbuys something more. The library's claim ranks only purchases that\ndiffer. The theorems that need non-satiation carry it as a\ncondition. </code>",
- "409": "<code>Apodictic.Model.Loan.Good.ounce : Model.Loan.Good</code>",
- "408":
+ "409":
  "<code>Apodictic.Model.Loan.struck_rate_positive_applies :\n  {Model.Loan.Good.ounce}.card &lt; {Model.Loan.Good.promiseA, Model.Loan.Good.promiseB}.card</code><span class=\"sep\"></span><code class=\"docstring\">**Non-vacuity: every rate struck is positive, applied.** The lender\nlends one ounce and is repaid two. Every claim of S5 holds. So does\nevery condition. The money promised is taken to be the promises' own\nstock. So the theorem's assumptions can all hold at once. </code>",
- "407":
+ "408":
  "<code>LT.lt.{u} {α : Type u} [self : LT α] : α → α → Prop</code><span class=\"sep\"></span><code class=\"docstring\">The less-than relation: `x &lt; y` \n\nConventions for notations in identifiers:\n\n * The recommended spelling of `&lt;` in identifiers is `lt`.</code>",
- "406": "<code>exchange.first.AfterCountsAsPlanned futurePlan repaid</code>",
- "405": "<code>exchange.first.BeforeCountsAsPlanned presentPlan sum</code>",
- "404":
+ "407": "<code>exchange.first.AfterCountsAsPlanned futurePlan repaid</code>",
+ "406": "<code>exchange.first.BeforeCountsAsPlanned presentPlan sum</code>",
+ "405":
  "<code>AsymmetricPreference praxis.toActionFrame exchange.first.agent exchange.first.time</code>",
- "403":
+ "404":
  "<code>praxis.TransitiveOn exchange.first.agent exchange.first.time ↑(presentPlan.wouldServe sum)\n  ↑(futurePlan.wouldServe promise) ↑(futurePlan.wouldServe repaid)</code>",
- "402":
+ "403":
  "<code>TimePreference praxis.toDatedFrame exchange.first.agent exchange.first.time</code>",
- "401":
+ "402":
  "<code>Stock praxis.toActionFrame exchange.first.agent exchange.first.time</code>",
- "400": "<code>Exchange praxis.toActionFrame</code>",
+ "401": "<code>Exchange praxis.toActionFrame</code>",
+ "400":
+ "<code>Apodictic.Trade.BeforeCountsAsPlanned {praxis : MoneyFrame} (trade : Trade praxis.toActionFrame)\n  {present : Stock praxis.toActionFrame trade.agent trade.time} (presentPlan : AllocationPlan present)\n  (sum : Finset praxis.Means) : Prop</code><span class=\"sep\"></span><code class=\"docstring\">**The holding before counts as planned** — a condition on one\ntrade. Before the loan, the lender holds some goods. The library counts\na holding by every end its goods are believed able to serve\n(`ActionFrame.ServedBy`). Here that count must equal what his plan\nsays the present sum would buy.\n\nIt fails where his other goods add ends of their own. It also fails\nwhere the sum's own units could serve more ends than the plan has them\nbuy. An ounce could buy something now or be kept for later. The\nlibrary's count credits it with both. The plan credits it with the one\nit would buy. </code>",
  "40":
  "<code>Apodictic.PureInterest.struck_rate_positive {praxis : MoneyFrame} (exchange : Exchange praxis.toActionFrame)\n  {present future promised : Stock praxis.toActionFrame exchange.first.agent exchange.first.time}\n  (presentPlan : AllocationPlan present) (futurePlan : AllocationPlan future) (promisedPlan : AllocationPlan promised)\n  (sum promise money repaid : Finset praxis.Means) (soon late : praxis.End) (spend : praxis.Time)\n  (timePreference : TimePreference praxis.toDatedFrame exchange.first.agent exchange.first.time)\n  (buysSame : BuysSameSatisfaction presentPlan promisedPlan sum money soon late)\n  (pays : PromisePays futurePlan promisedPlan promise money) (sooner : SpentSooner soon late)\n  (count : SameCount sum promise) (promiseIn : promise ⊆ future.units) (repaidIn : repaid ⊆ future.units)\n  (homogeneous : futurePlan.Homogeneous) (moreMoney : MoreMoneyPreferredWhenSpent futurePlan spend)\n  (alike : RankedAlikeNowOf futurePlan spend promise repaid) (buysMore : BuysMoreThanItsParts futurePlan promise)\n  (isMoney : ∀ unit ∈ promise, praxis.Money unit) (free : FreeToHoldWithin promise)\n  (chain :\n    praxis.TransitiveOn exchange.first.agent exchange.first.time ↑(presentPlan.wouldServe sum)\n      ↑(futurePlan.wouldServe promise) ↑(futurePlan.wouldServe repaid))\n  (asymmetric : AsymmetricPreference praxis.toActionFrame exchange.first.agent exchange.first.time)\n  (voluntary : exchange.first.Voluntary) (before : exchange.first.BeforeCountsAsPlanned presentPlan sum)\n  (after : exchange.first.AfterCountsAsPlanned futurePlan repaid)\n  (demonstrated : DemonstratedPreference exchange.first) : sum.card &lt; repaid.card</code><span class=\"sep\"></span><code class=\"docstring\">**Every rate struck is positive** (S5). Take an exchange of present\nmoney for a promise of future money. It is voluntary on the lender's\nside (`Trade.Voluntary`). It demonstrates his preference\n(`DemonstratedPreference`). Then the repaid sum is larger\nthan the sum lent.\n\nIt is bilateral in form and one-sided in content. Only the lender's\ntrade (`exchange.first`) is used. Nothing about the borrower is used.\nThere is no market, no aggregation, no equilibrium. `Voluntary` makes\nthe lender's alternative the holding he had. Whatever set the price\ndoes not enter. </code>",
  "4":
  "<code>Apodictic.ActionFrame.Agent (self : ActionFrame) : Type</code><span class=\"sep\"></span><code class=\"docstring\">Acting persons. </code>",
  "399":
- "<code>Apodictic.Trade.BeforeCountsAsPlanned {praxis : MoneyFrame} (trade : Trade praxis.toActionFrame)\n  {present : Stock praxis.toActionFrame trade.agent trade.time} (presentPlan : AllocationPlan present)\n  (sum : Finset praxis.Means) : Prop</code><span class=\"sep\"></span><code class=\"docstring\">**The holding before counts as planned** — a condition on one\ntrade. Before the loan, the lender holds some goods. The library counts\na holding by every end its goods are believed able to serve\n(`ActionFrame.ServedBy`). Here that count must equal what his plan\nsays the present sum would buy.\n\nIt fails where his other goods add ends of their own. It also fails\nwhere the sum's own units could serve more ends than the plan has them\nbuy. An ounce could buy something now or be kept for later. The\nlibrary's count credits it with both. The plan credits it with the one\nit would buy. </code>",
- "398":
  "<code>praxis.TransitiveOn trade.agent trade.time ↑(presentPlan.wouldServe sum) ↑(futurePlan.wouldServe promise)\n  ↑(futurePlan.wouldServe repaid)</code>",
- "397": "<code>RankedAlikeNowOf futurePlan spend promise repaid</code>",
- "396": "<code>repaid.card ≤ sum.card</code>",
- "395":
+ "398": "<code>RankedAlikeNowOf futurePlan spend promise repaid</code>",
+ "397": "<code>repaid.card ≤ sum.card</code>",
+ "396":
  "<code>praxis.TransitiveOn agent now ↑(presentPlan.wouldServe sum) ↑(futurePlan.wouldServe promise)\n  ↑(futurePlan.wouldServe lesser)</code>",
- "394": "<code>BuysMoreThanItsParts futurePlan promise</code>",
- "393": "<code>RankedAlikeNowOf futurePlan spend promise lesser</code>",
- "392": "<code>MoreMoneyPreferredWhenSpent futurePlan spend</code>",
- "391":
+ "395": "<code>BuysMoreThanItsParts futurePlan promise</code>",
+ "394": "<code>RankedAlikeNowOf futurePlan spend promise lesser</code>",
+ "393": "<code>MoreMoneyPreferredWhenSpent futurePlan spend</code>",
+ "392":
  "<code>LE.le.{u} {α : Type u} [self : LE α] : α → α → Prop</code><span class=\"sep\"></span><code class=\"docstring\">The less-equal relation: `x ≤ y` \n\nConventions for notations in identifiers:\n\n * The recommended spelling of `≤` in identifiers is `le`.</code>",
- "390": "<code>lesser.card ≤ promise.card</code>",
+ "391": "<code>lesser.card ≤ promise.card</code>",
+ "390": "<code>lesser ⊆ future.units</code>",
  "39":
  "<code>Apodictic.PureInterest.no_loan_at_nonpositive_rate {praxis : MoneyFrame} (trade : Trade praxis.toActionFrame)\n  {present future promised : Stock praxis.toActionFrame trade.agent trade.time} (presentPlan : AllocationPlan present)\n  (futurePlan : AllocationPlan future) (promisedPlan : AllocationPlan promised)\n  (sum promise money repaid : Finset praxis.Means) (soon late : praxis.End) (spend : praxis.Time)\n  (timePreference : TimePreference praxis.toDatedFrame trade.agent trade.time)\n  (buysSame : BuysSameSatisfaction presentPlan promisedPlan sum money soon late)\n  (pays : PromisePays futurePlan promisedPlan promise money) (sooner : SpentSooner soon late)\n  (count : SameCount sum promise) (promiseIn : promise ⊆ future.units) (repaidIn : repaid ⊆ future.units)\n  (nonPositive : repaid.card ≤ sum.card) (homogeneous : futurePlan.Homogeneous)\n  (moreMoney : MoreMoneyPreferredWhenSpent futurePlan spend) (alike : RankedAlikeNowOf futurePlan spend promise repaid)\n  (buysMore : BuysMoreThanItsParts futurePlan promise) (isMoney : ∀ unit ∈ promise, praxis.Money unit)\n  (free : FreeToHoldWithin promise)\n  (chain :\n    praxis.TransitiveOn trade.agent trade.time ↑(presentPlan.wouldServe sum) ↑(futurePlan.wouldServe promise)\n      ↑(futurePlan.wouldServe repaid))\n  (asymmetric : AsymmetricPreference praxis.toActionFrame trade.agent trade.time)\n  (refusal : trade.RefusalKeepsSum presentPlan sum) (after : trade.AfterCountsAsPlanned futurePlan repaid) :\n  ¬DemonstratedPreference trade</code><span class=\"sep\"></span><code class=\"docstring\">**At a rate not above zero, he does not lend** (S4; *MES* p. 386:\n\"at some minimum rate of interest the man will not save at all\"; \"A man\ncould not prefer 10 ounces or even less of future money to 10 ounces of\npresent money\").\n\nA lender gives `sum` now. He gets a promise of `repaid`. Suppose `repaid` is no larger than the sum lent. Then the\nloan demonstrates no preference. If `DemonstratedPreference` held of\nit, the lender would prefer the repayment to the kept sum. S3 with\nasymmetry forbids that.\n\nSo it is stated as: demonstrated preference (`DemonstratedPreference`)\ndoes not hold of the loan. That claim is the bridge from an act to a\npreference. The library has no other way to say a trade was made. It\nsays so only by asserting the bridge of the trade. </code>",
- "389": "<code>lesser ⊆ future.units</code>",
- "388": "<code>Apodictic.Model.Impulse.Good.ounce : Model.Impulse.Good</code>",
- "387":
+ "389": "<code>Apodictic.Model.Impulse.Good.ounce : Model.Impulse.Good</code>",
+ "388":
  "<code>Apodictic.Model.Impulse.not_rankedAlikeNow : ¬RankedAlikeNowOf Model.Impulse.plan 1 {Model.Impulse.Good.ounce} ∅</code><span class=\"sep\"></span><code class=\"docstring\">**He is not ranked alike now**, for his ounce against no cash. </code>",
- "386":
+ "387":
  "<code>Apodictic.Model.Impulse.plan : AllocationPlan Model.Impulse.cash</code><span class=\"sep\"></span><code class=\"docstring\">What he would buy with cash: the impulse, with any. </code>",
- "385":
+ "386":
  "<code>Apodictic.Model.Impulse.now_reading_fails : ¬PureInterest.MoreMoneyPreferredNow Model.Impulse.plan</code><span class=\"sep\"></span><code class=\"docstring\">**The undated reading of the claim is false of him**, though the\ndated claim holds and asymmetry holds at every date. </code>",
- "384":
+ "385":
  "<code>Apodictic.PureInterest.MoreMoneyPreferredNow {praxis : MoneyFrame} {agent : praxis.Agent} {now : praxis.Time}\n  {stock : Stock praxis.toActionFrame agent now} (plan : AllocationPlan stock) : Prop</code><span class=\"sep\"></span><code class=\"docstring\">\"More money is preferred\", restricted to sums whose purchases\ndiffer. It is ranked at `now`, not at the date the sums would be spent.\nREJECTED as the library's claim. A man whose valuations change between\nnow and the spending refutes it. The dated claim still holds of him\n(`Apodictic.Model.Impulse.now_reading_fails`). </code>",
- "383": "<code>FreeToHoldWithin promise</code>",
- "382": "<code>∀ unit ∈ promise, praxis.Money unit</code>",
- "381": "<code>promise ⊆ stock.units</code>",
- "380": "<code>AsymmetricPreference praxis.toActionFrame agent now</code>",
+ "384": "<code>FreeToHoldWithin promise</code>",
+ "383": "<code>∀ unit ∈ promise, praxis.Money unit</code>",
+ "382": "<code>promise ⊆ stock.units</code>",
+ "381": "<code>AsymmetricPreference praxis.toActionFrame agent now</code>",
+ "380": "<code>PureInterest.MoreMoneyPreferredUnrestricted plan</code>",
  "38":
  "<code>Apodictic.PureInterest.no_loan_at_zero_rate {praxis : MoneyFrame} (trade : Trade praxis.toActionFrame)\n  {present future promised : Stock praxis.toActionFrame trade.agent trade.time} (presentPlan : AllocationPlan present)\n  (futurePlan : AllocationPlan future) (promisedPlan : AllocationPlan promised)\n  (sum promise money repaid : Finset praxis.Means) (soon late : praxis.End)\n  (timePreference : TimePreference praxis.toDatedFrame trade.agent trade.time)\n  (buysSame : BuysSameSatisfaction presentPlan promisedPlan sum money soon late)\n  (pays : PromisePays futurePlan promisedPlan promise money) (sooner : SpentSooner soon late)\n  (count : SameCount sum promise) (promiseIn : promise ⊆ future.units) (repaidIn : repaid ⊆ future.units)\n  (zero : repaid.card = sum.card) (homogeneous : futurePlan.Homogeneous)\n  (asymmetric : AsymmetricPreference praxis.toActionFrame trade.agent trade.time)\n  (refusal : trade.RefusalKeepsSum presentPlan sum) (after : trade.AfterCountsAsPlanned futurePlan repaid) :\n  ¬DemonstratedPreference trade</code><span class=\"sep\"></span><code class=\"docstring\">**At a rate of exactly zero, he does not lend** — a loan that repays\nexactly the sum lent demonstrates no preference. It does not use \"more\nmoney is preferred\" (`MoreMoneyPreferredWhenSpent`). It uses no\ncondition on satiation (`BuysMoreThanItsParts`). It uses none on\nvaluations at the spending (`RankedAlikeNowOf`). Two claims carry it:\ntime preference (`TimePreference`) and asymmetry\n(`AsymmetricPreference`). The conditions are:\n\n- the same satisfaction bought (`BuysSameSatisfaction`);\n- a promise that pays (`PromisePays`);\n- the present sum spent sooner (`SpentSooner`);\n- the promise's count (`SameCount`);\n- interchangeable units (`AllocationPlan.Homogeneous`);\n- the two conditions on the trade (`Trade.RefusalKeepsSum`,\n  `Trade.AfterCountsAsPlanned`). </code>",
- "379": "<code>PureInterest.MoreMoneyPreferredUnrestricted plan</code>",
- "378":
+ "379":
  "<code>Apodictic.PureInterest.MoreMoneyPreferredUnrestricted {praxis : MoneyFrame} {agent : praxis.Agent} {now : praxis.Time}\n  {stock : Stock praxis.toActionFrame agent now} (plan : AllocationPlan stock) : Prop</code><span class=\"sep\"></span><code class=\"docstring\">\"More money is preferred\", as Rothbard's general rule states it\n(*MES* p. 379: \"more of a good will have greater utility than less of\nit\"). It is cut to money free to hold. Take two sums of money, one part\nof the other. The larger is preferred at `now`, whatever each would\nbuy. REJECTED as the library's claim. It is stated so the rejection is\nchecked (`buysMore_of_unrestricted`). </code>",
- "377":
+ "378":
  "<code>Apodictic.Trade.AfterCountsAsPlanned {praxis : MoneyFrame} (trade : Trade praxis.toActionFrame)\n  {future : Stock praxis.toActionFrame trade.agent trade.time} (futurePlan : AllocationPlan future)\n  (repaid : Finset praxis.Means) : Prop</code><span class=\"sep\"></span><code class=\"docstring\">**The holding after counts as planned** — a condition on one\ntrade. After the loan, the lender holds some goods. They count for what\nhis plan says the repaid sum would buy, and nothing else. </code>",
- "376": "<code>trade.AfterCountsAsPlanned futurePlan repaid</code>",
- "375":
+ "377": "<code>trade.AfterCountsAsPlanned futurePlan repaid</code>",
+ "376":
  "<code>Apodictic.Trade.RefusalKeepsSum {praxis : MoneyFrame} (trade : Trade praxis.toActionFrame)\n  {present : Stock praxis.toActionFrame trade.agent trade.time} (presentPlan : AllocationPlan present)\n  (sum : Finset praxis.Means) : Prop</code><span class=\"sep\"></span><code class=\"docstring\">**Refusing keeps the sum** — a condition on one trade. The refusal\nis supplied case by case. Had the lender refused, he would have been\nleft with what the present sum would buy, at full value. This is\nRothbard's reading of a loan's alternative.\n\nTwo Austrian writers, Hülsmann and Deist, describe lenders for whom it\nfails. For them the kept sum would buy less than the plan for it, or\nsomething else. </code>",
- "374": "<code>trade.RefusalKeepsSum presentPlan sum</code>",
- "373":
+ "375": "<code>trade.RefusalKeepsSum presentPlan sum</code>",
+ "374":
  "<code>AsymmetricPreference praxis.toActionFrame trade.agent trade.time</code>",
- "372": "<code>futurePlan.Homogeneous</code>",
- "371": "<code>repaid.card = sum.card</code>",
- "370": "<code>repaid ⊆ future.units</code>",
+ "373": "<code>futurePlan.Homogeneous</code>",
+ "372": "<code>repaid.card = sum.card</code>",
+ "371": "<code>repaid ⊆ future.units</code>",
+ "370": "<code>promise ⊆ future.units</code>",
  "37":
  "<code>Apodictic.AsymmetricPreference (praxis : ActionFrame) (agent : praxis.Agent) (time : praxis.Time) : Prop</code><span class=\"sep\"></span><code class=\"docstring\">**Asymmetry of preference** — if one bundle is preferred to\nanother, the other is not preferred to the first.\n\nThis is the \"strict\" reading of `Prefers`.\n`Apodictic.Contrast.rothbard_entails_servedInOrder` argues by\ncontradiction from a preference running both ways. Without asymmetry\nthere is no contradiction to draw. `Apodictic.no_rival_swap_dominant`\nspends it the same way. So do the loan theorems\n`Apodictic.PureInterest.no_loan_at_zero_rate` and\n`Apodictic.PureInterest.no_loan_at_nonpositive_rate`.\n`Apodictic.PureInterest.struck_rate_positive` uses it only by passing\nit to `Apodictic.PureInterest.no_loan_at_nonpositive_rate`, which its\nproof applies. `Apodictic.PureInterest.buysMore_of_unrestricted` uses\nit to rule out a bundle preferred to itself.\n\nSource: Mises, *Human Action*, ch. II, §2: \"The idea that A could at\nthe same time be non-A or that to prefer A to B could at the same time\nbe to prefer B to A is simply inconceivable and absurd to a human\nmind.\" Rothbard's value scales are built from acts of choice, and one\nact cannot demonstrate a preference in both directions. But that is an\nargument from the bridge (demonstrated preference), not a statement of\nhis. And the bridge as stated here (`DemonstratedPreference`, of one\ntrade) yields a preference in one direction only. Nozick's\nreconstruction (1977) treats it explicitly. That is a critic's\nformalization, not the tradition's own words.\n\nStatus: explicit-in-tradition. Mises states it as a law of thought, of\npreference at one time.\n\nDoes not say: not transitivity. Not totality. Not comparability of\nany particular pair. It is asserted of one agent at one time. It is\nasserted of the bundle-level relation. The end-level case follows from\nit, since `PrefersEnd` is `Prefers` on singletons. </code>",
- "369": "<code>promise ⊆ future.units</code>",
- "368": "<code>SameCount sum promise</code>",
- "367":
+ "369": "<code>SameCount sum promise</code>",
+ "368":
  "<code>TimePreference praxis.toDatedFrame trade.agent trade.time</code>",
- "366": "<code>Stock praxis.toActionFrame trade.agent trade.time</code>",
- "365":
+ "367": "<code>Stock praxis.toActionFrame trade.agent trade.time</code>",
+ "366":
  "<code>Apodictic.Model.CertaintySplit.merged_fails_in_both (s l : ℕ × ℕ) :\n  ¬BuysSameSatisfaction Model.CertaintySplit.doubtCash Model.CertaintySplit.doubtPromise\n        {Model.CertaintySplit.Good.cash} {Model.CertaintySplit.Good.promise} s l ∧\n    ¬BuysSameSatisfaction Model.CertaintySplit.inflationCash Model.CertaintySplit.inflationPromise\n        {Model.CertaintySplit.Good.cash} {Model.CertaintySplit.Good.promise} s l</code><span class=\"sep\"></span><code class=\"docstring\">**The merged condition fails in both cases alike.** The merged\ncondition is `BuysSameSatisfaction`, asserted\nbetween the cash and the promise itself, not the money promised. It\nfails under default risk. It fails under inflation. The promise counts\nfor the same in both, so its failure cannot say which happened. </code>",
- "364":
+ "365":
  "<code>Apodictic.Model.CertaintySplit.inflationCash :\n  AllocationPlan\n    (Model.CertaintySplit.stock Model.CertaintySplit.worse Model.CertaintySplit.worse Model.CertaintySplit.Good.cash\n      Model.CertaintySplit.soon ⋯)</code>",
- "363":
+ "364":
  "<code>Apodictic.Model.CertaintySplit.inflationPromised :\n  AllocationPlan\n    (Model.CertaintySplit.stock Model.CertaintySplit.worse Model.CertaintySplit.worse Model.CertaintySplit.Good.promised\n      Model.CertaintySplit.worse ⋯)</code>",
- "362":
+ "363":
  "<code>Apodictic.Model.CertaintySplit.inflationPromise :\n  AllocationPlan\n    (Model.CertaintySplit.stock Model.CertaintySplit.worse Model.CertaintySplit.worse Model.CertaintySplit.Good.promise\n      Model.CertaintySplit.worse ⋯)</code>",
- "361":
+ "362":
  "<code>Prod.{u, v} (α : Type u) (β : Type v) : Type (max u v)</code><span class=\"sep\"></span><code class=\"docstring\">The product type, usually written `α × β`. Product types are also called pair or tuple types.\nElements of this type are pairs in which the first element is an `α` and the second element is a\n`β`.\n\nProducts nest to the right, so `(x, y, z) : α × β × γ` is equivalent to `(x, (y, z)) : α × (β × γ)`.\n\n\nConventions for notations in identifiers:\n\n * The recommended spelling of `×` in identifiers is `Prod`.</code>",
- "360": "<code>ℕ × ℕ</code>",
+ "361": "<code>ℕ × ℕ</code>",
+ "360":
+ "<code>Apodictic.Model.CertaintySplit.inflation_pays_but_not_same (s l : ℕ × ℕ) :\n  PromisePays Model.CertaintySplit.inflationPromise Model.CertaintySplit.inflationPromised\n      {Model.CertaintySplit.Good.promise} {Model.CertaintySplit.Good.promised} ∧\n    ¬BuysSameSatisfaction Model.CertaintySplit.inflationCash Model.CertaintySplit.inflationPromised\n        {Model.CertaintySplit.Good.cash} {Model.CertaintySplit.Good.promised} s l</code><span class=\"sep\"></span><code class=\"docstring\">**Inflation: the promise pays, the sums do not buy the same satisfaction.** </code>",
  "36":
  "<code>Membership.mem.{u, v} {α : outParam (Type u)} {γ : Type v} [self : Membership α γ] : γ → α → Prop</code><span class=\"sep\"></span><code class=\"docstring\">The membership relation `a ∈ s : Prop` where `a : α`, `s : γ`. \n\nConventions for notations in identifiers:\n\n * The recommended spelling of `∈` in identifiers is `mem`.</code>",
  "359":
- "<code>Apodictic.Model.CertaintySplit.inflation_pays_but_not_same (s l : ℕ × ℕ) :\n  PromisePays Model.CertaintySplit.inflationPromise Model.CertaintySplit.inflationPromised\n      {Model.CertaintySplit.Good.promise} {Model.CertaintySplit.Good.promised} ∧\n    ¬BuysSameSatisfaction Model.CertaintySplit.inflationCash Model.CertaintySplit.inflationPromised\n        {Model.CertaintySplit.Good.cash} {Model.CertaintySplit.Good.promised} s l</code><span class=\"sep\"></span><code class=\"docstring\">**Inflation: the promise pays, the sums do not buy the same satisfaction.** </code>",
- "358":
  "<code>Apodictic.Model.CertaintySplit.Good.promise : Model.CertaintySplit.Good</code>",
- "357":
+ "358":
  "<code>Apodictic.Model.CertaintySplit.doubtPromise :\n  AllocationPlan\n    (Model.CertaintySplit.stock Model.CertaintySplit.worse Model.CertaintySplit.late Model.CertaintySplit.Good.promise\n      Model.CertaintySplit.worse ⋯)</code>",
- "356":
+ "357":
  "<code>Apodictic.Model.CertaintySplit.late : ℕ × ℕ</code><span class=\"sep\"></span><code class=\"docstring\">An ounce's worth at date 1: the same satisfaction, later. </code>",
- "355":
+ "356":
  "<code>Apodictic.Model.CertaintySplit.soon : ℕ × ℕ</code><span class=\"sep\"></span><code class=\"docstring\">An ounce's worth now. </code>",
- "354":
+ "355":
  "<code>Apodictic.Model.CertaintySplit.Good.promised : Model.CertaintySplit.Good</code>",
- "353":
+ "354":
  "<code>Apodictic.Model.CertaintySplit.Good.cash : Model.CertaintySplit.Good</code>",
- "352":
+ "353":
  "<code>Apodictic.Model.CertaintySplit.doubtPromised :\n  AllocationPlan\n    (Model.CertaintySplit.stock Model.CertaintySplit.worse Model.CertaintySplit.late Model.CertaintySplit.Good.promised\n      Model.CertaintySplit.late ⋯)</code>",
- "351":
+ "352":
  "<code>Apodictic.Model.CertaintySplit.doubtCash :\n  AllocationPlan\n    (Model.CertaintySplit.stock Model.CertaintySplit.worse Model.CertaintySplit.late Model.CertaintySplit.Good.cash\n      Model.CertaintySplit.soon ⋯)</code>",
- "350":
+ "351":
  "<code>Apodictic.Model.CertaintySplit.doubt_same_but_not_pays :\n  BuysSameSatisfaction Model.CertaintySplit.doubtCash Model.CertaintySplit.doubtPromised\n      {Model.CertaintySplit.Good.cash} {Model.CertaintySplit.Good.promised} Model.CertaintySplit.soon\n      Model.CertaintySplit.late ∧\n    ¬PromisePays Model.CertaintySplit.doubtPromise Model.CertaintySplit.doubtPromised\n        {Model.CertaintySplit.Good.promise} {Model.CertaintySplit.Good.promised}</code><span class=\"sep\"></span><code class=\"docstring\">**Default risk: the sums buy the same satisfaction, the promise does not pay.** </code>",
+ "350":
+ "<code>Apodictic.SameCount {praxis : MoneyFrame} (sum promise : Finset praxis.Means) : Prop</code><span class=\"sep\"></span><code class=\"docstring\">**The same count** — a condition on the situation, of bookkeeping.\nThe promise is as many units as the present sum. This is Rothbard's\n\"the same amount of future money\" (*MES* p. 376), where it does work.\nOnly the loan theorems use it. They use it to compare the repaid sum\nwith the promise. </code>",
  "35":
  "<code>Apodictic.ActionFrame.PrefersEnd (praxis : ActionFrame) (agent : praxis.Agent) (time : praxis.Time)\n  (want other : praxis.End) : Prop</code><span class=\"sep\"></span><code class=\"docstring\">Preference between two single ends. It is bundle preference\nbetween two one-member bundles. It is a definition, not a second\nrelation. </code>",
  "349":
- "<code>Apodictic.SameCount {praxis : MoneyFrame} (sum promise : Finset praxis.Means) : Prop</code><span class=\"sep\"></span><code class=\"docstring\">**The same count** — a condition on the situation, of bookkeeping.\nThe promise is as many units as the present sum. This is Rothbard's\n\"the same amount of future money\" (*MES* p. 376), where it does work.\nOnly the loan theorems use it. They use it to compare the repaid sum\nwith the promise. </code>",
- "348":
  "<code>Apodictic.SpentSooner {praxis : MoneyFrame} {now : praxis.Time} (soon late : praxis.End) : Prop</code><span class=\"sep\"></span><code class=\"docstring\">**Spent sooner** — a condition on the situation. The present sum\nwould be spent before the promise pays. And the date of what it would\nbuy is not before `now`.\n\nRothbard's footnote answers this rather than grants it: \"It is not\nvalid to object that some might prefer to use the money in the future\nrather than in the present. That is not the issue here, which is one of\navailability for use\" (*MES* p. 386 n. 11). The objector is the man for\nwhom this condition fails. He would hold the present sum until the date\nthe promise pays. </code>",
- "347": "<code>SpentSooner soon late</code>",
- "346":
+ "348": "<code>SpentSooner soon late</code>",
+ "347":
  "<code>Apodictic.PromisePays {praxis : MoneyFrame} {agent : praxis.Agent} {now : praxis.Time}\n  {future promised : Stock praxis.toActionFrame agent now} (futurePlan : AllocationPlan future)\n  (promisedPlan : AllocationPlan promised) (promise money : Finset praxis.Means) : Prop</code><span class=\"sep\"></span><code class=\"docstring\">**The promise pays** — a condition on the situation. It is\nRothbard's world of certainty, for one promise. The agent's plan counts\nthe promise for exactly what it counts the promised money for.\n\nIt fails where he believes the promise may not pay, or may pay only in\npart. The promise then counts for something other than the promised\nmoney would buy. The credit premium lands here, and only here. </code>",
- "345": "<code>PromisePays futurePlan promisedPlan promise money</code>",
- "344":
+ "346": "<code>PromisePays futurePlan promisedPlan promise money</code>",
+ "345":
  "<code>Apodictic.BuysSameSatisfaction {praxis : MoneyFrame} {agent : praxis.Agent} {now : praxis.Time}\n  {present future : Stock praxis.toActionFrame agent now} (presentPlan : AllocationPlan present)\n  (futurePlan : AllocationPlan future) (sum promise : Finset praxis.Means) (soon late : praxis.End) : Prop</code><span class=\"sep\"></span><code class=\"docstring\">**Buys the same satisfaction** — a condition on the situation. Each of two\nsums would buy one satisfaction. Each would buy it at its own date. The\ntwo satisfactions are the same. The theorems assert this between the present sum and the\nmoney promised.\n\nMises: \"present goods are valued higher than future goods of the same\nkind and quantity\" (*Human Action*, ch. XIX, §1). Rothbard's \"the same\namount of future money\" (*MES* p. 376) is not part of it. Equal counts\nof ounces are the same good at two dates only if they buy the same\nthing. That is what this condition says. The count is a separate\ncondition (`SameCount`), carried only where it is used.\n\nIt fails where a sum would not buy just its one satisfaction, or where\nthe two satisfactions are not the same. Rising prices are one way: the\nmoney buys less at the later date. That is Rothbard's purchasing-power\ncomponent (*MES* p. 797) and Mises's price premium. No price need\nchange for it to fail: at the same prices, the two sums may buy\ndifferent satisfactions. Whether the promise pays is a separate\ncondition (`PromisePays`). </code>",
- "343":
+ "344":
  "<code>BuysSameSatisfaction presentPlan promisedPlan sum money soon late</code>",
- "342":
+ "343":
  "<code>Apodictic.MoneyFrame.toDatedFrame (self : MoneyFrame) : DatedFrame</code>",
- "341": "<code>TimePreference praxis.toDatedFrame agent now</code>",
- "340": "<code>AllocationPlan promised</code>",
+ "342": "<code>TimePreference praxis.toDatedFrame agent now</code>",
+ "341": "<code>AllocationPlan promised</code>",
+ "340": "<code>AllocationPlan future</code>",
  "34":
  "<code>∀ subStock ⊆ stock.units,\n  ∀ served ∈ plan.wouldServe subStock,\n    ∀ better ∈ stock.serves, praxis.PrefersEnd agent time better served → better ∈ plan.wouldServe subStock</code><span class=\"sep\"></span><code class=\"docstring\">The ordering itself. </code>",
- "339": "<code>AllocationPlan future</code>",
- "338": "<code>AllocationPlan present</code>",
- "337":
+ "339": "<code>AllocationPlan present</code>",
+ "338":
  "<code>Apodictic.PureInterest.present_sum_preferred {praxis : MoneyFrame} {agent : praxis.Agent} {now : praxis.Time}\n  {present future promised : Stock praxis.toActionFrame agent now} (presentPlan : AllocationPlan present)\n  (futurePlan : AllocationPlan future) (promisedPlan : AllocationPlan promised)\n  (sum promise money : Finset praxis.Means) (soon late : praxis.End)\n  (timePreference : TimePreference praxis.toDatedFrame agent now)\n  (buysSame : BuysSameSatisfaction presentPlan promisedPlan sum money soon late)\n  (pays : PromisePays futurePlan promisedPlan promise money) (sooner : SpentSooner soon late) :\n  praxis.Prefers agent now ↑(presentPlan.wouldServe sum) ↑(futurePlan.wouldServe promise)</code><span class=\"sep\"></span><code class=\"docstring\">**Present money is preferred to the same amount of future money**\n(S2; *MES* p. 376: \"It follows from the law of time preference that\npresent money is worth more than present expectations of the same\namount of future money\").\n\n\"The same amount\" does no work here. No count is carried. The claim used is\ntime preference (`TimePreference`). Two conditions do the work. One is\nwhat the sums would buy (`BuysSameSatisfaction`). The other is that the\npromise pays (`PromisePays`). The count enters with the loans\n(`SameCount`). The conclusion also needs the present sum to be spent\nsooner (`SpentSooner`). Rothbard's n. 11 dismisses the man for whom\nthis fails: he would keep the present sum until the promise pays. </code>",
- "336": "<code>Finset toDatedFrame.Means</code>",
- "335": "<code>toDatedFrame.Time</code>",
- "334": "<code>toDatedFrame.Agent</code>",
- "333":
+ "337": "<code>Finset toDatedFrame.Means</code>",
+ "336": "<code>toDatedFrame.Time</code>",
+ "335": "<code>toDatedFrame.Agent</code>",
+ "334":
  "<code>toDatedFrame.Agent → toDatedFrame.Time → Finset toDatedFrame.Means → Prop</code>",
- "332":
+ "333":
  "<code>self.Agent → self.Time → Finset self.Means → Prop</code><span class=\"sep\"></span><code class=\"docstring\">`FreeToHold agent t sum`: at `t`, holding exactly the units in\n`sum` costs the agent nothing — no storage, custody, tax or risk of\nloss eats into it. Supplied; no properties. </code>",
- "331": "<code>toDatedFrame.Means</code>",
- "330": "<code>toDatedFrame.Means → Prop</code>",
+ "332": "<code>toDatedFrame.Means</code>",
+ "331": "<code>toDatedFrame.Means → Prop</code>",
+ "330":
+ "<code>self.Means → Prop</code><span class=\"sep\"></span><code class=\"docstring\">`Money m`: the unit `m` is an amount of money, or a promise of an\namount of money at a later date. Money is Mises's: \"the thing which\nserves as the generally accepted and commonly used medium of\nexchange\" (*Human Action*, ch. XVII, §3). Supplied; no properties:\nwhether a unit is money is a fact about the situation, checked by\nwhoever applies a theorem, and each theorem that needs it names it as\na hypothesis. </code>",
  "33":
  "<code>Apodictic.ServedInOrder.mk {praxis : ActionFrame} {agent : praxis.Agent} {time : praxis.Time}\n  {stock : Stock praxis agent time} {plan : AllocationPlan stock}\n  (inOrder :\n    ∀ subStock ⊆ stock.units,\n      ∀ served ∈ plan.wouldServe subStock,\n        ∀ better ∈ stock.serves, praxis.PrefersEnd agent time better served → better ∈ plan.wouldServe subStock) :\n  ServedInOrder plan</code>",
  "329":
- "<code>self.Means → Prop</code><span class=\"sep\"></span><code class=\"docstring\">`Money m`: the unit `m` is an amount of money, or a promise of an\namount of money at a later date. Money is Mises's: \"the thing which\nserves as the generally accepted and commonly used medium of\nexchange\" (*Human Action*, ch. XVII, §3). Supplied; no properties:\nwhether a unit is money is a fact about the situation, checked by\nwhoever applies a theorem, and each theorem that needs it names it as\na hypothesis. </code>",
- "328":
  "<code>Apodictic.MoneyFrame.mk (toDatedFrame : DatedFrame) (Money : toDatedFrame.Means → Prop)\n  (FreeToHold : toDatedFrame.Agent → toDatedFrame.Time → Finset toDatedFrame.Means → Prop) : MoneyFrame</code>",
- "327":
+ "328":
  "<code>Apodictic.Regression.ownPastPrice_of_claim {praxis : MediumFrame} (history : History praxis) (m : praxis.Means) (n : ℕ)\n  (appraisal : AppraisalFromPast history m) : history.OwnPastPrice m n</code><span class=\"sep\"></span><code class=\"docstring\">**Own past price follows from the claim.** The vocabulary has no\nquantities, and no relation for \"rests on\", so the condition is stated\nwithout either. So stated, it is the claim restricted to the days\nbefore `n`. </code>",
- "326": "<code>∀ (g : praxis.Means), history.AcquisitionsPurposive g n</code>",
- "325": "<code>∀ (g : praxis.Means), history.BeginsBeforeMedium g</code>",
- "324": "<code>∀ (g : praxis.Means), AppraisalFromPast history g</code>",
- "323": "<code>∀ (g : praxis.Means), TwoPartialDemands praxis g</code>",
- "322":
+ "327": "<code>∀ (g : praxis.Means), history.AcquisitionsPurposive g n</code>",
+ "326": "<code>∀ (g : praxis.Means), history.BeginsBeforeMedium g</code>",
+ "325": "<code>∀ (g : praxis.Means), AppraisalFromPast history g</code>",
+ "324": "<code>∀ (g : praxis.Means), TwoPartialDemands praxis g</code>",
+ "323":
  "<code>Apodictic.Regression.prior_money_relates_back {praxis : MediumFrame} (history : History praxis) (m : praxis.Means)\n  (n : ℕ) (twoDemands : ∀ (g : praxis.Means), TwoPartialDemands praxis g)\n  (appraisal : ∀ (g : praxis.Means), AppraisalFromPast history g)\n  (begins : ∀ (g : praxis.Means), history.BeginsBeforeMedium g)\n  (purposive : ∀ (g : praxis.Means), history.AcquisitionsPurposive g n) (medium : history.MediumAt n m) :\n  ∃ k &lt; n,\n    ∃ agent g, history.AcquiredAgainst k m agent g ∧ (history.MediumAt k g → ∃ k' &lt; k, history.DirectAcquisitionAt k' g)</code><span class=\"sep\"></span><code class=\"docstring\">**The prior money relates back** — *Power and Market*'s\nparenthesis. Say anyone appraises `m` as a medium on day `n`. Then\nsomeone acquired `m` on an earlier day `k`, against some good `g`. And\nsay `g` was then a medium. Then someone acquired `g` before `k`, for\nan end other than passing it on.\n\nBoth claims, and the conditions `begins` and `purposive`, are carried\nfor every good. The statement does not name the good paid for `m`. The\nproof finds it in the record. So the hypotheses are needed of whatever\ngood it finds. The statement carries them for every good, which covers\nany good it might find. In particular `begins` then holds of every\ngood: on day 0, nobody appraises any good as a medium. </code>",
- "321":
+ "322":
  "<code>Apodictic.MediumFrame.ValuesDirectly (praxis : MediumFrame) (agent : praxis.Agent) (time : praxis.Time)\n  (m : praxis.Means) : Prop</code><span class=\"sep\"></span><code class=\"docstring\">The agent, at that time, believes `m` serves some end other than an\nonward one: he values `m` for an \"other employment\" in the broad\nreading. </code>",
- "320": "<code>history.FormedInBarter m n</code>",
+ "321": "<code>history.FormedInBarter m n</code>",
+ "320":
+ "<code>Apodictic.Regression.barter_origin {praxis : MediumFrame} (history : History praxis) (m : praxis.Means) (n : ℕ)\n  (twoDemands : TwoPartialDemands praxis m) (appraisal : AppraisalFromPast history m)\n  (begins : history.BeginsBeforeMedium m) (purposive : history.AcquisitionsPurposive m n)\n  (barter : history.FormedInBarter m n) (medium : history.MediumAt n m) :\n  ∃ k &lt; n,\n    ∃ agent g,\n      history.AcquiredAgainst k m agent g ∧ praxis.ValuesDirectly agent (history.date k) m ∧ ¬history.MediumAt k g</code><span class=\"sep\"></span><code class=\"docstring\">**Barter origin** — Rothbard's p. 275 version, positive. Say anyone\nappraises `m` as a medium on day `n`. Then someone acquired `m` on an\nearlier day for an end other than passing it on. And he gave for it a\ngood that was not then a medium. </code>",
  "32":
  "<code>Apodictic.Model.existence_does_not_refute_second_horn : ¬Mises.ExistenceRefutesSecondHorn</code><span class=\"sep\"></span><code class=\"docstring\">**Existence does not refute the second horn.** Mises calls one\naction followed by a terminal state \"manifestly incompatible with our\nassumption that there is action\". The frame `Solitary` admits exactly\none action. So both hold in it: there is action (`Mises.ActionOccurs`),\nand there is at most one action (`Mises.AtMostOneAction`), the second\nhorn. So the step is not valid as stated.\n\nWhat his argument needs is `Mises.ActionRecurs`: that two distinct\nactions occur. Nothing in \"there is action\" delivers it. His own\nwording gestures past bare existence (\"this case no longer implies the\ngeneral conditions presupposed in the category of action\"). It does\nnot say what those conditions are. The suppressed premise of this\nstep lies in those unnamed conditions. The library states what the\nstep needs of them as `Mises.ActionRecurs`. The next step, from the\ndilemma to the law, needs a different premise\n(`recurs_does_not_deliver_ladder`, below); the library reconstructs it\nas `ServedInOrder`. </code>",
  "319":
- "<code>Apodictic.Regression.barter_origin {praxis : MediumFrame} (history : History praxis) (m : praxis.Means) (n : ℕ)\n  (twoDemands : TwoPartialDemands praxis m) (appraisal : AppraisalFromPast history m)\n  (begins : history.BeginsBeforeMedium m) (purposive : history.AcquisitionsPurposive m n)\n  (barter : history.FormedInBarter m n) (medium : history.MediumAt n m) :\n  ∃ k &lt; n,\n    ∃ agent g,\n      history.AcquiredAgainst k m agent g ∧ praxis.ValuesDirectly agent (history.date k) m ∧ ¬history.MediumAt k g</code><span class=\"sep\"></span><code class=\"docstring\">**Barter origin** — Rothbard's p. 275 version, positive. Say anyone\nappraises `m` as a medium on day `n`. Then someone acquired `m` on an\nearlier day for an end other than passing it on. And he gave for it a\ngood that was not then a medium. </code>",
- "318":
  "<code>Apodictic.History.NarrowAcquisitionAt {praxis : MediumFrame} (history : History praxis) (narrow : praxis.End → Prop)\n  (k : ℕ) (m : praxis.Means) : Prop</code><span class=\"sep\"></span><code class=\"docstring\">On day `k`, someone acquired `m` for an end other than passing it\non that is in `narrow`. </code>",
- "317": "<code>history.OtherEmploymentsNarrow narrow m n</code>",
- "316":
+ "318": "<code>history.OtherEmploymentsNarrow narrow m n</code>",
+ "317":
  "<code>Apodictic.Regression.narrow_acquisition_before {praxis : MediumFrame} (history : History praxis)\n  (narrow : praxis.End → Prop) (m : praxis.Means) (n : ℕ) (twoDemands : TwoPartialDemands praxis m)\n  (appraisal : AppraisalFromPast history m) (begins : history.BeginsBeforeMedium m)\n  (purposive : history.AcquisitionsPurposive m n) (narrowReading : history.OtherEmploymentsNarrow narrow m n)\n  (medium : history.MediumAt n m) : ∃ k &lt; n, history.NarrowAcquisitionAt narrow k m</code><span class=\"sep\"></span><code class=\"docstring\">**A narrow acquisition before.** This is the positive form, for\nthe narrow reading. </code>",
- "315": "<code>praxis.End → Prop</code>",
- "314":
+ "316": "<code>praxis.End → Prop</code>",
+ "315":
  "<code>Apodictic.Regression.partial_demands_exhaust {praxis : MediumFrame} (agent : praxis.Agent) (time : praxis.Time)\n  (m : praxis.Means) (twoDemands : TwoPartialDemands praxis m) :\n  praxis.ServedBy agent time {m} = praxis.DirectEnds agent time m ∪ praxis.OnwardEnds agent time m</code><span class=\"sep\"></span><code class=\"docstring\">**The two partial demands exhaust what the good serves.** It holds\ngiven that every end is onward for `m` or not (`TwoPartialDemands`). </code>",
- "313":
+ "314":
  "<code>Union.union.{u} {α : Type u} [self : Union α] : α → α → α</code><span class=\"sep\"></span><code class=\"docstring\">`a ∪ b` is the union of `a` and `b`. \n\nConventions for notations in identifiers:\n\n * The recommended spelling of `∪` in identifiers is `union`.</code>",
- "312":
+ "313":
  "<code>Apodictic.MediumFrame.DirectEnds (praxis : MediumFrame) (agent : praxis.Agent) (time : praxis.Time) (m : praxis.Means) :\n  Set praxis.End</code><span class=\"sep\"></span><code class=\"docstring\">The other ends the agent believes `m` serves: the direct part of his\ndemand for it. </code>",
- "311":
+ "312":
  "<code>Apodictic.Regression.partial_demands_not_not_exhaust {praxis : MediumFrame} (agent : praxis.Agent) (time : praxis.Time)\n  (m : praxis.Means) (e : praxis.End) :\n  e ∈ praxis.ServedBy agent time {m} → ¬e ∉ praxis.DirectEnds agent time m ∪ praxis.OnwardEnds agent time m</code><span class=\"sep\"></span><code class=\"docstring\">**Not-not exhaustive.** No claim here decides the sort of an end.\nWithout one, what is shown of every end the good serves is a double\nnegation. It is not the case that the end is in neither part. That\ndoes not say which part it is in. </code>",
- "310": "<code>history.MediumAt n m</code>",
+ "311": "<code>history.MediumAt n m</code>",
+ "310": "<code>TwoPartialDemands praxis m</code>",
  "31":
  "<code>Apodictic.Mises.ActionOccurs (praxis : ActionFrame) : Prop</code><span class=\"sep\"></span><code class=\"docstring\">**\"Our assumption that there is action\"** — bare existence.\n\nThis is the parked action axiom, in the only form the tradition\nstates it: there is action. </code>",
- "309": "<code>TwoPartialDemands praxis m</code>",
- "308": "<code>∀ k &lt; n, ¬history.DirectAcquisitionAt k m</code>",
- "307":
+ "309": "<code>∀ k &lt; n, ¬history.DirectAcquisitionAt k m</code>",
+ "308":
  "<code>Apodictic.History.AcquisitionsPurposive {praxis : MediumFrame} (history : History praxis) (m : praxis.Means) (n : ℕ) :\n  Prop</code><span class=\"sep\"></span><code class=\"docstring\">**Acquisitions are purposive** — a condition on the situation.\nWhoever acquired `m` on a day before `n` believed, that day, that `m`\nserves some end. It fails where someone acquired `m` before day `n`\nbelieving it served no end at all. Say he took it only to be rid of\nthe good he gave for it. </code>",
- "306": "<code>history.AcquisitionsPurposive m n</code>",
- "305": "<code>history.BeginsBeforeMedium m</code>",
- "304": "<code>AppraisalFromPast history m</code>",
- "303":
+ "307": "<code>history.AcquisitionsPurposive m n</code>",
+ "306": "<code>history.BeginsBeforeMedium m</code>",
+ "305": "<code>AppraisalFromPast history m</code>",
+ "304":
  "<code>Apodictic.Regression.no_medium_without_direct_acquisition {praxis : MediumFrame} (history : History praxis)\n  (m : praxis.Means) (n : ℕ) (appraisal : AppraisalFromPast history m) (begins : history.BeginsBeforeMedium m)\n  (purposive : history.AcquisitionsPurposive m n) (noDirect : ∀ k &lt; n, ¬history.DirectAcquisitionAt k m) :\n  ¬history.MediumAt n m</code><span class=\"sep\"></span><code class=\"docstring\">**No medium without a direct acquisition before.** This is Mises's\nnegative form of the genetic claim, in the broad reading. </code>",
- "302":
+ "303":
  "<code>Apodictic.MediumFrame.OnwardEnds (praxis : MediumFrame) (agent : praxis.Agent) (time : praxis.Time) (m : praxis.Means) :\n  Set praxis.End</code><span class=\"sep\"></span><code class=\"docstring\">The onward ends the agent believes `m` serves: the medium-of-exchange\npart of his demand for it. </code>",
- "301": "<code>trade.PurelyIndirect</code>",
- "300": "<code>trade.KeptServesOtherEnds</code>",
+ "302": "<code>trade.PurelyIndirect</code>",
+ "301": "<code>trade.KeptServesOtherEnds</code>",
+ "300": "<code>trade.SeparableFromRest</code>",
  "30":
  "<code>Apodictic.Model.recurs_does_not_deliver_ladder : Mises.ActionRecurs Model.Plural ∧ ¬Mises.LadderHolds Model.pluralPlan</code><span class=\"sep\"></span><code class=\"docstring\">**Refuting the second horn does not deliver the ladder.** Take a\nframe where action is plural. Mises's dilemma is won outright there.\nIn that frame the ladder fails.\n\nAnd it fails for a substantive reason, not a degenerate one.\nPreference here is asymmetric (`plural_asymmetric`) and non-empty\n(`plural_prefers_nontrivial`). What goes wrong is the agent's plan.\nWith no units it would serve the less urgent end. So the one unit\nbrings in something MORE urgent than what the smaller supply would\nserve. Mises's\nsentence is false of this agent. Everything the dilemma establishes\nis true of him.\n\nSo the step from \"there are intermediate stages\" to the law is not\nvalid on its own. What has to be added is that the plan respects the\nordering. The library reconstructs it as `ServedInOrder`. That is\nstrictly weaker than swap dominance (`SwapDominant`) taken with\nindependence of uses and asymmetry. Those three entail it\n(`Apodictic.Contrast.rothbard_entails_servedInOrder`). It does not\nentail swap dominance (`servedInOrder_not_entail_swapDominant`,\nbelow). In Mises's own text the addition\nis a single unargued sentence: \"It is nothing else than the reverse of the\nstatement that what satisfies more is preferred to what gives smaller\nsatisfaction.\"\n\nThis does not rule Mises's derivation out. It shows that the dilemma\nis not the premise the law needs. </code>",
  "3": "<code>praxis.Agent</code>",
- "299": "<code>trade.SeparableFromRest</code>",
- "298":
+ "299":
  "<code>Apodictic.Regression.indirect_ranks_onward_ends {praxis : MediumFrame} (trade : Trade praxis.toActionFrame)\n  (demonstrated : DemonstratedPreference trade) (voluntary : trade.Voluntary) (separable : trade.SeparableFromRest)\n  (unique : trade.KeptServesOtherEnds) (pure : trade.PurelyIndirect) :\n  praxis.Prefers trade.agent trade.time (praxis.OnwardEnds trade.agent trade.time trade.gets)\n    (praxis.ServedBy trade.agent trade.time {trade.gives})</code><span class=\"sep\"></span><code class=\"docstring\">**Indirect exchange ranks onward ends.** Take a trade in which the\nagent wants the received good only to pass it on. He ranks the ends he\nexpects to reach by passing it on above the ends of the good he gave.\nHe ranks them on his scale at the time of trading. </code>",
- "297": "<code>Trade praxis.toActionFrame</code>",
- "296":
+ "298": "<code>Trade praxis.toActionFrame</code>",
+ "297":
  "<code>Apodictic.Trade.PurelyIndirect {praxis : MediumFrame} (trade : Trade praxis.toActionFrame) : Prop</code><span class=\"sep\"></span><code class=\"docstring\">**Purely indirect** — a condition on one trade. Every end the agent\nbelieves the received good serves is an onward end. He wants the good\nonly to pass it on. It fails where he believes the good also serves an\nend that is not onward: he wants it for itself too. </code>",
- "295":
+ "296":
  "<code>Apodictic.History.MediumAt {praxis : MediumFrame} (history : History praxis) (n : ℕ) (m : praxis.Means) : Prop</code><span class=\"sep\"></span><code class=\"docstring\">On day `n`, someone appraises `m` as a medium. </code>",
- "294":
+ "295":
  "<code>Apodictic.History.DirectAcquisitionAt {praxis : MediumFrame} (history : History praxis) (k : ℕ) (m : praxis.Means) :\n  Prop</code><span class=\"sep\"></span><code class=\"docstring\">On day `k`, someone acquired `m` for an end other than passing it\non. In the broad reading, this is `m` having \"exchange value on account\nof other employments\". </code>",
- "293":
+ "294":
  "<code>Apodictic.History.AcquiredAgainst {praxis : MediumFrame} (history : History praxis) (k : ℕ) (m : praxis.Means)\n  (agent : praxis.Agent) (g : praxis.Means) : Prop</code><span class=\"sep\"></span><code class=\"docstring\">On day `k`, `agent` acquired `m`, giving `g` for it. </code>",
- "292":
+ "293":
  "<code>Apodictic.MediumFrame.toActionFrame (self : MediumFrame) : ActionFrame</code>",
- "291":
+ "292":
  "<code>ℕ → Set (Exchange praxis.toActionFrame)</code><span class=\"sep\"></span><code class=\"docstring\">The exchanges made on each day. </code>",
- "290":
+ "291":
  "<code>ℕ → praxis.Time</code><span class=\"sep\"></span><code class=\"docstring\">The time of each day. </code>",
- "29":
- "<code>Apodictic.Stock.ComparableServiceable {praxis : ActionFrame} {agent : praxis.Agent} {time : praxis.Time}\n  (stock : Stock praxis agent time) : Prop</code><span class=\"sep\"></span><code class=\"docstring\">**Comparability of the ends a good can serve** — a condition on\nthe situation, NOT a praxeological claim.\n\nAny two ends the good can serve are ranked one way or the other. It\nis confined to one stock's serviceable ends, because that is all any\ntheorem needs. It is not asserted of every pair of ends in the frame.\n\nWhere it fails, a theorem carrying it is SILENT rather than false. An\nagent may simply never have had occasion to rank two ends against each\nother. Rothbard's own doctrine is that scales are revealed in action\nand nowhere else. That doctrine makes such agents the normal case\nrather than the exotic one. Mises says the same thing in almost the\nsame words: \"the scale of values or wants manifests itself only in the\nreality of action. These scales have no independent existence apart\nfrom the actual behavior of individuals\" (*Human Action*, ch. IV, §2).\n\nIt is carried by the Mises route (`Apodictic.Mises.ladder_from_order`).\nIt is carried by the ladder read as a history\n(`Apodictic.Temporal.ladder_judged_earlier`). It is carried by no\ntheorem on the Rothbard route. That asymmetry is a finding: Mises's\nroute needs a condition on the agent's value scale that Rothbard's\nroute does not.\n\nSwap dominance (`SwapDominant`), with independence of uses\n(`IndependentUses`), already ranks some pairs. Take any sub-stock on\nhand. Every end the plan would serve with it is preferred to every end\nthe good can serve that the plan would leave unserved with it\n(`Apodictic.served_over_unserved`). So where both hold, this condition\ncan fail only for a pair that no sub-stock splits: at every sub-stock,\nthe plan serves both or neither. A frame where swap dominance holds\nand this condition fails is built in\n`Apodictic.Model.rothbard_premise_holds_where_mises_is_silent`. </code>",
- "289":
+ "290":
  "<code>Apodictic.History.mk {praxis : MediumFrame} (date : ℕ → praxis.Time)\n  (exchanges : ℕ → Set (Exchange praxis.toActionFrame)) : History praxis</code>",
- "288": "<code>toActionFrame.Means</code>",
- "287": "<code>toActionFrame.Means → toActionFrame.End → Prop</code>",
- "286":
+ "29":
+ "<code>Apodictic.Stock.ComparableServiceable {praxis : ActionFrame} {agent : praxis.Agent} {time : praxis.Time}\n  (stock : Stock praxis agent time) : Prop</code><span class=\"sep\"></span><code class=\"docstring\">**Comparability of the ends a good can serve** — a condition on\nthe situation, NOT a praxeological claim.\n\nAny two ends the good can serve are ranked one way or the other. It\nis confined to one stock's serviceable ends, because that is all any\ntheorem needs. It is not asserted of every pair of ends in the frame.\n\nWhere it fails, a theorem carrying it is SILENT rather than false. An\nagent may simply never have had occasion to rank two ends against each\nother. Rothbard's own doctrine is that scales are revealed in action\nand nowhere else. That doctrine makes such agents the normal case\nrather than the exotic one. Mises says the same thing in almost the\nsame words: \"the scale of values or wants manifests itself only in the\nreality of action. These scales have no independent existence apart\nfrom the actual behavior of individuals\" (*Human Action*, ch. IV, §2).\n\nIt is carried by the Mises route (`Apodictic.Mises.ladder_from_order`).\nIt is carried by the ladder read as a history\n(`Apodictic.Temporal.ladder_judged_earlier`). It is carried by no\ntheorem on the Rothbard route. That asymmetry is a finding: Mises's\nroute needs a condition on the agent's value scale that Rothbard's\nroute does not.\n\nSwap dominance (`SwapDominant`), with independence of uses\n(`IndependentUses`), already ranks some pairs. Take any sub-stock on\nhand. Every end the plan would serve with it is preferred to every end\nthe good can serve that the plan would leave unserved with it\n(`Apodictic.served_over_unserved`). So where both hold, this condition\ncan fail only for a pair that no sub-stock splits: at every sub-stock,\nthe plan serves both or neither. A frame where both hold and this\ncondition fails is built in\n`Apodictic.Model.rothbard_law_applies_where_mises_is_silent`. </code>",
+ "289": "<code>toActionFrame.Means</code>",
+ "288": "<code>toActionFrame.Means → toActionFrame.End → Prop</code>",
+ "287":
  "<code>self.Means → self.End → Prop</code><span class=\"sep\"></span><code class=\"docstring\">`Onward m e`: the agent would reach the end `e` by giving `m`\nitself away in a later trade. The relation has no properties. </code>",
- "285":
+ "286":
  "<code>Apodictic.MediumFrame.mk (toActionFrame : ActionFrame) (Onward : toActionFrame.Means → toActionFrame.End → Prop) :\n  MediumFrame</code>",
- "284":
+ "285":
  "<code>Apodictic.Model.waiting_regress_applies (n : ℕ) : ¬¬Model.Waiting.PrefersEnd () 0 (0, 0) (0, 1)</code><span class=\"sep\"></span><code class=\"docstring\">**Non-vacuity: the regress applies in `Waiting`.** There the agent\nprefers the sooner at every date. So no absence of preference has\nanything to carry. </code>",
- "283":
- "<code>EmptyCollection.emptyCollection.{u} {α : Type u} [self : EmptyCollection α] : α</code><span class=\"sep\"></span><code class=\"docstring\">`∅` or `{}` is the empty set or empty collection.\nIt is supported by the `EmptyCollection` typeclass. \n\nConventions for notations in identifiers:\n\n * The recommended spelling of `{}` in identifiers is `empty`.\n\n * The recommended spelling of `∅` in identifiers is `empty`.</code>",
- "282":
+ "284":
  "<code>Prod.mk.{u, v} {α : Type u} {β : Type v} (fst : α) (snd : β) : α × β</code><span class=\"sep\"></span><code class=\"docstring\">Constructs a pair. This is usually written `(x, y)` instead of `Prod.mk x y`.\n\n\nConventions for notations in identifiers:\n\n * The recommended spelling of `(a, b)` in identifiers is `mk`.</code>",
- "281":
- "<code>Unit.unit : Unit</code><span class=\"sep\"></span><code class=\"docstring\">The only element of the unit type.\n\nIt can be written as an empty tuple: `()`.\n</code>",
- "280":
+ "283":
  "<code>Apodictic.Model.Waiting : DatedFrame</code><span class=\"sep\"></span><code class=\"docstring\">One man; ends are (kind, date); times are dates. The earlier of\ntwo same-kind single ends is preferred; no other bundle is ranked. </code>",
+ "282":
+ "<code>Apodictic.Model.waiting_less_durable_applies : Model.Waiting.Prefers () 0 (insert (0, 1) ∅) (insert (0, 2) ∅)</code><span class=\"sep\"></span><code class=\"docstring\">**Non-vacuity: the durability corollary applies.** </code>",
+ "281": "<code>morrows.NoPreferenceCarries</code>",
+ "280": "<code>DemonstratedTimePreference act</code>",
  "28":
  "<code>Apodictic.Model.servedInOrder_not_entail_swapDominant : ServedInOrder Model.coarsePlan ∧ ¬SwapDominant Model.coarsePlan</code><span class=\"sep\"></span><code class=\"docstring\">**The two premise sets are not equivalent.** Swap dominance,\nindependence of uses and asymmetry together entail Mises's bridge,\n`ServedInOrder` (`Contrast.rothbard_entails_servedInOrder`). This\nframe shows the converse fails. Reconstructed as `ServedInOrder`, the\nMises route rests on a STRICTLY\nWEAKER allocation premise than swap dominance taken with independence\nof uses and asymmetry. It pays for that with\ncomparability of ends (`ComparableServiceable`), which Rothbard's\nroute never needs. </code>",
- "279":
- "<code>Apodictic.Model.waiting_less_durable_applies : Model.Waiting.Prefers () 0 (insert (0, 1) ∅) (insert (0, 2) ∅)</code><span class=\"sep\"></span><code class=\"docstring\">**Non-vacuity: the durability corollary applies.** </code>",
- "278": "<code>morrows.NoPreferenceCarries</code>",
- "277": "<code>DemonstratedTimePreference act</code>",
- "276": "<code>morrows.SameAlternative</code>",
- "275":
+ "279": "<code>morrows.SameAlternative</code>",
+ "278":
  "<code>Apodictic.Morrows.ConsumesAt {praxis : DatedFrame} {agent : praxis.Agent} (morrows : Morrows praxis agent) (n : ℕ)\n  (act : Action praxis.toActionFrame) : Prop</code><span class=\"sep\"></span><code class=\"docstring\">The agent consumes at date `n`: the act, at that date, takes the\noffer now and forgoes the offer on the morrow. </code>",
- "274": "<code>morrows.ConsumesAt n act</code>",
- "273":
+ "277": "<code>morrows.ConsumesAt n act</code>",
+ "276":
  "<code>Apodictic.Morrows.NoPreferenceCarries {praxis : DatedFrame} {agent : praxis.Agent} (morrows : Morrows praxis agent) :\n  Prop</code><span class=\"sep\"></span><code class=\"docstring\">**No time preference carries to the morrow** — a condition on the\nsituation. Say on some date the agent does not prefer the offer now to\nthe offer on the morrow. Then he does not on the next date either.\n\nThis is constancy of the scale, cut to the one thing the regress\nspends: the ABSENCE of a preference, for this sequence, from one date\nto the next. Both authors deny constancy in general (Rothbard: scales\n\"differ for the same individual at different times\", *MES* p. 17). </code>",
- "272":
+ "275":
  "<code>∀ (n : ℕ), praxis.Before (self.date n) (self.date (n + 1))</code><span class=\"sep\"></span><code class=\"docstring\">Each date comes before the next. </code>",
- "271":
+ "274":
  "<code>Apodictic.Morrows.date {praxis : DatedFrame} {agent : praxis.Agent} (self : Morrows praxis agent) : ℕ → praxis.Time</code><span class=\"sep\"></span><code class=\"docstring\">The successive dates. </code>",
- "270":
+ "273":
  "<code>Apodictic.Morrows.offer {praxis : DatedFrame} {agent : praxis.Agent} (self : Morrows praxis agent) : ℕ → praxis.End</code><span class=\"sep\"></span><code class=\"docstring\">The satisfaction on offer at each date. </code>",
+ "272": "<code>Morrows praxis agent</code>",
+ "271":
+ "<code>∀ (n : ℕ), praxis.attained (self.offer n) = self.date n</code><span class=\"sep\"></span><code class=\"docstring\">The offer at a date is attained at that date. </code>",
+ "270":
+ "<code>ℕ → praxis.End</code><span class=\"sep\"></span><code class=\"docstring\">The satisfaction on offer at each date. </code>",
  "27":
  "<code>Apodictic.Contrast.rothbard_entails_servedInOrder {praxis : ActionFrame} [DecidableEq praxis.End] {agent : praxis.Agent}\n  {time : praxis.Time} {stock : Stock praxis agent time} (plan : AllocationPlan stock) (dominance : SwapDominant plan)\n  (independent : praxis.IndependentUses agent time) (asymmetric : AsymmetricPreference praxis agent time) :\n  ServedInOrder plan</code><span class=\"sep\"></span><code class=\"docstring\">**Swap dominance, independence of uses and asymmetry entail Mises's bridge.**\n\nGrant swap dominance (`SwapDominant`), independence of uses\n(`IndependentUses agent time`) and asymmetry of preference\n(`AsymmetricPreference`). Then the agent serves in order of urgency.\nThat is exactly `ServedInOrder`, the premise the Misesian route was\nbuilt on.\n\nSo the two routes are NOT independent. Whatever else is true of\nMises's derivation, its premise is available to anyone who already\ngrants these three. The second route's bridge (`ServedInOrder`)\ntherefore adds no claim beyond them. Mises's route also carries a condition,\ncomparability (`ComparableServiceable`), which is not among them.\n\nThe proof is the contrapositive of `served_over_unserved`. Suppose\nthe more urgent end were left unserved. Then Rothbard's workhorse,\n`served_over_unserved`, says the served end is preferred to it. And\nasymmetry contradicts the assumption that it was the more urgent of\nthe two. The proof splits on whether the end is served. That split\nneeds no classical logic (`Classical.choice`). `plan.wouldServe\nsubStock` is a finite set (a `Finset`). Whether an end belongs to a\nfinite set can be decided once any two ends can be told apart\n(`[DecidableEq praxis.End]`). This theorem carries that, as Rothbard's\nroute does. </code>",
- "269": "<code>Morrows praxis agent</code>",
- "268":
- "<code>∀ (n : ℕ), praxis.attained (self.offer n) = self.date n</code><span class=\"sep\"></span><code class=\"docstring\">The offer at a date is attained at that date. </code>",
- "267":
- "<code>ℕ → praxis.End</code><span class=\"sep\"></span><code class=\"docstring\">The satisfaction on offer at each date. </code>",
- "266":
+ "269":
  "<code>ℕ → praxis.Time</code><span class=\"sep\"></span><code class=\"docstring\">The successive dates. </code>",
- "265":
+ "268":
  "<code>Apodictic.Morrows.mk {praxis : DatedFrame} {agent : praxis.Agent} (date : ℕ → praxis.Time) (offer : ℕ → praxis.End)\n  (dated : ∀ (n : ℕ), praxis.attained (offer n) = date n)\n  (successive : ∀ (n : ℕ), praxis.Before (date n) (date (n + 1))) : Morrows praxis agent</code>",
- "264":
+ "267":
  "<code>Apodictic.Morrows.SameAlternative {praxis : DatedFrame} {agent : praxis.Agent} (morrows : Morrows praxis agent) : Prop</code><span class=\"sep\"></span><code class=\"docstring\">**The same alternative each day** — a condition on the situation.\nFor this agent, each day's offer is the same satisfaction as the next\nday's. It is Mises's \"the morrow would confront him with the same\nalternative\". It fails where the good perishes. It fails for Mises's\nown ice. Winter ice serves in summer only after a process of\nconservation. </code>",
- "263":
+ "266":
  "<code>Apodictic.Morrows (praxis : DatedFrame) (agent : praxis.Agent) : Type</code><span class=\"sep\"></span><code class=\"docstring\">**The morrow's alternative** — Mises's regress, as data. At each\ndate in a sequence the agent can have a satisfaction now. Or he can\nhave the same satisfaction at the next date: \"the morrow would confront\nhim with the same alternative\" (*Human Action*, ch. XVIII, §2).\n\nIt is a structure because the regress is about one such sequence.\nBesides the dates and the offers, its fields state only two facts:\nwhich offer belongs to which date, and that each date comes before\nthe next. That each offer is the same\nsatisfaction as the next is what makes it the SAME alternative. It can\nfail: the good perishes. So it is not a field. It is the named\ncondition `Morrows.SameAlternative`. </code>",
- "262": "<code>praxis.LiftsOverRest agent now rest soon late</code>",
- "261": "<code>¬praxis.Before (praxis.attained soon) now</code>",
- "260":
+ "265": "<code>praxis.LiftsOverRest agent now rest soon late</code>",
+ "264": "<code>¬praxis.Before (praxis.attained soon) now</code>",
+ "263":
  "<code>praxis.Before (praxis.attained soon) (praxis.attained late)</code>",
+ "262": "<code>praxis.SameSatisfaction agent soon late</code>",
+ "261": "<code>TimePreference praxis agent now</code>",
+ "260":
+ "<code>Apodictic.Model.valuation_reading_strict_half_fails :\n  ¬∀ (praxis : DatedFrame) (agent : praxis.Agent) (now : praxis.Time) (soon late : praxis.End),\n      TimePreference.SameByValuation praxis agent now soon late →\n        praxis.Before (praxis.attained soon) (praxis.attained late) →\n          ¬praxis.Before (praxis.attained soon) now → praxis.PrefersEnd agent now soon late</code><span class=\"sep\"></span><code class=\"docstring\">**On the valuation reading, the strict half of time preference is\nnot free.** It fails where nothing is ranked. There every pair counts as\nthe same satisfaction by valuation. And the sooner is not preferred. </code>",
  "26":
  "<code>Apodictic.Mises.ladder_from_order {praxis : ActionFrame} {agent : praxis.Agent} {time : praxis.Time}\n  {stock : Stock praxis agent time} (plan : AllocationPlan stock) (order : ServedInOrder plan)\n  (comparable : stock.ComparableServiceable) : Mises.LadderHolds plan</code><span class=\"sep\"></span><code class=\"docstring\">**The ladder, derived the Misesian way.**\n\nNeither `SwapDominant` nor `IndependentUses` appears. Two things\nstand in their place. The agent serves in order of urgency\n(`ServedInOrder`). And the ends the good can serve are comparable\n(`ComparableServiceable`). That is a genuinely different premise set\nfor the same conclusion. Such a set is what the second theorem target\nwas for.\n\nThe argument is Mises's own, made honest. The added end is\nserviceable and unserved at the smaller supply. Suppose it were MORE\nurgent than something already served there. Then serving in order\nwould have admitted it. So it is not more urgent. Comparability turns\n\"not more urgent\" into \"less urgent\". That step is where the route\npays.\n\nMises's minimality qualifier is idle here too. The end named `least`\nneed only be served at the smaller supply, exactly as in `ladder_for_every_served`.\nTwo different premise sets, the same idle qualifier. </code>",
- "259": "<code>praxis.SameSatisfaction agent soon late</code>",
- "258": "<code>TimePreference praxis agent now</code>",
- "257":
- "<code>Apodictic.Model.valuation_reading_strict_half_fails :\n  ¬∀ (praxis : DatedFrame) (agent : praxis.Agent) (now : praxis.Time) (soon late : praxis.End),\n      TimePreference.SameByValuation praxis agent now soon late →\n        praxis.Before (praxis.attained soon) (praxis.attained late) →\n          ¬praxis.Before (praxis.attained soon) now → praxis.PrefersEnd agent now soon late</code><span class=\"sep\"></span><code class=\"docstring\">**On the valuation reading, the strict half of time preference is\nnot free.** It fails where nothing is ranked. There every pair counts as\nthe same satisfaction by valuation. And the sooner is not preferred. </code>",
- "256":
+ "259":
  "<code>Apodictic.TimePreference.SameByValuation (praxis : DatedFrame) (agent : praxis.Agent) (now : praxis.Time)\n  (soon late : praxis.End) : Prop</code><span class=\"sep\"></span><code class=\"docstring\">\"The same satisfaction\", fixed by the ranking: the later is not\npreferred to the sooner. This is the reading of *MES* pp. 15–16, n. 15.\nIce in summer \"provides different (and greater) satisfactions\" than ice\nin winter. So the two are different goods. REJECTED as the library's\nencoding. It is stated so that the rejection is checked. </code>",
- "255": "<code>toActionFrame.End</code>",
- "254": "<code>toActionFrame.Agent</code>",
- "253":
+ "258": "<code>toActionFrame.End</code>",
+ "257": "<code>toActionFrame.Agent</code>",
+ "256":
  "<code>toActionFrame.Agent → toActionFrame.End → toActionFrame.End → Prop</code>",
- "252":
+ "255":
  "<code>self.Agent → self.End → self.End → Prop</code><span class=\"sep\"></span><code class=\"docstring\">`SameSatisfaction agent e e'`: for that agent, `e` and `e'` are\nthe same satisfaction, differing (at most) in date. Supplied\nindependently of `Prefers`. </code>",
- "251":
+ "254":
  "<code>self.End → self.Time</code><span class=\"sep\"></span><code class=\"docstring\">When the end is attained. </code>",
- "250": "<code>toActionFrame.Time</code>",
+ "253": "<code>toActionFrame.Time</code>",
+ "252": "<code>toActionFrame.Time → toActionFrame.Time → Prop</code>",
+ "251":
+ "<code>self.Time → self.Time → Prop</code><span class=\"sep\"></span><code class=\"docstring\">`Before t t'`: `t` comes before `t'`. No properties. </code>",
+ "250":
+ "<code>Apodictic.DatedFrame.mk (toActionFrame : ActionFrame) (Before : toActionFrame.Time → toActionFrame.Time → Prop)\n  (attained : toActionFrame.End → toActionFrame.Time)\n  (SameSatisfaction : toActionFrame.Agent → toActionFrame.End → toActionFrame.End → Prop) : DatedFrame</code>",
  "25":
  "<code>Apodictic.ServedInOrder {praxis : ActionFrame} {agent : praxis.Agent} {time : praxis.Time}\n  {stock : Stock praxis agent time} (plan : AllocationPlan stock) : Prop</code><span class=\"sep\"></span><code class=\"docstring\">**Served in order of urgency** — nothing serviceable and more\nurgent is passed over for something less urgent.\n\nSay the good can serve an end. Say that end is more urgent than\nsomething the agent WOULD serve. Then he would serve it too. Like\n`SwapDominant`, it is subjunctive throughout. It is asserted of one\ngiven plan.\n\nThis is the premise of MISES's route to the law\n(`Apodictic.Mises.ladder_from_order`). `SwapDominant` is the premise\nof Rothbard's. The two are not equivalent:\n\n- Rothbard's premises entail this one, given asymmetry\n  (`Apodictic.Contrast.rothbard_entails_servedInOrder`).\n- This one does not entail his\n  (`Apodictic.Model.servedInOrder_not_entail_swapDominant`).\n\nAs reconstructed here, Mises's route asks less of the allocation than\nRothbard's premises taken together: they entail it, given asymmetry,\nand it does not entail them. It asks more of the value scale: any two\nends the good can serve are ranked (`Stock.ComparableServiceable`),\nwhich Rothbard's route never needs.\n\nSource: Mises, *Human Action*, ch. VII, §1: \"If the supply available\nincreases from n–1 units to n units, the increment can be employed\nonly for the removal of a want which is less urgent or less painful\nthan the least urgent or least painful among all those wants which\ncould be removed by means of the supply n–1\". Then the bridge\nsentence the derivation turns on: \"It is nothing else than the\nreverse of the statement that what satisfies more is preferred to\nwhat gives smaller satisfaction.\" Compare Mises ch. IV, §2. There the\nagreement of action with the value scale holds by interpretation. It\nconstrains nothing: \"Every action is\nalways in perfect agreement with the scale of values or wants because\nthese scales are nothing but an instrument for the interpretation of a\nman's acting.\" Rothbard states the doctrine in the same family:\n\"action uses scarce means to satisfy the most urgent of the not yet\nsatisfied wants\" (*MES* p. 24).\n\nStatus: our-reconstruction. Mises argues for the law by a dilemma\nabout whether action terminates: either there are intermediate stages\nbefore the state in which no further action is possible, or there are\nnot. He does not argue from a stated ordering premise. This claim is\nwhat that argument needs to get from the dilemma to the law, and does\nnot supply. The dilemma is machine-checked NOT to deliver it\n(`Apodictic.Model.recurs_does_not_deliver_ladder`). Mises also refutes\nthe second horn, that there could be only one action. That refutation\ndoes not go through on the bare claim that there is action\n(`Apodictic.Mises.ActionOccurs`;\n`Apodictic.Model.existence_does_not_refute_second_horn`).\n\nThe warrant problem is not Rothbard's alone. Mises has it too. He\nrestricts value scales exactly as Rothbard does: \"These scales have no\nindependent existence apart from the actual behavior of individuals\"\n(ch. IV, §2). Then, in ch. VII, §1, he holds the openly counterfactual\ndefinition licit: \"We do not transcend the sphere of praxeological\nreasoning in establishing the following definition\". He gives a\nreason: \"In order to attain this knowledge we do not need any\nphysiological or psychological experience, knowledge, or reasoning. It\nfollows necessarily from our assumptions that people act (choose) and\nthat in the first case acting man has n units of a homogeneous supply\nand in the second case n–1 units.\" The reason takes the n–1 case as\nan assumption. It does not say what act would show the choice he would\nmake there. And it is given for the definition, not for this claim.\nRothbard exempts the law circularly. Mises assumes the counterfactual\ncase. Neither warrants his counterfactual premise.\n\nDoes not say:\n\n1. Anything about bundles. That the served bundle beats each one-swap\n   rival is `SwapDominant`. That is a different claim, of a different\n   shape.\n2. That the ends a good can serve are comparable. That is the\n   situational condition `Stock.ComparableServiceable`. The route that\n   uses this claim needs it separately.\n3. Anything about actual action. No bridge from an act to a\n   preference is part of this claim.\n4. Anything about units not on hand. It speaks of\n   `subStock ⊆ stock.units`, the same region `SwapDominant` speaks of. </code>",
- "249": "<code>toActionFrame.Time → toActionFrame.Time → Prop</code>",
- "248":
- "<code>self.Time → self.Time → Prop</code><span class=\"sep\"></span><code class=\"docstring\">`Before t t'`: `t` comes before `t'`. No properties. </code>",
- "247":
- "<code>Apodictic.DatedFrame.mk (toActionFrame : ActionFrame) (Before : toActionFrame.Time → toActionFrame.Time → Prop)\n  (attained : toActionFrame.End → toActionFrame.Time)\n  (SameSatisfaction : toActionFrame.Agent → toActionFrame.End → toActionFrame.End → Prop) : DatedFrame</code>",
- "246":
+ "249":
  "<code>Apodictic.Model.steadyWants : Bool → Bool → Bool</code><span class=\"sep\"></span><code class=\"docstring\">A wants typing and B wants decoration, at every time. </code>",
- "245":
+ "248":
  "<code>Apodictic.Model.honestBeliefs : Bool → Bool → Bool → Bool → Prop</code><span class=\"sep\"></span><code class=\"docstring\">Each good serves the end that shares its name: the vase decoration,\nthe typewriter typing. </code>",
- "244":
+ "247":
  "<code>Apodictic.Model.barterTrade (believes : Bool → Bool → Bool → Bool → Prop) (wanted : Bool → Bool → Bool) (agent : Bool) :\n  Trade (Model.barterFrame believes wanted)</code><span class=\"sep\"></span><code class=\"docstring\">Agent `agent`'s side: he gives the good named like himself and gets\nthe other, keeping nothing else. Refusing leaves him his own good. </code>",
- "243":
+ "246":
  "<code>Bool : Type</code><span class=\"sep\"></span><code class=\"docstring\">The Boolean values, `true` and `false`.\n\nLogically speaking, this is equivalent to `Prop` (the type of propositions). The distinction is\npublic important for programming: both propositions and their proofs are erased in the code generator,\nwhile `Bool` corresponds to the Boolean type in most programming languages and carries precisely one\nbit of run-time information.\n</code>",
- "242": "<code>Bool</code>",
- "241":
+ "245": "<code>Bool</code>",
+ "244":
  "<code>Apodictic.Model.barter_better_off_later_applies (agent : Bool) :\n  Model.barterOk.Prefers agent true ((Model.barterTrade Model.honestBeliefs Model.steadyWants agent).after true)\n    ((Model.barterTrade Model.honestBeliefs Model.steadyWants agent).before true)</code><span class=\"sep\"></span><code class=\"docstring\">**Non-vacuity: the later-judged theorem applies** where beliefs and\nranking both hold. </code>",
- "240":
+ "243":
  "<code>Bool.true : Bool</code><span class=\"sep\"></span><code class=\"docstring\">The Boolean value `true`, not to be confused with the proposition `True`. </code>",
+ "242":
+ "<code>Bool.false : Bool</code><span class=\"sep\"></span><code class=\"docstring\">The Boolean value `false`, not to be confused with the proposition `False`. </code>",
+ "241":
+ "<code>Apodictic.Model.barterOk : ActionFrame</code><span class=\"sep\"></span><code class=\"docstring\">Everything holds. </code>",
+ "240":
+ "<code>Apodictic.Model.barter_reverse_valuations_applies :\n  Model.barterOk.Prefers false false (Model.barterOk.ServedBy false false {true})\n      (Model.barterOk.ServedBy false false {false}) ∧\n    Model.barterOk.Prefers true false (Model.barterOk.ServedBy true false {false})\n      (Model.barterOk.ServedBy true false {true})</code><span class=\"sep\"></span><code class=\"docstring\">**Non-vacuity: the exchange is handed to `reverse_valuations`.** </code>",
  "24":
  "<code>Singleton.singleton.{u, v} {α : outParam (Type u)} {β : Type v} [self : Singleton α β] : α → β</code><span class=\"sep\"></span><code class=\"docstring\">`singleton x` is a collection with the single element `x` (notation: `{x}`). \n\nConventions for notations in identifiers:\n\n * The recommended spelling of `{x}` in identifiers is `singleton`.</code>",
  "239":
- "<code>Bool.false : Bool</code><span class=\"sep\"></span><code class=\"docstring\">The Boolean value `false`, not to be confused with the proposition `False`. </code>",
- "238":
- "<code>Apodictic.Model.barterOk : ActionFrame</code><span class=\"sep\"></span><code class=\"docstring\">Everything holds. </code>",
- "237":
- "<code>Apodictic.Model.barter_reverse_valuations_applies :\n  Model.barterOk.Prefers false false (Model.barterOk.ServedBy false false {true})\n      (Model.barterOk.ServedBy false false {false}) ∧\n    Model.barterOk.Prefers true false (Model.barterOk.ServedBy true false {false})\n      (Model.barterOk.ServedBy true false {true})</code><span class=\"sep\"></span><code class=\"docstring\">**Non-vacuity: the exchange is handed to `reverse_valuations`.** </code>",
- "236":
  "<code>Apodictic.MutualBenefit.BetterOffLaterWithoutRanking : Prop</code><span class=\"sep\"></span><code class=\"docstring\">The later-judged statement with the ranking condition dropped. False\nwhere the agent changes his mind — refuted by construction in\n`Apodictic.Model`. </code>",
- "235":
+ "238":
  "<code>Apodictic.Model.later_without_ranking_fails : ¬MutualBenefit.BetterOffLaterWithoutRanking</code><span class=\"sep\"></span><code class=\"docstring\">**Without the ranking condition, the later-judged statement fails.** A\ntrades freely. He believes as before. But he now wants decoration. The\nvase he gave serves it, and the typewriter he got does not. So he is\nnot better off by his later lights. </code>",
- "234":
+ "237":
  "<code>Apodictic.MutualBenefit.BetterOffLaterWithoutBeliefs : Prop</code><span class=\"sep\"></span><code class=\"docstring\">The later-judged statement with the beliefs condition dropped. False\nwhere the agent learns the good he got does less than he thought —\nrefuted by construction in `Apodictic.Model`. </code>",
- "233":
+ "236":
  "<code>Apodictic.Model.later_without_beliefs_fails : ¬MutualBenefit.BetterOffLaterWithoutBeliefs</code><span class=\"sep\"></span><code class=\"docstring\">**Without the beliefs condition, the later-judged statement fails.** A\ntrades freely. He ranks as before. But he learns the typewriter serves\nnothing. So he is not better off by his later lights. </code>",
- "232": "<code>trade.RankingHolds later</code>",
- "231": "<code>trade.BeliefsHold later</code>",
- "230":
+ "235": "<code>trade.RankingHolds later</code>",
+ "234": "<code>trade.BeliefsHold later</code>",
+ "233":
  "<code>Apodictic.MutualBenefit.better_off_judged_later {praxis : ActionFrame} (trade : Trade praxis) (later : praxis.Time)\n  (demonstrated : DemonstratedPreference trade) (voluntary : trade.Voluntary) (beliefsHold : trade.BeliefsHold later)\n  (rankingHolds : trade.RankingHolds later) : praxis.Prefers trade.agent later (trade.after later) (trade.before later)</code><span class=\"sep\"></span><code class=\"docstring\">**Better off, judged later** — the holding after ranks above the\nholding before on the agent's scale at `later`. Each holding is\ncounted by what he believes at `later`. It needs two things to have\nheld: the beliefs about the goods, and the ranking of the two\nholdings. </code>",
+ "232":
+ "<code>Apodictic.Trade.before {praxis : ActionFrame} (trade : Trade praxis) (judged : praxis.Time) : Set praxis.End</code><span class=\"sep\"></span><code class=\"docstring\">The holding before the trade, counted by the agent's beliefs at\n`judged`. </code>",
+ "231": "<code>trade.Voluntary</code>",
+ "230": "<code>DemonstratedPreference trade</code>",
  "23":
  "<code>SDiff.sdiff.{u} {α : Type u} [self : SDiff α] : α → α → α</code><span class=\"sep\"></span><code class=\"docstring\">`a \\ b` is the set difference of `a` and `b`,\nconsisting of all elements in `a` that are not in `b`.\n\n\nConventions for notations in identifiers:\n\n * The recommended spelling of `\\` in identifiers is `sdiff`.</code>",
  "229":
- "<code>Apodictic.Trade.before {praxis : ActionFrame} (trade : Trade praxis) (judged : praxis.Time) : Set praxis.End</code><span class=\"sep\"></span><code class=\"docstring\">The holding before the trade, counted by the agent's beliefs at\n`judged`. </code>",
- "228": "<code>trade.Voluntary</code>",
- "227": "<code>DemonstratedPreference trade</code>",
- "226":
  "<code>Apodictic.MutualBenefit.better_off_judged_at_trade {praxis : ActionFrame} (trade : Trade praxis)\n  (demonstrated : DemonstratedPreference trade) (voluntary : trade.Voluntary) :\n  praxis.Prefers trade.agent trade.time (trade.after trade.time) (trade.before trade.time)</code><span class=\"sep\"></span><code class=\"docstring\">**Better off, judged at the trade** — the holding after ranks\nabove the holding before. The ranking is on the scale and beliefs of\nthe moment of trading. This is Rothbard's \"shifted to a higher\nposition\", read on the scale the traders had \"before making the\nexchange\". </code>",
- "225": "<code>exchange.second.KeptServesOtherEnds</code>",
- "224": "<code>exchange.first.KeptServesOtherEnds</code>",
- "223": "<code>exchange.second.SeparableFromRest</code>",
- "222": "<code>exchange.first.SeparableFromRest</code>",
- "221": "<code>exchange.second.Voluntary</code>",
- "220": "<code>exchange.first.Voluntary</code>",
+ "228": "<code>exchange.second.KeptServesOtherEnds</code>",
+ "227": "<code>exchange.first.KeptServesOtherEnds</code>",
+ "226": "<code>exchange.second.SeparableFromRest</code>",
+ "225": "<code>exchange.first.SeparableFromRest</code>",
+ "224": "<code>exchange.second.Voluntary</code>",
+ "223": "<code>exchange.first.Voluntary</code>",
+ "222": "<code>DemonstratedPreference exchange.second</code>",
+ "221": "<code>DemonstratedPreference exchange.first</code>",
+ "220":
+ "<code>Apodictic.MutualBenefit.reverse_valuations {praxis : ActionFrame} (exchange : Exchange praxis)\n  (demonstratedA : DemonstratedPreference exchange.first) (demonstratedB : DemonstratedPreference exchange.second)\n  (voluntaryA : exchange.first.Voluntary) (voluntaryB : exchange.second.Voluntary)\n  (separableA : exchange.first.SeparableFromRest) (separableB : exchange.second.SeparableFromRest)\n  (uniqueA : exchange.first.KeptServesOtherEnds) (uniqueB : exchange.second.KeptServesOtherEnds) :\n  praxis.Prefers exchange.first.agent exchange.first.time\n      (praxis.ServedBy exchange.first.agent exchange.first.time {exchange.first.gets})\n      (praxis.ServedBy exchange.first.agent exchange.first.time {exchange.first.gives}) ∧\n    praxis.Prefers exchange.second.agent exchange.second.time\n      (praxis.ServedBy exchange.second.agent exchange.second.time {exchange.first.gives})\n      (praxis.ServedBy exchange.second.agent exchange.second.time {exchange.first.gets})</code><span class=\"sep\"></span><code class=\"docstring\">**Reverse valuations** (*MES* p. 85). In an exchange, A ranks B's\ngood above his own. B ranks A's good above his own. Each ranks on his\nown scale, by his own beliefs, at the time of his trade. </code>",
  "22":
  "<code>Insert.insert.{u, v} {α : outParam (Type u)} {γ : Type v} [self : Insert α γ] : α → γ → γ</code><span class=\"sep\"></span><code class=\"docstring\">`insert x xs` inserts the element `x` into the collection `xs`. </code>",
- "219": "<code>DemonstratedPreference exchange.second</code>",
- "218": "<code>DemonstratedPreference exchange.first</code>",
- "217":
- "<code>Apodictic.MutualBenefit.reverse_valuations {praxis : ActionFrame} (exchange : Exchange praxis)\n  (demonstratedA : DemonstratedPreference exchange.first) (demonstratedB : DemonstratedPreference exchange.second)\n  (voluntaryA : exchange.first.Voluntary) (voluntaryB : exchange.second.Voluntary)\n  (separableA : exchange.first.SeparableFromRest) (separableB : exchange.second.SeparableFromRest)\n  (uniqueA : exchange.first.KeptServesOtherEnds) (uniqueB : exchange.second.KeptServesOtherEnds) :\n  praxis.Prefers exchange.first.agent exchange.first.time\n      (praxis.ServedBy exchange.first.agent exchange.first.time {exchange.first.gets})\n      (praxis.ServedBy exchange.first.agent exchange.first.time {exchange.first.gives}) ∧\n    praxis.Prefers exchange.second.agent exchange.second.time\n      (praxis.ServedBy exchange.second.agent exchange.second.time {exchange.first.gives})\n      (praxis.ServedBy exchange.second.agent exchange.second.time {exchange.first.gets})</code><span class=\"sep\"></span><code class=\"docstring\">**Reverse valuations** (*MES* p. 85). In an exchange, A ranks B's\ngood above his own. B ranks A's good above his own. Each ranks on his\nown scale, by his own beliefs, at the time of his trade. </code>",
- "216":
+ "219":
  "<code>self.second.gives = self.first.gets</code><span class=\"sep\"></span><code class=\"docstring\">What B gives, A gets. </code>",
- "215":
+ "218":
  "<code>Apodictic.Trade.gives {praxis : ActionFrame} (self : Trade praxis) : praxis.Means</code><span class=\"sep\"></span><code class=\"docstring\">The good given up. </code>",
- "214":
+ "217":
  "<code>Apodictic.Exchange.first {praxis : ActionFrame} (self : Exchange praxis) : Trade praxis</code><span class=\"sep\"></span><code class=\"docstring\">A's side. </code>",
- "213":
+ "216":
  "<code>Apodictic.Trade.gets {praxis : ActionFrame} (self : Trade praxis) : praxis.Means</code><span class=\"sep\"></span><code class=\"docstring\">The good received. </code>",
- "212":
+ "215":
  "<code>Apodictic.Exchange.second {praxis : ActionFrame} (self : Exchange praxis) : Trade praxis</code><span class=\"sep\"></span><code class=\"docstring\">B's side. </code>",
- "211": "<code>Exchange praxis</code>",
- "210":
+ "214": "<code>Exchange praxis</code>",
+ "213":
  "<code>self.second.gets = self.first.gives</code><span class=\"sep\"></span><code class=\"docstring\">What A gives, B gets. </code>",
+ "212":
+ "<code>Trade praxis</code><span class=\"sep\"></span><code class=\"docstring\">B's side. </code>",
+ "211":
+ "<code>Trade praxis</code><span class=\"sep\"></span><code class=\"docstring\">A's side. </code>",
+ "210":
+ "<code>Apodictic.Exchange.mk {praxis : ActionFrame} (first second : Trade praxis) (swap_gives : second.gets = first.gives)\n  (swap_gets : second.gives = first.gets) : Exchange praxis</code>",
  "21":
  "<code>Apodictic.ActionFrame.Prefers (self : ActionFrame) : self.Agent → self.Time → Set self.End → Set self.End → Prop</code><span class=\"sep\"></span><code class=\"docstring\">`Prefers agent time X Y`: at that time, the agent values the\nbundle of ends `X` above the bundle `Y`. This is the ranking behind\nthe agent's choices. It is read as strict. But that reading is not\nbuilt in: NO properties are imposed on this relation here, strict or\notherwise. A theorem that needs one says so. Asymmetry, for one,\nenters as a claim the theorems that use it carry\n(`AsymmetricPreference`).\n\nThe ranking is kept apart from what the agent actually does. Three\nclaims tie the two. Two run from an act to the ranking.\n`DemonstratedPreference` is stated of a trade.\n`DemonstratedTimePreference` is stated of an act across dates. One\nruns the other way, from the ranking to what he does with a stock.\n`ActsInOrder` is stated of an actual allocation. Each is asserted of\nthe one trade, act or allocation a theorem is handed, never of every\nact. That follows a rule of method set out under *The other\nfindings*.\n\nThe relation ranges over SETS of ends rather than single ends. The\ntradition draws no line between an end and a composite of ends. An\nend is \"atomic\", a single end, only relative to an action: it is one\nthis action does not divide further. That is the same relativity as\nthe size of a unit of supply, which is whatever enters the action\nas one thing (*MES* p. 28; see `Stock`). So there is ONE ranking, over bundles at whatever grain the problem has. An\nend in the ordinary sense is a bundle with one member\n(`PrefersEnd`). Independence of uses (`IndependentUses`, under *The\nconditions*) is bundle preference breaking down into preference\nbetween ends. A preference between two bundles that differ in exactly\none end carries down to a preference between those two ends. A\nrelation\non single ends has no bundles to break down, so it could not state\nthat condition at all. Ranging over bundles is what lets independence\nof uses be a named hypothesis, instead of something the vocabulary\nquietly enforces.\n\nAudit note on shape: an assumption can hide in the shape of a\nstructure, which fields it has and their types, where no signature\nshows it. Here a bundle is a `Set`, so it carries no multiplicity and\nno order. That is noted here, not judged. </code>",
  "209":
- "<code>Trade praxis</code><span class=\"sep\"></span><code class=\"docstring\">B's side. </code>",
- "208":
- "<code>Trade praxis</code><span class=\"sep\"></span><code class=\"docstring\">A's side. </code>",
- "207":
- "<code>Apodictic.Exchange.mk {praxis : ActionFrame} (first second : Trade praxis) (swap_gives : second.gets = first.gives)\n  (swap_gets : second.gives = first.gets) : Exchange praxis</code>",
- "206":
  "<code>Apodictic.Exchange (praxis : ActionFrame) : Type</code><span class=\"sep\"></span><code class=\"docstring\">A two-party exchange. It is two trades, each party giving what\nthe other gets. \"A gives up a good to B in exchange for a good that B\ngives up to A\" (*MES* p. 85). No theorem in the library uses that A\nand B are two people. None uses that the two trades are made at one\nmoment. An `Exchange` does not require either. </code>",
- "205":
+ "208":
  "<code>Set praxis.End</code><span class=\"sep\"></span><code class=\"docstring\">What refusing would have left him with, as ends. </code>",
- "204":
+ "207":
  "<code>Set praxis.Means</code><span class=\"sep\"></span><code class=\"docstring\">The rest of the agent's holding, untouched by the trade. </code>",
- "203":
+ "206":
  "<code>praxis.Means</code><span class=\"sep\"></span><code class=\"docstring\">The good received. </code>",
- "202":
+ "205":
  "<code>praxis.Means</code><span class=\"sep\"></span><code class=\"docstring\">The good given up. </code>",
- "201":
+ "204":
  "<code>praxis.Time</code><span class=\"sep\"></span><code class=\"docstring\">When the trade is made. </code>",
- "200":
+ "203":
  "<code>praxis.Agent</code><span class=\"sep\"></span><code class=\"docstring\">The trading party. </code>",
+ "202":
+ "<code>Apodictic.Trade.mk {praxis : ActionFrame} (agent : praxis.Agent) (time : praxis.Time) (gives gets : praxis.Means)\n  (kept : Set praxis.Means) (refusal : Set praxis.End) : Trade praxis</code>",
+ "201":
+ "<code class=\"docstring\">A type universe. `Type ≡ Type 0`, `Type u ≡ Sort (u + 1)`. </code>",
+ "200": "<code>Set praxis.Means</code>",
  "20":
  "<code>Apodictic.Stock.serves {praxis : ActionFrame} {agent : praxis.Agent} {time : praxis.Time}\n  (self : Stock praxis agent time) : Set praxis.End</code><span class=\"sep\"></span><code class=\"docstring\">The ends this good can serve, by the agent's lights. </code>",
  "2":
  "<code>Apodictic.ActionFrame : Type 1</code><span class=\"sep\"></span><code class=\"docstring\">The vocabulary everything else is built from: bare types and bare\nrelations. Nothing here has any property. Preference is not assumed\ntransitive. It is not assumed to rank every pair. `Time` is not\nassumed ordered. A property gets added only when some theorem forces\nit. Every such forcing is a finding. </code>",
  "199":
- "<code>Apodictic.Trade.mk {praxis : ActionFrame} (agent : praxis.Agent) (time : praxis.Time) (gives gets : praxis.Means)\n  (kept : Set praxis.Means) (refusal : Set praxis.End) : Trade praxis</code>",
- "198":
- "<code class=\"docstring\">A type universe. `Type ≡ Type 0`, `Type u ≡ Sort (u + 1)`. </code>",
- "197": "<code>Set praxis.Means</code>",
- "196":
  "<code>Apodictic.ActionFrame.ServedBy (praxis : ActionFrame) (agent : praxis.Agent) (time : praxis.Time)\n  (goods : Set praxis.Means) : Set praxis.End</code><span class=\"sep\"></span><code class=\"docstring\">The ends the agent believes, at that time, that some good in\n`goods` can serve. A holding counts for this bundle. </code>",
- "195":
+ "198":
  "<code>Apodictic.Temporal.LadderJudgedLaterFromOrder : Prop</code><span class=\"sep\"></span><code class=\"docstring\">**The ladder, judged on the later scale, from acting in order,\ncomparability and asymmetry at both times** — written out as a statement in its own\nright (in Lean, a `Prop`). That way it can be shown false: a small\nframe is built in which every hypothesis holds and the conclusion\nfails (`Apodictic.Model.later_judged_ladder_fails`).\n\nGranted at BOTH times:\n\n- Acting in order.\n- Comparability of the good's ends.\n- Asymmetry of preference.\n\nGranted across the two times:\n\n- The supply grew by one.\n- The good is believed to serve the same ends.\n\nNot granted: any relation between the two scales. The statement is\nfalse in a frame where the scale reverses between the two times. Both\nauthors say that situation cannot be excluded. </code>",
- "194": "<code>earlier.NoNewUses later</code>",
- "193": "<code>earlier.ComparableServiceable</code>",
- "192": "<code>ActsInOrder before</code>",
- "191": "<code>Allocation later</code>",
- "190": "<code>Allocation earlier</code>",
+ "197": "<code>earlier.NoNewUses later</code>",
+ "196": "<code>earlier.ComparableServiceable</code>",
+ "195": "<code>ActsInOrder before</code>",
+ "194": "<code>Allocation later</code>",
+ "193": "<code>Allocation earlier</code>",
+ "192":
+ "<code>Apodictic.Temporal.Ladder {praxis : ActionFrame} {agent : praxis.Agent} {earlierTime laterTime : praxis.Time}\n  {earlier : Stock praxis agent earlierTime} {later : Stock praxis agent laterTime} (before : Allocation earlier)\n  (after : Allocation later) (judged : praxis.Time) : Prop</code><span class=\"sep\"></span><code class=\"docstring\">**Mises's ladder as a history**, judged on the scale of a stated\ntime.\n\n\"If the supply available increases from n–1 units to n units, the\nincrement can be employed only for the removal of a want which is\nless urgent or less painful than the least urgent or least painful\namong all those wants which could be removed by means of the supply\nn–1\" (*Human Action*, ch. VII, §1).\n\nTwo phrases are read as history:\n\n- \"could be removed by means of the supply n–1\" is read as WAS\n  removed by it, at the earlier time.\n- \"the increment can be employed\" is read as what the later\n  allocation serves that the earlier did not.\n\nBesides the two allocations, the definition takes a time, named\n`judged`. It is the time whose scale ranks the two wants. Mises's\nsentence does not say which. The choice matters. Judged on the earlier\nscale, the ladder is a theorem (`ladder_judged_earlier`). Judged on\nthe later scale, it does not follow, even with acting in order,\ncomparability and asymmetry granted at both times\n(`LadderJudgedLaterFromOrder`, shown false in\n`Apodictic.Model.later_judged_ladder_fails`). </code>",
+ "191":
+ "<code>EmptyCollection.emptyCollection.{u} {α : Type u} [self : EmptyCollection α] : α</code><span class=\"sep\"></span><code class=\"docstring\">`∅` or `{}` is the empty set or empty collection.\nIt is supported by the `EmptyCollection` typeclass. \n\nConventions for notations in identifiers:\n\n * The recommended spelling of `{}` in identifiers is `empty`.\n\n * The recommended spelling of `∅` in identifiers is `empty`.</code>",
+ "190":
+ "<code>Apodictic.Model.marginStock : Stock Model.Margin () ()</code><span class=\"sep\"></span><code class=\"docstring\">Two units, four serviceable ends. </code>",
  "19":
  "<code>Apodictic.AllocationPlan.wouldServe {praxis : ActionFrame} {agent : praxis.Agent} {time : praxis.Time}\n  {stock : Stock praxis agent time} (self : AllocationPlan stock) : Finset praxis.Means → Finset praxis.End</code><span class=\"sep\"></span><code class=\"docstring\">The ends the agent would serve with exactly the units in\n`subStock`, and no others. </code>",
  "189":
- "<code>Apodictic.Temporal.Ladder {praxis : ActionFrame} {agent : praxis.Agent} {earlierTime laterTime : praxis.Time}\n  {earlier : Stock praxis agent earlierTime} {later : Stock praxis agent laterTime} (before : Allocation earlier)\n  (after : Allocation later) (judged : praxis.Time) : Prop</code><span class=\"sep\"></span><code class=\"docstring\">**Mises's ladder as a history**, judged on the scale of a stated\ntime.\n\n\"If the supply available increases from n–1 units to n units, the\nincrement can be employed only for the removal of a want which is\nless urgent or less painful than the least urgent or least painful\namong all those wants which could be removed by means of the supply\nn–1\" (*Human Action*, ch. VII, §1).\n\nTwo phrases are read as history:\n\n- \"could be removed by means of the supply n–1\" is read as WAS\n  removed by it, at the earlier time.\n- \"the increment can be employed\" is read as what the later\n  allocation serves that the earlier did not.\n\nBesides the two allocations, the definition takes a time, named\n`judged`. It is the time whose scale ranks the two wants. Mises's\nsentence does not say which. The choice matters. Judged on the earlier\nscale, the ladder is a theorem (`ladder_judged_earlier`). Judged on\nthe later scale, it does not follow, even with acting in order,\ncomparability and asymmetry granted at both times\n(`LadderJudgedLaterFromOrder`, shown false in\n`Apodictic.Model.later_judged_ladder_fails`). </code>",
+ "<code>Unit.unit : Unit</code><span class=\"sep\"></span><code class=\"docstring\">The only element of the unit type.\n\nIt can be written as an empty tuple: `()`.\n</code>",
  "188":
- "<code>Apodictic.Model.marginStock : Stock Model.Margin () ()</code><span class=\"sep\"></span><code class=\"docstring\">Two units, four serviceable ends. </code>",
+ "<code>Apodictic.Model.Margin : ActionFrame</code><span class=\"sep\"></span><code class=\"docstring\">Four serviceable ends, of which two are never reached. </code>",
  "187":
  "<code>Apodictic.Model.marginPlan : AllocationPlan Model.marginStock</code><span class=\"sep\"></span><code class=\"docstring\">Serve the most urgent ends first, as many as there are units —\ncapped at two, so ends 3 and 4 are never served. </code>",
  "186":
@@ -729,7 +731,7 @@
  "141":
  "<code>Apodictic.Stock.NoNewUses {praxis : ActionFrame} {agent : praxis.Agent} {earlierTime laterTime : praxis.Time}\n  (earlier : Stock praxis agent earlierTime) (later : Stock praxis agent laterTime) : Prop</code><span class=\"sep\"></span><code class=\"docstring\">**The good is believed to serve no new use** — whatever the good is\nbelieved to serve at the later moment, it was believed to serve at\nthe earlier one. The later stock's serviceable ends are among the\nearlier stock's.\n\nIt is a situational condition. It is the one condition on the history\nreading that spans two moments. It runs one way. It is about BELIEF\nabout the good, not about the scale of values. Between the two moments\nthe man learns no new use for the good.\n\nIts theorem is the ladder judged on the earlier scale\n(`Apodictic.Temporal.ladder_judged_earlier`). That theorem ranks a\nwant on the earlier scale, the ranking he held at the earlier moment.\nThe want is one served at the later moment and not at the earlier\none. Where the supply grew by one unit between the two moments\n(`Apodictic.Stock.Grows`), it is the want the added unit goes to. The\ntheorem does not need the growth as a hypothesis. That want has to be\namong the wants the good was believed able to serve at the earlier\nmoment. Only of those wants do the theorem's other two hypotheses\nspeak: comparability (`earlier.ComparableServiceable`) and acting in\norder (`ActsInOrder before`). This condition puts it there. Where he does learn a new use, that theorem\nis silent.\n\nDoes not say that the good's uses stay the same. A use believed in\nearlier may be dropped later. It says nothing about the scale at\neither moment. It says nothing about which units are held. Nor does\nit say which moment came first. Read as a history, the earlier moment\ncomes first, and \"learns\" is said in that reading.\nIn the Lean, \"earlier\" and \"later\" only name its two arguments. The one\nway it runs is the inclusion: later uses among earlier ones. The\nframe (`ActionFrame`) puts no order on its times (see\n`Apodictic.Stock.Grows`). It is carried by\n`Apodictic.Temporal.ladder_judged_earlier` and by nothing else. </code>",
  "140":
- "<code>Apodictic.Model.rothbard_premise_holds_where_mises_is_silent :\n  SwapDominant Model.marginPlan ∧ ¬Model.marginStock.ComparableServiceable</code><span class=\"sep\"></span><code class=\"docstring\">**A situation where Rothbard's premise holds and Mises's route\ndoes not apply.**\n\nSwap dominance (`SwapDominant`) holds for this agent. Comparability\n(`ComparableServiceable`) fails. So `Mises.ladder_from_order` does not\napply at all: its premise is unavailable.\n\nComparability is a condition. So this is what \"Mises's law covers\nfewer situations\" means concretely. It means an agent with two ends he\nhas never had occasion to rank against each other. Suppose\ncomparability were a claim. Then praxeology would assert that no such\nagent exists. This frame would then be a counter-example to the claim,\nnot a gap in the theorem's reach. </code>",
+ "<code>Apodictic.Model.rothbard_law_applies_where_mises_is_silent :\n  SwapDominant Model.marginPlan ∧\n    Model.Margin.IndependentUses () () ∧\n      Model.marginPlan.Homogeneous ∧\n        Model.marginStock.OneMore ∅ {1} ∧\n          Model.marginStock.OneMore {1} {1, 2} ∧ ¬Model.marginStock.ComparableServiceable</code><span class=\"sep\"></span><code class=\"docstring\">**A situation where Rothbard's law applies and Mises's route does\nnot.**\n\nEvery premise of Rothbard's law holds here, in both its forms. Swap\ndominance (`SwapDominant`) holds. Uses are independent\n(`IndependentUses`). Units are interchangeable (`Homogeneous`). And\nthere are two one-unit steps in a row (`OneMore`): from no units to\none, and from one to two. So `marginal_utility` and\n`marginal_utility_chain` both apply to this frame, and not vacuously.\n\nComparability (`ComparableServiceable`) fails. So\n`Mises.ladder_from_order` does not apply at all: its premise is\nunavailable.\n\nComparability is a condition. So this is what \"Mises's law covers\nfewer situations\" means concretely. It means an agent with two ends he\nhas never had occasion to rank against each other. Suppose\ncomparability were a claim. Then praxeology would assert that no such\nagent exists. This frame would then be a counter-example to the claim,\nnot a gap in the theorem's reach. </code>",
  "14": "<code>Finset praxis.Means</code>",
  "139":
  "<code>Apodictic.served_over_unserved {praxis : ActionFrame} [DecidableEq praxis.End] {agent : praxis.Agent}\n  {time : praxis.Time} {stock : Stock praxis agent time} (plan : AllocationPlan stock) (dominance : SwapDominant plan)\n  (independent : praxis.IndependentUses agent time) (subStock : Finset praxis.Means) (onHand : subStock ⊆ stock.units)\n  (served : praxis.End) :\n  served ∈ plan.wouldServe subStock →\n    ∀ unserved ∈ stock.serves, unserved ∉ plan.wouldServe subStock → praxis.PrefersEnd agent time served unserved</code><span class=\"sep\"></span><code class=\"docstring\">**Served over unserved** — the workhorse. Take any sub-stock on\nhand. Every end the agent would serve with it is preferred to every\nend the good could serve but he would leave unserved.\n\nIt needs the hypothesis of independence of uses\n(`IndependentUses agent time`). That hypothesis is what carries a\npreference between two bundles down to a preference between two ends.\n\nThis theorem is everything `SwapDominant` gives about single ends.\nSwap dominance says nothing beyond its single swaps. Each swap\nit speaks of yields a preference between two bundles that differ in\nexactly one place. Independence of uses turns that into a preference between the\ntwo ends: the served end over the unserved one. This theorem covers\nevery such swap: every sub-stock on hand, every served end, every\nunserved end the good could serve. It is more than Rothbard says. It\nsets a served end against ANY unserved end the good could serve, not\nonly against the one the next unit would reach.\n\nHow the proof goes. Swap dominance says the served bundle beats the\nbundle with `unserved` swapped in for `served`. Write the served bundle\nas the end `served` together with the rest of the bundle\n(`insert_sdiff_self_of_mem`). The swapped bundle is the end `unserved`\ntogether with that same rest. Neither end is in the rest. `served`\nwas taken out of it. `unserved` is not served at this sub-stock, and\nthe rest is part of what is served there. So the two\nbundles differ in exactly one place. Independence of uses reads the\npreference between those two ends off that. </code>",

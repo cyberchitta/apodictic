@@ -755,12 +755,12 @@ theorem servedInOrder_not_entail_swapDominant :
 
 #print axioms servedInOrder_not_entail_swapDominant
 
-/-! ## Where Mises's law is silent and Rothbard's premise holds
+/-! ## Where Mises's law is silent and Rothbard's law applies
 
 If `ComparableServiceable` is a situational CONDITION rather than a
 claim, then the Mises route applies to fewer situations than the
-Rothbard route. This frame is one of them: Rothbard's premise, swap
-dominance, holds, and Mises's condition fails.
+Rothbard route. This frame is one of them: Rothbard's law applies,
+and Mises's condition fails.
 
 The frame is not arbitrary, and the constraint on building it is
 itself the finding. Swap dominance compares the served bundle with
@@ -898,12 +898,37 @@ theorem margin_independentUses (agent : Margin.Agent) (time : Margin.Time) :
 
 #print axioms margin_independentUses
 
-/-- **A situation where Rothbard's premise holds and Mises's route
-does not apply.**
+/-- Units are interchangeable here: what the plan would serve depends
+only on how many units it is given. -/
+theorem margin_homogeneous : marginPlan.Homogeneous := by
+  intro fewer _ more _ hcard
+  show Finset.Icc 1 (min fewer.card 2) = Finset.Icc 1 (min more.card 2)
+  rw [hcard]
 
-Swap dominance (`SwapDominant`) holds for this agent. Comparability
-(`ComparableServiceable`) fails. So `Mises.ladder_from_order` does not
-apply at all: its premise is unavailable.
+/-- The first one-unit step: from no units to one. -/
+theorem margin_first_step : marginStock.OneMore ∅ {1} := by
+  refine ⟨Finset.empty_subset _, ?_, rfl⟩
+  show ({1} : Finset ℕ) ⊆ {1, 2}
+  exact Finset.singleton_subset_iff.mpr (Finset.mem_insert_self 1 {2})
+
+/-- The second one-unit step: from one unit to two. -/
+theorem margin_second_step : marginStock.OneMore {1} {1, 2} := by
+  refine ⟨?_, Finset.Subset.refl _, rfl⟩
+  exact Finset.singleton_subset_iff.mpr (Finset.mem_insert_self 1 {2})
+
+/-- **A situation where Rothbard's law applies and Mises's route does
+not.**
+
+Every premise of Rothbard's law holds here, in both its forms. Swap
+dominance (`SwapDominant`) holds. Uses are independent
+(`IndependentUses`). Units are interchangeable (`Homogeneous`). And
+there are two one-unit steps in a row (`OneMore`): from no units to
+one, and from one to two. So `marginal_utility` and
+`marginal_utility_chain` both apply to this frame, and not vacuously.
+
+Comparability (`ComparableServiceable`) fails. So
+`Mises.ladder_from_order` does not apply at all: its premise is
+unavailable.
 
 Comparability is a condition. So this is what "Mises's law covers
 fewer situations" means concretely. It means an agent with two ends he
@@ -911,11 +936,14 @@ has never had occasion to rank against each other. Suppose
 comparability were a claim. Then praxeology would assert that no such
 agent exists. This frame would then be a counter-example to the claim,
 not a gap in the theorem's reach. -/
-theorem rothbard_premise_holds_where_mises_is_silent :
-    SwapDominant marginPlan ∧ ¬ marginStock.ComparableServiceable :=
-  ⟨margin_swapDominant, margin_not_comparable⟩
+theorem rothbard_law_applies_where_mises_is_silent :
+    SwapDominant marginPlan ∧ Margin.IndependentUses () () ∧
+      marginPlan.Homogeneous ∧ marginStock.OneMore ∅ {1} ∧
+      marginStock.OneMore {1} {1, 2} ∧ ¬ marginStock.ComparableServiceable :=
+  ⟨margin_swapDominant, margin_independentUses () (), margin_homogeneous,
+    margin_first_step, margin_second_step, margin_not_comparable⟩
 
-#print axioms rothbard_premise_holds_where_mises_is_silent
+#print axioms rothbard_law_applies_where_mises_is_silent
 
 /-! ## The temporal reading: a scale that reverses between two times
 

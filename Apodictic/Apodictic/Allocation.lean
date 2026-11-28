@@ -154,9 +154,9 @@ hand. Every end the plan would serve with it is preferred to every end
 the good can serve that the plan would leave unserved with it
 (`Apodictic.served_over_unserved`). So where both hold, this condition
 can fail only for a pair that no sub-stock splits: at every sub-stock,
-the plan serves both or neither. A frame where swap dominance holds
-and this condition fails is built in
-`Apodictic.Model.rothbard_premise_holds_where_mises_is_silent`. -/
+the plan serves both or neither. A frame where both hold and this
+condition fails is built in
+`Apodictic.Model.rothbard_law_applies_where_mises_is_silent`. -/
 def Stock.ComparableServiceable {praxis : ActionFrame} {agent : praxis.Agent}
     {time : praxis.Time} (stock : Stock praxis agent time) : Prop :=
   ∀ one ∈ stock.serves, ∀ other ∈ stock.serves, one ≠ other →

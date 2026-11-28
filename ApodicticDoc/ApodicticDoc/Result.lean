@@ -1761,8 +1761,8 @@ for the weaker premise with comparability of wants
 asks less of the agent's plan and more of the agent's value scale.
 Comparability is a condition, not a claim. So the price is paid in
 situations: where comparability fails, Mises's route is silent. There
-are agents for whom Rothbard's premise holds and Mises's route does
-not apply. The gap is narrow. Why it is narrow is itself a small
+are agents to whom Rothbard's law applies and Mises's route does
+not. The gap is narrow. Why it is narrow is itself a small
 finding. Swap dominance, with independence of uses (`IndependentUses`),
 already ranks each served want against each unserved one the good
 could reach (`served_over_unserved`, under
@@ -1772,7 +1772,7 @@ Comparability can then fail only for a pair that no sub-stock splits:
 at every sub-stock, the plan serves both or neither. That is why the
 gap is narrow.
 
-{docstring Apodictic.Model.rothbard_premise_holds_where_mises_is_silent}
+{docstring Apodictic.Model.rothbard_law_applies_where_mises_is_silent}
 
 *Where this leaves the question.* {ref "finding"}[The finding] left
 one question. May praxeology help itself to a standing plan? A
