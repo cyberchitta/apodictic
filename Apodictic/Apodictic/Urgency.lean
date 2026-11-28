@@ -70,17 +70,7 @@ two ends: the served end over the unserved one. This theorem covers
 every such swap: every sub-stock on hand, every served end, every
 unserved end the good could serve. It is more than Rothbard says. It
 sets a served end against ANY unserved end the good could serve, not
-only against the one the next unit would reach.
-
-How the proof goes. Swap dominance says the served bundle beats the
-bundle with `unserved` swapped in for `served`. Write the served bundle
-as the end `served` together with the rest of the bundle
-(`insert_sdiff_self_of_mem`). The swapped bundle is the end `unserved`
-together with that same rest. Neither end is in the rest. `served`
-was taken out of it. `unserved` is not served at this sub-stock, and
-the rest is part of what is served there. So the two
-bundles differ in exactly one place. Independence of uses reads the
-preference between those two ends off that. -/
+only against the one the next unit would reach. -/
 theorem served_over_unserved {praxis : ActionFrame} [DecidableEq praxis.End]
     {agent : praxis.Agent} {time : praxis.Time}
     {stock : Stock praxis agent time}
