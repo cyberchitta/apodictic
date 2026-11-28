@@ -2342,6 +2342,8 @@ than workers are willing. -/
 theorem jobs_surplus : jobs.demanded 9 < jobs.supplied 9 :=
   jobs.demanded_lt_supplied ordinary_clears (by decide) jobs_between
 
+/-- No price clears a market of one buyer who would pay at most 1 and
+two sellers who would each take 1. -/
 theorem wholeUnits_never_clears (p : ℕ) : ¬ wholeUnits.Clears p := by
   match p with
   | 0 => unfold Market.Clears; decide
@@ -2366,6 +2368,8 @@ theorem wholeUnits_never_clears (p : ℕ) : ¬ wholeUnits.Clears p := by
     rw [hd, hs] at h
     exact absurd h (by decide)
 
+/-- In `unlike`, buyer A would pay 10 for seller A's unit and 3 for
+seller B's: the units are not homogeneous. -/
 theorem unlike_not_homogeneous : ¬ unlike.Homogeneous := by
   intro h
   have := h buyerA (by decide) sellerA (by decide) sellerB (by decide)
@@ -2384,6 +2388,88 @@ theorem unlike_shortage : unlike.supplied 5 ≤ unlike.demanded 5 :=
 #print axioms unlike_shortage
 
 end PriceControl
+
+/-!
+## Price controls: Rothbard's horse market
+
+Rothbard's own two-sided market (*MES* pp. 112–118): nine buyers of
+horses with maximum buying prices, eight sellers with minimum selling
+prices, in barrels of fish, the horses "considered by all parties as
+homogeneous units of the same good" (p. 112). His Table 2 (p. 115) is
+recomputed from the two lists (`table2`), reading both limits as
+inclusive; every row matches. The market clears at 89, his
+equilibrium price, and at 84 the static inequality is handed the
+market: two horses offered, eight wanted, his own figures (p. 117).
+Nothing depends on it.
+-/
+
+namespace HorseMarket
+
+/-- Rothbard's buyers X1–X9 and sellers Z1–Z8. -/
+inductive Trader
+  | X1 | X2 | X3 | X4 | X5 | X6 | X7 | X8 | X9
+  | Z1 | Z2 | Z3 | Z4 | Z5 | Z6 | Z7 | Z8
+  deriving DecidableEq
+
+/-- A frame with traders and nothing else: the market's data are its
+limit prices, given. -/
+abbrev frame : ActionFrame where
+  Agent := Trader
+  End := Unit
+  Means := Unit
+  Time := Unit
+  Believes _ _ _ _ := False
+  Prefers _ _ _ _ := False
+
+open Trader
+
+/-- The maximum buying prices (p. 112) and minimum selling prices
+(p. 113). A buyer's maximum is the same for every horse. -/
+def rothbard : Market frame () ℕ where
+  buyers := {X1, X2, X3, X4, X5, X6, X7, X8, X9}
+  sellers := {Z1, Z2, Z3, Z4, Z5, Z6, Z7, Z8}
+  topPrice buyer _ := match buyer with
+    | X1 => 100 | X2 => 98 | X3 => 95 | X4 => 91 | X5 => 89
+    | X6 => 88 | X7 => 86 | X8 => 85 | _ => 83
+  floorPrice seller := match seller with
+    | Z1 => 81 | Z2 => 83 | Z3 => 85 | Z4 => 88 | Z5 => 89
+    | Z6 => 90 | Z7 => 92 | _ => 96
+
+/-- Rothbard's Table 2 (p. 115): price, supplied, demanded. -/
+def table2 : List (ℕ × ℕ × ℕ) :=
+  [(80, 0, 9), (81, 1, 9), (82, 1, 9), (83, 2, 9), (84, 2, 8), (85, 3, 8),
+   (86, 3, 7), (87, 3, 6), (88, 4, 6), (89, 5, 5), (90, 6, 4), (91, 6, 4),
+   (92, 7, 3), (93, 7, 3), (94, 7, 3), (95, 7, 3), (96, 8, 2), (97, 8, 2),
+   (98, 8, 2), (99, 8, 1), (100, 8, 1), (101, 8, 0)]
+
+/-- Every row of Table 2 is what the schedules count, with both limits
+inclusive. -/
+theorem table2_matches :
+    ∀ row ∈ table2, rothbard.supplied row.1 = row.2.1 ∧
+      rothbard.demanded row.1 = row.2.2 := by
+  decide
+
+theorem rothbard_homogeneous : rothbard.Homogeneous := by
+  intro buyer _ seller _ other _
+  rfl
+
+/-- 89 clears: five horses offered, five wanted (p. 116). -/
+theorem rothbard_clears : rothbard.Clears 89 := by unfold Market.Clears; decide
+
+/-- X7, who would pay 86, is willing at 84 and not at 89. -/
+theorem rothbard_between : rothbard.Between 84 89 := by
+  left
+  exact ⟨X7, by decide, by decide, by decide⟩
+
+/-- The strict static inequality, handed Rothbard's market: at 84 fewer
+horses are offered than wanted. -/
+theorem rothbard_shortage : rothbard.supplied 84 < rothbard.demanded 84 :=
+  rothbard.supplied_lt_demanded rothbard_clears (by decide) rothbard_between
+
+#print axioms table2_matches
+#print axioms rothbard_shortage
+
+end HorseMarket
 
 end Model
 end Apodictic

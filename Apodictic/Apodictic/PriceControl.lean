@@ -118,8 +118,8 @@ theorem supplied_lt {p clearing : Price} (below : p ≤ clearing)
   · intro hsub
     exact hp (Finset.mem_filter.mp (hsub (Finset.mem_filter.mpr ⟨hseller, hc⟩))).2
 
-/-- **The static inequality, strict.** Below a clearing
-price, with someone between the two prices, quantity supplied is
+/-- **The static inequality, strict.** At or below a
+clearing price, with someone between the two prices, quantity supplied is
 strictly less than quantity demanded. -/
 theorem supplied_lt_demanded {p clearing : Price} (clears : market.Clears clearing)
     (below : p ≤ clearing) (between : market.Between p clearing) :
@@ -136,7 +136,7 @@ theorem supplied_lt_demanded {p clearing : Price} (clears : market.Clears cleari
       _ = market.demanded clearing := clears.symm
       _ ≤ market.demanded p := market.demanded_antitone below
 
-/-- **The mirror, strict.** Above a clearing price, with someone between
+/-- **The mirror, strict.** At or above a clearing price, with someone between
 — a buyer willing at `clearing` and not at `p`, or a seller willing at
 `p` and not at `clearing` — quantity demanded is strictly less than
 quantity supplied. -/
