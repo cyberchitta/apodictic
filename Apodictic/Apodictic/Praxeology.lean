@@ -521,11 +521,10 @@ satisfaction". Rothbard, *MES*, p. 307: "Any action demonstrates choice
 based on preference: preference for one alternative over others."
 
 Status: explicit-in-tradition. Mises states it, in the same paragraph
-as his regress. The regress runs on a premise it does not state: that
-an agent with no preference for the sooner postpones. This claim is
-that premise read the other way round. It is carried by
-`Apodictic.TimePreference.consumption_reveals` and by Mises's regress
-(`Apodictic.TimePreference.regress`).
+as his regress. It is carried by
+`Apodictic.TimePreference.consumption_reveals`. Mises's regress
+(`Apodictic.TimePreference.regress`) does not carry it: the regress
+needs only `NoConsumingWithoutPreference`, which this claim gives.
 
 Does not say:
 
@@ -541,6 +540,45 @@ structure DemonstratedTimePreference {praxis : DatedFrame}
     praxis.SameSatisfaction act.agent act.chosen later →
     praxis.Before (praxis.attained act.chosen) (praxis.attained later) →
     praxis.PrefersEnd act.agent act.time act.chosen later
+
+/-- **No consuming without a preference** — an act that takes a
+satisfaction and forgoes the same satisfaction later is not the act of
+an agent who, at the time of acting, lacks a preference for the sooner.
+
+The weak form of `DemonstratedTimePreference`: that claim says the act
+shows the preference; this one says only that the act refutes its
+absence. Asserted of the act handed to a theorem, not of every act.
+
+Source: Mises, *Human Action*, ch. XVIII, §2: "If he were not to prefer
+satisfaction in a nearer period of the future to that in a remoter
+period, he would never consume and so satisfy wants." Rothbard, *MES*,
+p. 51: "If man, other things being equal, did not prefer satisfaction
+in the present to satisfaction in the future, he would never consume".
+
+Status: explicit-in-tradition. Both authors word the regress's first
+step this way round, from the absence of the preference to not
+consuming. Stated of one act at its own date is our-reconstruction:
+both sentences say "never", of a whole course of conduct.
+
+Does not say:
+
+1. That the agent prefers the sooner. Getting the preference from the
+   refutation of its absence needs excluded middle for that preference,
+   which the library does not assume.
+2. Anything about acts that forgo something other than the same
+   satisfaction later.
+3. That the chosen satisfaction is present, rather than merely sooner.
+4. Anything about other acts or other times. "Never" is not in it: that
+   a man without the preference would consume at no date is what the
+   regress is for. -/
+structure NoConsumingWithoutPreference {praxis : DatedFrame}
+    (act : Action praxis.toActionFrame) : Prop where
+  /-- The act refutes "no preference for what it took over the same
+  satisfaction later". -/
+  refutes : ∀ later ∈ act.forgone,
+    praxis.SameSatisfaction act.agent act.chosen later →
+    praxis.Before (praxis.attained act.chosen) (praxis.attained later) →
+    ¬ ¬ praxis.PrefersEnd act.agent act.time act.chosen later
 
 /-- **Appraisal from the past, weak form** — nobody appraises a good as
 a medium of exchange on a day unless that good changed hands, against

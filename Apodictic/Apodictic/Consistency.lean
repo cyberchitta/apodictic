@@ -1330,6 +1330,10 @@ theorem waiting_demonstrated (n : ℕ) :
     DemonstratedTimePreference (waitingConsume n) :=
   ⟨fun _ _ same sooner => ⟨_, _, rfl, rfl, same, sooner⟩⟩
 
+theorem waiting_noConsuming (n : ℕ) :
+    NoConsumingWithoutPreference (waitingConsume n) :=
+  TimePreference.noConsuming_of_demonstrated (waiting_demonstrated n)
+
 /-- **Non-vacuity: consuming reveals, in `Waiting`.** -/
 theorem waiting_consumption_reveals_applies (n : ℕ) :
     Waiting.PrefersEnd () n (0, n) (0, n + 1) :=
@@ -1354,7 +1358,7 @@ anything to carry. -/
 theorem waiting_regress_applies (n : ℕ) :
     ¬ ¬ Waiting.PrefersEnd () 0 (0, 0) (0, 1) :=
   TimePreference.regress waitingMorrows n (waitingConsume n)
-    ⟨rfl, rfl, rfl, rfl⟩ (fun _ => rfl) (waiting_demonstrated n)
+    ⟨rfl, rfl, rfl, rfl⟩ (fun _ => rfl) (waiting_noConsuming n)
     (fun k h => absurd ⟨_, _, rfl, rfl, rfl, Nat.lt_succ_self k⟩ h)
 
 /-- **On the valuation reading, the strict half of time preference is

@@ -82,8 +82,10 @@ originary interest would be tantamount to the disappearance of
 consumption").
 
 Mises's regress (`Apodictic.TimePreference.regress`), carried from the
-offers to two goods that serve them: an act of consuming that
-demonstrates, with no preference carrying from date to date, refutes
+offers to two goods that serve them: an act of consuming that refutes
+the absence of a preference for the sooner
+(`NoConsumingWithoutPreference`), with no preference carrying from
+date to date, refutes
 "no preference for the present good over the future one at the first
 date". What it reaches is a double negation, of one agent's ranking of
 two goods at one date. It is not a rate, and no market enters. -/
@@ -93,7 +95,7 @@ theorem never_vanishes
     (act : Action praxis.toActionFrame)
     (consumes : morrows.ConsumesAt n act)
     (sameAlternative : morrows.SameAlternative)
-    (demonstrated : DemonstratedTimePreference act)
+    (noConsuming : NoConsumingWithoutPreference act)
     (carries : morrows.NoPreferenceCarries)
     (presentGood futureGood : praxis.Means)
     (presentServes : praxis.ServesOnly agent (morrows.date 0) presentGood
@@ -105,7 +107,7 @@ theorem never_vanishes
       (praxis.ServedBy agent (morrows.date 0) {futureGood}) := by
   rw [presentServes, futureServes]
   exact TimePreference.regress morrows n act consumes sameAlternative
-    demonstrated carries
+    noConsuming carries
 
 section Sums
 

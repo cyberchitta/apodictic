@@ -6,7 +6,6 @@ import ApodicticDraft.NoPastMedium
 import ApodicticDraft.Market
 import ApodicticDraft.PriceControl
 import ApodicticDraft.PriceControlToy
-import ApodicticDraft.WeakRegress
 import ApodicticDraft.KeptGiven
 import ApodicticDraft.Satiation
 import ApodicticDraft.NoMoneyLabel
@@ -40,9 +39,8 @@ Current content:
   agents in `ApodicticDraft.Market`, the static inequality in
   `ApodicticDraft.PriceControl`, the toy in
   `ApodicticDraft.PriceControlToy`. No claim.
-- The regress from the weak first step (`ApodicticDraft.WeakRegress`),
-  a rival to the library's `regress`. The unruled claim is in
-  `ApodicticDraft.Claims`.
+- The regress from the weak first step: promoted (`regress` now
+  carries `NoConsumingWithoutPreference`). No claim left here.
 - Certainty named apart from `BuysSameSatisfaction`: promoted
   (`PromisePays`, in `Apodictic.Money`); each half failing alone,
   promoted too (`Apodictic.Model.CertaintySplit`). No claim.

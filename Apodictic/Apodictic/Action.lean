@@ -47,9 +47,11 @@ structure ActionFrame where
   (`AsymmetricPreference`).
 
   The ranking is kept apart from what the agent actually does. Three
-  claims tie the two. Two run from an act to the ranking.
-  `DemonstratedPreference` is stated of a trade.
-  `DemonstratedTimePreference` is stated of an act across dates. One
+  claims tie the two, and a fourth is a weak form of one of them. Two
+  run from an act to the ranking. `DemonstratedPreference` is stated
+  of a trade. `DemonstratedTimePreference` is stated of an act across
+  dates. Its weak form, `NoConsumingWithoutPreference`, says only that
+  such an act refutes the absence of the preference. One
   runs the other way, from the ranking to what he does with a stock.
   `ActsInOrder` is stated of an actual allocation. Each is asserted of
   the one trade, act or allocation a theorem is handed, never of every
