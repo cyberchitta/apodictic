@@ -136,6 +136,11 @@
     "/The-Result/The-claims/#Apodictic___DemonstratedTimePreference___mk"},
    {"numbering": null,
     "level": null,
+    "html": "<code>NoConsumingWithoutPreference</code>",
+    "dest":
+    "/The-Result/The-claims/#Apodictic___NoConsumingWithoutPreference___mk"},
+   {"numbering": null,
+    "level": null,
     "html": "<code>AppraisalFromPast</code>",
     "dest": "/The-Result/The-claims/#Apodictic___AppraisalFromPast___mk"},
    {"numbering": null,
@@ -526,6 +531,11 @@
     "/The-Result/Time-preference/#Apodictic___DatedFrame___LiftsOverRest"},
    {"numbering": null,
     "level": null,
+    "html": "<code>NoConsumingWithoutPreference</code>",
+    "dest":
+    "/The-Result/Time-preference/#Apodictic___NoConsumingWithoutPreference___mk-next"},
+   {"numbering": null,
+    "level": null,
     "html": "<code>DemonstratedTimePreference</code>",
     "dest":
     "/The-Result/Time-preference/#Apodictic___DemonstratedTimePreference___mk-next"},
@@ -550,9 +560,24 @@
     "/The-Result/Time-preference/#Apodictic___TimePreference___consumption_reveals"},
    {"numbering": null,
     "level": null,
+    "html": "<code>consumption_refutes_no_preference</code>",
+    "dest":
+    "/The-Result/Time-preference/#Apodictic___TimePreference___consumption_refutes_no_preference"},
+   {"numbering": null,
+    "level": null,
     "html": "<code>regress</code>",
     "dest":
     "/The-Result/Time-preference/#Apodictic___TimePreference___regress"},
+   {"numbering": null,
+    "level": null,
+    "html": "<code>noConsuming_of_demonstrated</code>",
+    "dest":
+    "/The-Result/Time-preference/#Apodictic___TimePreference___noConsuming_of_demonstrated"},
+   {"numbering": null,
+    "level": null,
+    "html": "<code>demonstrated_of_noConsuming_of_decided</code>",
+    "dest":
+    "/The-Result/Time-preference/#Apodictic___TimePreference___demonstrated_of_noConsuming_of_decided"},
    {"numbering": null,
     "level": null,
     "html": "<code>waiting_less_durable_applies</code>",

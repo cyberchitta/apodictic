@@ -663,13 +663,42 @@ The findings fall into three groups.
   states it of any action. Each time it enters here, it is stated of
   one trade (see {ref "claims"}[The claims]). *Time preference* needs
   a second bridge, for acts across dates (`DemonstratedTimePreference`).
+  One theorem there carries it. Mises's regress, on the same page,
+  needs only a weaker bridge (`NoConsumingWithoutPreference`). That is
+  the next finding.
+- Mises gives two links between consuming and preferring, in one
+  section. His regress needs only one of them. The regress is his
+  argument that action is impossible without time preference (see
+  {ref "time-preference"}[Time preference]). Its first step is the
+  first link: without a preference for the sooner, "he would never
+  consume". Turned
+  round, this says that an act of consuming refutes his having no
+  preference. The second link says more: consuming "reveals" the
+  preference itself. Stated, as here, of one act at its own date (for
+  the first, a form that is ours; see *Time preference*), the two say the same only
+  with excluded middle. That is the assumption that every statement is true or false: the
+  classical logic of the first finding in this group. Here it is the
+  assumption that, at the date of the act, he either prefers the sooner
+  satisfaction or does not. Given that, refuting "no preference" yields
+  the preference. The proofs refuse excluded middle. So the two links
+  are two claims: the first is `NoConsumingWithoutPreference`, the
+  second `DemonstratedTimePreference`. The second gives the first: an
+  act that shows the preference cannot be the act of a man without it.
+  So the first is the weaker. The regress needs only the first. It
+  takes an act of consuming on some day of a sequence of days. From
+  it, the regress concludes only that it is not the case that, on the
+  sequence's first day, he had no preference. The first claim gives that much on the
+  day he consumes. The regress reaches the first day through a
+  condition: that having no preference would carry from each day to
+  the next.
 - The ladder is the law built upward: one horse, then a second, then
   a third. Read as a history, it is about what the man served as his
   stock grew (see {ref "ladder-history"}[The ladder as a history]).
   That reading uses a claim about what a man actually does
-  (`ActsInOrder`). That claim is neither of the two bridges just named
-  (`DemonstratedPreference`, `DemonstratedTimePreference`). Each of
-  those runs from an act to his ranking. This one runs from his
+  (`ActsInOrder`). That claim is none of the bridges named above
+  (`DemonstratedPreference`, `DemonstratedTimePreference`,
+  `NoConsumingWithoutPreference`). Each of those runs from an act to
+  his ranking. This one runs from his
   ranking to his act. It says nothing about what an act shows he
   prefers. So tying the ranking to what he does here takes a
   separate claim in each direction.
@@ -791,7 +820,7 @@ A dotted name, such as `Apodictic.Model.Impulse`, is a name in the
 library. Names under `Apodictic.Model` are in `Consistency.lean`: the
 small frames and the theorems about them.
 
-There are ten. The first three are these:
+There are eleven. The first three are these:
 
 - The first is the premise of Rothbard's derivation (`SwapDominant`).
   On his route it is the only claim the law of marginal utility needs.
@@ -831,7 +860,7 @@ The next two are about what a man actually does, not what he would do:
   it of any action. Here it is stated of one trade. *Exchange*, *The
   regression theorem* and *Interest* carry it.
 
-The next two are about time:
+The next three are about time:
 
 - The sixth is time preference (`TimePreference`). A satisfaction is
   preferred sooner rather than later. One theorem under
@@ -845,20 +874,29 @@ The next two are about time:
   is stated of one act. Taking a satisfaction and forgoing the same
   satisfaction later shows a preference for the sooner. Like the fifth,
   it runs from an act to his ranking. It is set out under *Time
-  preference*. Two theorems there carry this claim
-  (`TimePreference.consumption_reveals`, `TimePreference.regress`).
+  preference*. One theorem there carries this claim
+  (`TimePreference.consumption_reveals`).
+- The eighth is a weak form of the seventh
+  (`NoConsumingWithoutPreference`). It too is stated of one act. An
+  act that takes a satisfaction and forgoes the same satisfaction later
+  is not that of a man who, at the time of acting, lacks a preference
+  for the sooner. It
+  does not say that he has the preference. Mises's regress, under *Time
+  preference*, carries this claim and not the seventh
+  (`TimePreference.regress`). The two differ only by excluded middle,
+  explained under {ref "time-preference"}[Time preference].
 
 The next two are about a medium of exchange. Both are premises of the
 regression theorem, under {ref "regression"}[The regression theorem].
 Its argument runs back through a record of exchanges. The docstrings
-call that argument a regress. The seventh claim's docstring uses the
-word for a different argument, Mises's on time preference (see *Time
-preference*).
+call that argument a regress. The seventh and eighth claims'
+docstrings use the word for a different argument, Mises's on time
+preference (see *Time preference*).
 
-- The eighth is appraisal from the past (`AppraisalFromPast`). Nobody
+- The ninth is appraisal from the past (`AppraisalFromPast`). Nobody
   appraises a good as a medium unless it changed hands on some earlier
   day.
-- The ninth is Mises's division of the demand for a medium into two
+- The tenth is Mises's division of the demand for a medium into two
   (`TwoPartialDemands`). Sort the ends into those reached by passing
   a good on, and the rest. The sort leaves none over. Classical logic
   would grant that sort for free, by assuming every statement is true
@@ -876,14 +914,14 @@ acquired it for an end other than passing it on. At each step back,
 the proof meets an acquirer and the end he wanted the good for. The
 positive form has to decide whether that end is onward or not. The
 negative form never has to decide. So the positive forms carry the
-ninth claim (`Regression.direct_acquisition_before`,
+tenth claim (`Regression.direct_acquisition_before`,
 `Regression.narrow_acquisition_before`, `Regression.barter_origin`,
 `Regression.prior_money_relates_back`). The negative forms do not.
 Two other theorems carry it too
 (`Regression.partial_demands_exhaust`,
 `Regression.only_onward_without_direct`).
 
-The tenth is the interest theorems' own claim. It is about sums of
+The eleventh is the interest theorems' own claim. It is about sums of
 money (`MoreMoneyPreferredWhenSpent`). Take two sums of money, one
 part of the other. Take the date he would spend them (`spend`). The
 claim says this. Say both sums are free to hold now: holding them
@@ -912,6 +950,8 @@ carries.
 {docstring Apodictic.TimePreference}
 
 {docstring Apodictic.DemonstratedTimePreference}
+
+{docstring Apodictic.NoConsumingWithoutPreference}
 
 {docstring Apodictic.AppraisalFromPast}
 
@@ -2926,25 +2966,46 @@ period, he would never consume and so satisfy wants. ... He would not
 consume today, but he would not consume tomorrow either, as the morrow
 would confront him with the same alternative." The argument runs from
 what a man prefers to what he does. So it cannot be stated without a
-bridge between the two. Mises supplies one, in the same section. It
-runs the other way round, from the act to the preference. That is the
-same link read backwards:
+bridge between the two. Mises gives two, in the same section:
 
-- The bridge: if he consumes, that shows he prefers the sooner.
-- Read backwards: if he does not prefer the sooner, he does not
-  consume. That is the step the regress needs.
+- His first sentence: if he did not prefer the sooner, "he would never
+  consume" (`NoConsumingWithoutPreference`, below).
+- The "reveals" sentence: if he consumes, that shows he prefers the
+  sooner (`DemonstratedTimePreference`, below).
 
-Mises states the bridge: "He who consumes a nonperishable good instead of
-postponing consumption for an indefinite later moment thereby reveals
-a higher valuation of present satisfaction". That sentence is the
-second new claim (`DemonstratedTimePreference`). It is stated of one
-act:
+The regress needs only the first. The case is made under *What the
+regress needs*, below.
+
+The first sentence, stated of one act at its own date, is the second
+new claim (`NoConsumingWithoutPreference`). Say an act takes a
+satisfaction and forgoes the same satisfaction later. Mises's sentence
+says that without the preference he "would never consume". The claim
+keeps one act of that, at its own date. That form is ours, not his:
+his "never" is of a whole course of conduct (the docstring below says
+so). Turned round: he did consume, so it is not the case that, at that
+date, he had no preference. The claim says just that: the act refutes
+his having no preference for the sooner. It does not
+say that he has the preference. Refuting "he has none" and showing
+"he has one" are the same only with excluded middle: the assumption
+that he either prefers the sooner or does not, whether or not anything
+settles which. The library does not assume excluded middle (see
+{ref "manifest"}[The manifest], on `Classical.choice`). So the two are
+kept apart here:
+
+{docstring Apodictic.NoConsumingWithoutPreference}
+
+The "reveals" sentence is this: "He who consumes a nonperishable good
+instead of postponing consumption for an indefinite later moment
+thereby reveals a higher valuation of present satisfaction". It is the
+third new claim (`DemonstratedTimePreference`). It too is stated of
+one act. It says the act shows the preference itself:
 
 {docstring Apodictic.DemonstratedTimePreference}
 
 The regress runs along a sequence (`Morrows`). Each day a satisfaction
 is on offer, and another on the next day. The regress spends one claim,
-the bridge above. It also spends three conditions:
+the first sentence (`NoConsumingWithoutPreference`). It also spends
+three conditions:
 
 - That the act in question consumes (`ConsumesAt`). This only says
   that the act takes the day's offer and forgoes the next day's.
@@ -2970,15 +3031,31 @@ conditions* below.
 
 {docstring Apodictic.Morrows.NoPreferenceCarries}
 
-With the bridge in place, one step goes from "he consumed" to "he
-preferred the sooner". It is one application of the bridge, plus the
-sameness condition (`SameAlternative`):
+With the "reveals" sentence (`DemonstratedTimePreference`), one step
+goes from "he consumed" to "he preferred the sooner". It is one
+application of that claim, plus the sameness condition
+(`SameAlternative`):
 
 {docstring Apodictic.TimePreference.consumption_reveals}
 
-The regress adds only one thing to it. It carries the conclusion back
-from the day he consumes to the first day. Only a weaker thing arrives
-there: not the preference, but a refutation of having had none.
+With the first sentence (`NoConsumingWithoutPreference`) in its
+place, the same step reaches less. It reaches "it is not the case that
+he had no preference for the sooner", on the day he consumes:
+
+{docstring Apodictic.TimePreference.consumption_refutes_no_preference}
+
+The regress adds only one thing to this weaker step. It moves the
+conclusion from the day he consumes to the first day. It does so by
+refuting a supposition:
+
+- Suppose that on the first day he has no preference for the sooner.
+- That absence carries forward, day by day, to the day he consumes
+  (`NoPreferenceCarries`).
+- On that day the weaker step refutes it.
+- So the supposition is refuted.
+
+What is reached on the first day is the same weaker thing: not the
+preference, but a refutation of his having had none.
 
 {docstring Apodictic.TimePreference.regress}
 
@@ -2989,7 +3066,7 @@ there: not the preference, but a refutation of having had none.
 manifest of Apodictic.TimePreference.regress
 
   praxeological claims:
-    demonstrated : DemonstratedTimePreference act
+    noConsuming : NoConsumingWithoutPreference act
 
   situational conditions:
     consumes : morrows.ConsumesAt n act
@@ -3022,9 +3099,9 @@ offers him the same choice. Say that on some day he consumes it. The
 conclusion: it is not the case that, on the first day, he had no
 preference for the sooner. It costs one claim and three conditions:
 
-- Consuming reveals a preference for the sooner
-  (`DemonstratedTimePreference`), the claim. It fails if he consumes
-  without preferring the sooner.
+- Without a preference for the sooner, he does not consume
+  (`NoConsumingWithoutPreference`), the claim. It fails if, on the day
+  he consumes, he has no preference for the sooner.
 - On that day he consumes: he takes the day's offer and forgoes the
   next day's (`ConsumesAt`). It fails if he keeps the good that day.
 - Each day's offer is the same satisfaction as the next
@@ -3036,15 +3113,38 @@ preference for the sooner. It costs one claim and three conditions:
   next (`NoPreferenceCarries`). It fails if, after a day on which he
   does not prefer the sooner, he comes to prefer it the next day.
 
-Three findings are in this:
+*What the regress needs.* Mises's two sentences are two claims here,
+and the regress spends only the first. Two theorems say how the two
+claims are related:
 
-- The regress and the "reveals" sentence are one premise, used twice.
-  The premise is that consuming the sooner shows a preference for it.
-  The regress passage leaves it unstated. The "reveals" sentence
-  states it. Once it is stated, it does all the work. The regress
-  contributes only the carrying from day to day.
-- What comes out is far short of the universal. It is a preference at
-  one date, for one sequence of offers. It is not "the sooner is
+- The "reveals" sentence gives the first sentence
+  (`noConsuming_of_demonstrated`). An act that shows the preference
+  refutes its absence. So the regress follows from the "reveals"
+  sentence too. It does not need it.
+- The first sentence gives the "reveals" sentence back with excluded
+  middle (`demonstrated_of_noConsuming_of_decided`). Here excluded
+  middle is the assumption that, at the date of the act, he either
+  prefers the sooner or does not. Without it, refuting the absence of
+  the preference does not yield the preference.
+
+{docstring Apodictic.TimePreference.noConsuming_of_demonstrated}
+
+{docstring Apodictic.TimePreference.demonstrated_of_noConsuming_of_decided}
+
+With excluded middle, each claim gives the other, and they would be
+one. The library does without it, so here they are two, and the
+regress spends the weaker. That is enough because of what the regress
+concludes: only a refutation of his having had no preference. The
+weaker claim gives exactly that on the day he consumes. What the "reveals" sentence
+adds is the preference itself, not just the refutation of its
+absence. The regress never uses that. One theorem does
+(`consumption_reveals`, above).
+
+Two more findings come out of the regress:
+
+- What comes out is far short of the universal. It is a refutation of
+  his having had no preference, at one date, for one sequence of
+  offers. It is not "the sooner is
   better" for every end at every date.
 - It comes out only as a double negation. Mises carries the *absence*
   of a preference forward. So the argument refutes his having no
@@ -3056,8 +3156,9 @@ Three findings are in this:
   `Classical.choice`).
 
 `Waiting` is a frame where a man prefers each satisfaction sooner. Its
-name is only a label. In it, both claims and every condition of both
-theorems hold together. So both theorems can be handed this frame.
+name is only a label. Take two theorems: the durability theorem and
+the regress. In `Waiting`, every claim and every condition of both
+hold together. So both theorems can be handed this frame.
 That shows their conditions can all hold at once, so neither theorem is vacuous. The docstrings below
 call this non-vacuity. As a test of it, `Waiting` is weak in two
 places, and they are worth saying:
@@ -3118,8 +3219,9 @@ failed:
 
 - The offer was the same from day to day (`SameAlternative`).
 - His lack of preference carried (`NoPreferenceCarries`).
-- Consuming revealed what Mises says it does
-  (`DemonstratedTimePreference`).
+- Without a preference for the sooner, he does not consume
+  (`NoConsumingWithoutPreference`), the claim from Mises's first
+  sentence.
 
 The textbook case against the claim is on that list. It is the case
 where the wait itself is worth something to the man
@@ -3971,7 +4073,7 @@ spent on one thing only: ruling out a *negative* rate.
 *One ounce or less.* "Or less" needs a second claim. Rothbard:
 "\[T\]o both present money and future money there applies the general rule that
 more of a good will have greater utility than less of it" (*MES*,
-p. 379). It is the tenth claim under *The claims*. Its docstring there
+p. 379). It is the eleventh claim under *The claims*. Its docstring there
 gives the reasons it is narrower than Rothbard's rule. Two of them are
 findings of the build.
 
@@ -4575,10 +4677,13 @@ every part of his stock, settled in advance. It is not about anything
 he does. The case is made under {ref "finding"}[The finding].
 
 Other theorems do take an action. Two theorems under
-{ref "time-preference"}[Time preference] do
-(`TimePreference.consumption_reveals`, `TimePreference.regress`). The
-claim they carry, demonstrated time preference
-(`DemonstratedTimePreference`), is stated of one action.
+{ref "time-preference"}[Time preference] do. Each carries a claim
+stated of one action:
+
+- `TimePreference.consumption_reveals` carries demonstrated time
+  preference (`DemonstratedTimePreference`).
+- `TimePreference.regress` carries its weak form
+  (`NoConsumingWithoutPreference`).
 
 The existence statement appears in one test: of Mises's dilemma. The
 dilemma is his argument for the law, set out under

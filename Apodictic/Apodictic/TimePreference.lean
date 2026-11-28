@@ -171,14 +171,14 @@ would not consume today, but he would not consume tomorrow either, as
 the morrow would confront him with the same alternative."
 
 It is stated from the act. Take an act of consuming at any date of the
-sequence (`Morrows.ConsumesAt`). Say the act is not that of an agent
-who lacks a preference for the sooner at that date
-(`NoConsumingWithoutPreference`). Then it refutes "no preference for
-the sooner at the first date". What the argument spends is in the
-signature:
+sequence (`Morrows.ConsumesAt`). Say the act refutes the agent's
+having no preference for the sooner at that date
+(`NoConsumingWithoutPreference`). Then the argument refutes "no
+preference for the sooner at the first date". What the argument spends
+is in the signature:
 
 - the claim that the act refutes the absence of that preference
-  (Mises's first sentence: without it, "he would never consume");
+  (from Mises's first sentence: without it, "he would never consume");
 - that the act consumes at that date;
 - that each day's offer is the same satisfaction as the next (his "the
   same alternative");
@@ -195,11 +195,13 @@ could be carried the other way instead, as a preference passed back
 from each date to the one before. Then it would give the preference
 directly.
 
-The first step needs no more than that either. Mises's "reveals", in
-the same section (`DemonstratedTimePreference`), gives the claim used
-here (`noConsuming_of_demonstrated`), and the regress does not need
-it: what it carries forward from the first date is the absence, and
-the act has only to refute the absence at its own date. -/
+Nor does the act need to show the preference itself. Mises's
+"reveals", in the same section (`DemonstratedTimePreference`), says
+that it does show it. That claim gives the one used here
+(`noConsuming_of_demonstrated`), but the regress does not need the
+extra. What it carries forward from the first date is the absence of
+the preference. So the act has only to refute that absence at its own
+date. -/
 theorem regress
     {praxis : DatedFrame} {agent : praxis.Agent}
     (morrows : Morrows praxis agent) (n : ℕ)
