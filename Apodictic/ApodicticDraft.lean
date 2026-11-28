@@ -44,7 +44,7 @@ Current content:
   a rival to the library's `regress`. The unruled claim is in
   `ApodicticDraft.Claims`.
 - Certainty named apart from `BuysSameSatisfaction`: promoted
-  (`ClaimPays`, in `Apodictic.Money`); each half failing alone,
+  (`PromisePays`, in `Apodictic.Money`); each half failing alone,
   promoted too (`Apodictic.Model.CertaintySplit`). No claim.
 - What `KeptServesOtherEnds` leaves of a good both traded and kept
   (`ApodicticDraft.KeptGiven`): it serves nothing. No claim.

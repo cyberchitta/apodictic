@@ -867,6 +867,37 @@ theorem margin_not_comparable :
     cases hw; cases hw'
     exact absurd hurgent.1 (by norm_num)
 
+/-- **Uses are independent in this frame.** A one-swap preference
+between two bundles that share everything but one end each is a
+preference between those two ends, as for the horses. -/
+theorem margin_independentUses (agent : Margin.Agent) (time : Margin.Time) :
+    Margin.IndependentUses agent time := by
+  intro rest want other hwant hother h
+  obtain ⟨v, v', hv, hv', hvY, hv'X, hurgent, _⟩ := h
+  have hvw : v = want := by
+    rcases hv with h | h
+    · exact h
+    · exact absurd (Set.mem_insert_of_mem other h) hvY
+  have hv'o : v' = other := by
+    rcases hv' with h | h
+    · exact h
+    · exact absurd (Set.mem_insert_of_mem want h) hv'X
+  subst hvw hv'o
+  refine ⟨v, v', rfl, rfl, ?_, ?_, hurgent, ?_⟩
+  · intro h
+    exact absurd (h : v = v') (Nat.ne_of_lt hurgent.1)
+  · intro h
+    exact absurd (h : v' = v).symm (Nat.ne_of_lt hurgent.1)
+  · apply Set.ext
+    intro x
+    constructor
+    · rintro ⟨hx, hxn⟩
+      exact absurd hx hxn
+    · rintro ⟨hx, hxn⟩
+      exact absurd hx hxn
+
+#print axioms margin_independentUses
+
 /-- **A situation where Rothbard's premise holds and Mises's route
 does not apply.**
 

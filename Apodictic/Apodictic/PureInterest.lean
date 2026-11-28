@@ -20,8 +20,9 @@ question of a zero or negative pure interest rate."
   claim `MoreMoneyPreferredWhenSpent`, and conditions: the future units
   are interchangeable (`Homogeneous`), the promise buys more than its
   parts, the promise and the lesser sum are ranked now as at the
-  spending, the promise is money and free to hold, and transitivity on
-  the one chain.
+  spending, the promise is of money, not of other goods, and is free to
+  hold, and his preferences are transitive across the three sums
+  compared.
 - `no_loan_at_zero_rate`: a loan repaying exactly the sum lent
   demonstrates no preference. Neither "more money is preferred" nor
   any condition on satiation or on valuations at the spending is used.
