@@ -201,7 +201,9 @@ work.
   vocabulary only where no proof uses it (human decision 2026-11-27).
   A condition no proof uses stays a field if and only if it does work
   in the vocabulary (it fixes what a claim speaks of); otherwise it is
-  dropped (human decision 2026-11-27, made iff 2026-11-28).
+  dropped (human decision 2026-11-27, made iff 2026-11-28). "No proof"
+  here means no proof outside `Consistency.lean`: a proof in the
+  ledger does not keep a field (human decision 2026-11-28).
 - Praxeological claims enter at point of first use. Nothing lives in
   Praxeology.lean unless some theorem's signature carries it; doctrinally
   central axioms no theorem yet needs are parked with their
