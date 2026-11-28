@@ -2875,8 +2875,8 @@ The claim's docstring, below, names three things explained elsewhere:
   *Mises's regress* below.
 - The interest theorems, under {ref "interest"}[Interest].
 
-The docstring's point on anticipation is taken up in the last
-paragraph of this page.
+The docstring's point on anticipation is taken up under
+*Anticipation*, at the end of this page.
 
 {docstring Apodictic.TimePreference}
 
@@ -3208,7 +3208,7 @@ later. Then one of these failed:
 - The two dated ends were the same satisfaction for him
   (`SameSatisfaction`). It fails where the good perishes, or the
   enjoyments cannot be had together. It fails where the later is
-  surer, or the wait itself is worth something to him.
+  surer.
 - The sooner one was not already past (`notPast`).
 - The claim itself (`TimePreference`).
 
@@ -3223,33 +3223,81 @@ failed:
   (`NoConsumingWithoutPreference`), the claim from Mises's first
   sentence.
 
-The textbook case against the claim is on that list. It is the case
-where the wait itself is worth something to the man
-(`SameSatisfaction`). People will pay more for a pleasure a few
-days off than for the same pleasure now. And they will pay more to avoid a pain that is put off: "Subjects on
-average were willing to pay more to experience a kiss delayed by 3
-days than an immediate kiss or one delayed by three hours or one day"
-(Loewenstein, *Economic Journal* 1987, p. 668). Waiting for a pleasure
-is itself a pleasure. Waiting for a pain is itself a pain. So the
-later option carries a satisfaction that begins now. The pair falls
-outside the claim, which says nothing about it. Setting the pair
-outside the claim has the shape of Rothbard's ice. One test separates
-a diagnosis from an escape. A diagnosis points at a condition that
-failed, and the failure can be shown apart from the choice, as under
-*What a failure would point at* above. An escape reads the failure off
-the choice itself. Then no choice can count against the claim, as on
-Rothbard's reading of the ice. Can
-the difference be shown without looking at the choice? For the ice,
-it can on Mises's ground: the processes of conservation and of
-production above. On Rothbard's "greater satisfactions", read off the
-preference, it cannot. For dread it has been shown. People waiting
-for an electric shock were scanned. The scans told them apart: "Even when no decision was
-required, these extreme dreaders were distinguishable from those who
-dreaded mildly". And the extreme dreaders were the ones who, given the
-choice, "preferred to receive more voltage rather than wait" (Berns et
-al., *Science* 2006). This page cites no such showing for savouring,
-as in the kiss. Anticipation that is only inferred from the waiting
-brings back the reading on which the claim cannot fail.
+*Anticipation.* The textbook case against the claim is anticipation.
+Looking forward to a pleasure is itself a pleasure. The case is a
+survey. Loewenstein asked thirty undergraduates the most they would
+pay now for a kiss from the movie star of their choice, at each of
+several delays.
+Nothing was paid. Each named a price, and that price is the only
+choice on record. They were told to assume each outcome was certain at
+its date. So the later kiss was not surer, which rules out one way
+sameness fails (under *What a failure would point at*). "Subjects on average were
+willing to pay more to experience a kiss delayed by 3 days than an
+immediate kiss or one delayed by three hours or one day" (Loewenstein,
+*Economic Journal* 1987, p. 668).
+
+Anticipation is not on the list under *What a failure would point at*.
+That list is about two single dated ends. With anticipation, the later
+option is not a single end. The claim's docstring books it as a bundle
+(the second item of its *Does not say*). In the Lean,
+each end has one date (`attained`). The looking forward runs from now
+until the kiss, so it cannot have the kiss's date. It is an end of its
+own. The later option is then a bundle: the looking forward and the
+kiss. The claim says nothing about a bundle.
+
+That booking has the shape of Rothbard's ice, under *Who decides "the
+same satisfaction"* above: what was preferred later was something
+else. Such a booking is either a diagnosis or an escape. A diagnosis
+points at a difference that can be shown. An escape reads the
+difference off the very choice it is meant to explain. One test tells
+them apart. A diagnosis meets both parts:
+
+- The difference is something other than the date.
+- It is shown by evidence other than that choice.
+
+A difference read off the choice brings back Rothbard's reading of
+the ice. On that reading, no preference for the later can count
+against the claim. For the ice, the test is met on Mises's ground: the
+processes of conservation and of production above. On Rothbard's
+ground, "different (and greater) satisfactions", the test is not met: that difference
+is read off the preference.
+
+For the kiss, the only evidence of the looking forward is the price
+named for the later kiss. That price is the choice being explained. So
+the test is not yet met, and the kiss is undecided. This page takes
+sameness as the default, and the reading is the project's: absent a
+shown difference, a kiss now and the same kiss later are the same
+satisfaction. On that reading:
+
+- If the looking forward is shown some other way, the later option
+  was a bundle. The claim says nothing about it.
+- If it is not shown, a student who named a higher price for the
+  later kiss ranks the same satisfaction higher later. Then the kiss is a counterexample to the claim.
+
+This page cites no evidence of the looking forward apart from the
+price. Such evidence may still be found. So the kiss is undecided, not
+a counterexample.
+
+The pain of waiting for a pain is dread. It is no case against the
+claim. The claim speaks of satisfactions. A choice between pains gives
+it no pair to speak of. In a study of dread (Berns et al., *Science*
+2006), some people, given the choice, preferred a stronger shock
+sooner to a weaker one later. Dread runs instead against the
+economists' model of discounted utility. Loewenstein says that model "asserts that people
+prefer to delay undesirable outcomes whenever possible" (p. 668). So
+dread is an anomaly for that model, not for this claim.
+
+The study of dread matters here for another reason. It measured
+anticipation apart from the choice. People waiting for an electric
+shock were scanned. "Even when no decision was required, these extreme
+dreaders were distinguishable from those who dreaded mildly". The
+extreme dreaders were the ones who, given the choice, "preferred to
+receive more voltage rather than wait" (abstract). So a measure taken
+with no choice to make lined up with the later choice. The abstract
+says only that the scan finding "suggests" where dread comes from. But it is the kind
+of evidence the test asks for. It is about dread, not savouring
+(looking forward to a pleasure), so it does not settle the kiss. No measure of that kind is cited for
+savouring.
 
 # The regression theorem
 %%%

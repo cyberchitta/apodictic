@@ -478,19 +478,17 @@ Does not say:
    perishable good gives a pair that is not the same satisfaction. So
    do two enjoyments that cannot be had together (Mises's Carmen and
    Hamlet). So does unequal certainty of getting it. The claim is
-   silent on each. It is silent on anticipation too. A pleasure put
-   off brings the looking forward with it, from now until it comes. A pain got over
-   with spares the waiting for it. Either way, the later option holds
-   a satisfaction that begins now, and the earlier does not. That is
-   the literature's own account: savouring is "positive utility
-   derived from anticipation of future consumption", dread "negative
-   utility resulting from contemplation of the future" (Loewenstein,
-   *Economic Journal* 1987, p. 667). Anticipation points at a failed
-   condition only where it is shown apart from the choice it explains.
-   Inferred from the choice to wait, it is the valuation reading
-   again.
+   silent on each.
 2. Anything about bundles. Preferring a sooner bundle needs
-   `DatedFrame.LiftsOverRest`.
+   `DatedFrame.LiftsOverRest`. Where, and only where, anticipation is
+   shown apart from the choice it explains, it gives a bundle. Each
+   end has one date (`attained`). So looking forward to a pleasure,
+   from now until it comes, is an end of its own, and the later option
+   is the looking forward with the pleasure. That is the literature's own account:
+   savouring is "positive utility derived from anticipation of future
+   consumption" (Loewenstein, *Economic Journal* 1987, p. 667).
+   Anticipation inferred from the choice to wait is the valuation
+   reading again.
 3. Anything about ends already past at `now`.
 4. That `Before` is transitive, irreflexive or total. The claim uses
    "sooner" only as a label on the pair.
