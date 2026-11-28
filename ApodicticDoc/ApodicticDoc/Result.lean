@@ -3190,11 +3190,30 @@ sequence whose "offer on the third day" arrives on some other day. Or take an
 act that gives nothing up. Neither is a situation that might obtain.
 Nor is an act whose means he does not believe bring about what he
 takes. The docstring of an action (`Action`) says why: its fields hold
-together as a package, and nothing with fewer parts counts as an
-action.
+together as a package. Five of its eight fields are its parts: who
+acts, when, the end chosen, the means and the ends given up. The other
+three, the three above, are requirements the parts must meet.
+
 That each day's offer is the same satisfaction as the next is not of
 that kind. The good may perish. So it is not a field. It is the named
 condition above (`SameAlternative`).
+
+The manifest lists the three fields of the act because the regress is
+stated of an act. No step of its proof uses them. They still do work.
+They are the requirements an act must meet, so they settle what counts
+as one. The two claims on this page that are stated of one act
+(`DemonstratedTimePreference`, `NoConsumingWithoutPreference`) both
+speak of an act. So these fields fix what those two claims speak of.
+
+The rule under {ref "vocabulary"}[The vocabulary] drops a field only
+where no proof uses it and it fixes nothing a claim speaks of. These
+three fix what the two claims speak of, so the rule does not drop
+them. They cannot fail, so the rule that a condition which can fail
+becomes a named hypothesis does not apply to them. One other proof,
+not the regress's, does use them: it shows that only one action is
+possible in a frame that tests a step of Mises's
+(`Model.solitary_action_unique`; see {ref "mises-route"}[Mises's
+route]).
 
 *What "before" was asked for.* Nothing. No proof here uses any
 property of "before". None uses that it is transitive. None uses even
