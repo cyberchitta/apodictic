@@ -1,11 +1,11 @@
-import ApodicticDraft.Market
+import Apodictic.Market
 
 /-!
-# PriceControl — link 1: below a clearing price, demand is at least supply
+# PriceControl — below a clearing price, demand is at least supply
 
-The static inequality of price controls (C1–C4 of the 2026-10-13
-scoping), Rothbard's way: the schedules are counts of willing buyers
-and sellers over limit prices given as data (I-10 (b)).
+The static inequality of price controls, Rothbard's way: the schedules
+are counts of willing buyers and sellers over limit prices given as
+data.
 
 Rothbard: "a price that is below the equilibrium price creates an
 additional shortage of supply for demanders, while a price above
@@ -15,7 +15,8 @@ for purchase" (*MES* p. 118).
 ## What is proved
 
 - The schedules slope the usual way (`demanded_antitone`,
-  `supplied_monotone`). GAP-1, a theorem from the limit prices.
+  `supplied_monotone`): a theorem from the limit prices, not an
+  assumption.
 - Below a clearing price, supplied ≤ demanded (`supplied_le_demanded`);
   above it, the mirror (`demanded_le_supplied`). The minimum wage is the
   mirror read of a market whose sellers are workers.
@@ -28,15 +29,13 @@ for purchase" (*MES* p. 118).
 ## What is not
 
 No claim about action is carried: none of these theorems takes one. The
-clearing price is a hypothesis (PC-5); that one exists is not shown, and
-in a market of whole units it may not (the toy has a case, *MES* p. 116
-n. 25). Nothing is said of a decree, of a market standing at a price,
-or of a buyer who goes without (C5–C6).
+clearing price is a hypothesis; that one exists is not shown, and in a
+market of whole units it may not (the consistency ledger has a case;
+*MES* p. 116 n. 25). Nothing is said of a decree, of a market standing
+at a price, or of a buyer who goes without.
 -/
 
-namespace ApodicticDraft
-
-open Apodictic
+namespace Apodictic
 
 namespace Market
 
@@ -75,7 +74,7 @@ theorem supplied_monotone {p q : Price} (hpq : p ≤ q) :
   rw [Finset.mem_filter] at hseller ⊢
   exact ⟨hseller.1, market.willingToSell_of_le hpq hseller.2⟩
 
-/-- **The static inequality** (C4). At a price at or below a clearing
+/-- **The static inequality.** At a price at or below a clearing
 price, quantity supplied is at most quantity demanded. -/
 theorem supplied_le_demanded {p clearing : Price} (clears : market.Clears clearing)
     (below : p ≤ clearing) : market.supplied p ≤ market.demanded p := by
@@ -83,7 +82,7 @@ theorem supplied_le_demanded {p clearing : Price} (clears : market.Clears cleari
     _ = market.demanded clearing := clears.symm
     _ ≤ market.demanded p := market.demanded_antitone below
 
-/-- **The mirror** (C4, and read of labor, C8). At a price at or above a
+/-- **The mirror** (read of labor, the minimum wage). At a price at or above a
 clearing price, quantity demanded is at most quantity supplied. -/
 theorem demanded_le_supplied {p clearing : Price} (clears : market.Clears clearing)
     (above : clearing ≤ p) : market.demanded p ≤ market.supplied p := by
@@ -119,7 +118,7 @@ theorem supplied_lt {p clearing : Price} (below : p ≤ clearing)
   · intro hsub
     exact hp (Finset.mem_filter.mp (hsub (Finset.mem_filter.mpr ⟨hseller, hc⟩))).2
 
-/-- **The static inequality, strict** (C4 under GAP-2). Below a clearing
+/-- **The static inequality, strict.** Below a clearing
 price, with someone between the two prices, quantity supplied is
 strictly less than quantity demanded. -/
 theorem supplied_lt_demanded {p clearing : Price} (clears : market.Clears clearing)
@@ -194,6 +193,6 @@ end Market
 #print axioms Market.willingToBuy_iff_of_homogeneous
 #print axioms Market.demanded_eq_of_homogeneous
 
-end ApodicticDraft
+end Apodictic
 
 #lint only unusedArguments

@@ -3,9 +3,6 @@ import ApodicticDraft.Claims
 import ApodicticDraft.Interest
 import ApodicticDraft.Toy
 import ApodicticDraft.NoPastMedium
-import ApodicticDraft.Market
-import ApodicticDraft.PriceControl
-import ApodicticDraft.PriceControlToy
 import ApodicticDraft.KeptGiven
 import ApodicticDraft.Satiation
 import ApodicticDraft.NoMoneyLabel
@@ -35,10 +32,9 @@ Current content:
   `ApodicticDraft.Toy`.
 - A medium with no past in the record (`ApodicticDraft.NoPastMedium`),
   a case against the regression theorem's premises. No claim.
-- Price controls, link 1 (sprint 5): the vocabulary of a market of many
-  agents in `ApodicticDraft.Market`, the static inequality in
-  `ApodicticDraft.PriceControl`, the toy in
-  `ApodicticDraft.PriceControlToy`. No claim.
+- Price controls, link 1: promoted (`Apodictic.Market`,
+  `Apodictic.PriceControl`, the toy markets in
+  `Apodictic.Model.PriceControl`). No claim left here.
 - The regress from the weak first step: promoted (`regress` now
   carries `NoConsumingWithoutPreference`). No claim left here.
 - Certainty named apart from `BuysSameSatisfaction`: promoted

@@ -14,6 +14,8 @@ import Apodictic.Money
 import Apodictic.PureInterest
 import Apodictic.Regression
 import Apodictic.Contrast
+import Apodictic.Market
+import Apodictic.PriceControl
 import Apodictic.Consistency
 import Apodictic.Manifest
 
