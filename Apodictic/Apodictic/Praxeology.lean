@@ -122,8 +122,9 @@ scales" (*MES* p. 33). His actor needs no scale in advance. The scale
 is revealed choice by concrete choice as he goes. This claim gives him
 one up front.
 
-Yet on that same page he excepts this law from what no one can predict. He
-does it in a subordinate clause, without argument. Choices cannot be
+Yet on that same page he makes one exception: the law is the one thing
+about a man's choices that can be predicted with certainty. He does it
+in a subordinate clause, without argument. Choices cannot be
 predicted "except that they will follow the law of marginal utility,
 which was deduced from the axiom of action". So the one thing that
 may be said in advance about the choices is that they follow the law.
