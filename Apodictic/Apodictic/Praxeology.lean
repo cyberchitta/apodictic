@@ -140,8 +140,10 @@ claim is asserted, never proved. What is circular is the only licence
 his page leaves room for.
 
 It is asserted of ONE plan, not of every plan of that shape. That is
-not a hedge. Given one plan, a rival can always be defined: the same
-plan with one swap at one set of units. Given asymmetry, such a rival
+not a hedge. Given one plan, a rival can be defined wherever, at some
+set of the units he holds, the plan serves one end and leaves unserved
+another the good can serve: the same plan with those two swapped
+there. Given asymmetry, such a rival
 breaks any claim about every plan of that shape. Asserted of the
 single plan a theorem is handed, it breaks nothing. Whether that rival
 could also be swap-dominant is then a theorem
