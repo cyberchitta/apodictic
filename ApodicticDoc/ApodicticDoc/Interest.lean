@@ -57,7 +57,7 @@ same satisfaction later. Three conditions make it the same satisfaction, and soo
 - He would spend today's ounces first. (`SpentSooner`. It breaks if he
   would keep them unspent until the promise pays.)
 
-*S3: …and beats any smaller amount.* Smith also prefers ten ounces
+*S3: …and beats any amount no larger than the promise.* Smith also prefers ten ounces
 today to nine in ten years. He gets there through the promise. Ten
 today beats the promise, by S2. The promise beats nine. This uses a second claim: more money is
 preferred to less (`MoreMoneyPreferredWhenSpent`). The claim ranks a
@@ -127,23 +127,34 @@ ten.
 S5 does not assume that saying no keeps his ten ounces at full value.
 It gets this from two conditions:
 
-- The loan was voluntary. Saying no would not have cost him anything.
-  (`Trade.Voluntary`.)
+- The loan was voluntary. Saying no would have left him the holding he
+  had. (`Trade.Voluntary`.)
 - Before the loan, what he held was worth what ten ounces would buy:
   the coat. (`Trade.BeforeCountsAsPlanned`.)
 
 The second of these (`Trade.BeforeCountsAsPlanned`), and S4's second
 condition (`Trade.AfterCountsAsPlanned`), join two ways of weighing. A trade is weighed as a whole holding:
-everything Smith owns before or after it. That count credits a holding
+everything Smith owns before it, or after it. That count credits a holding
 with every end any of its goods is believed able to serve
 (*Exchange*). S2 to S4
 weigh only sums: what ten ounces, or the repayment, would buy. The two
-conditions say the two weighings agree. So nothing in the holding, not
-even the lent ounces or the repaid ones, may serve an end beyond what the sum, or the
-repayment, would buy. And the holding must serve every end the sum, or
-the repayment, would buy. If either failed, the loan
-would be a choice between two holdings, not between the two sums S3
-ranks.
+conditions say the two weighings agree:
+
+- His holding before the loan serves exactly the ends the ten ounces
+  would buy (`Trade.BeforeCountsAsPlanned`).
+- His holding after the loan serves exactly the ends the repayment
+  would buy (`Trade.AfterCountsAsPlanned`).
+
+So nothing in the holding before may serve an end beyond what the ten
+ounces would buy. This reaches even the ounces he lends. An ounce can
+be spent now or kept for later, but not both. A holding's count credits
+it with both uses. The plan credits it with the one it would buy
+(*Money*, below). Nothing in the
+holding after, not even the repaid ounces, may serve an end beyond
+what the repayment would buy. And each holding must serve every end
+its sum would buy. If either condition failed, by an end too many or
+an end too few, the loan would be a choice between two holdings, not
+between the two sums S3 ranks.
 
 Some apparent premises do no work, in some steps or in all:
 
@@ -611,8 +622,8 @@ sum, keeping it cost something. So `RefusalKeepsSum` fails. All of this
 is a reading of the case, not a frame built for it.
 
 Where a man lends at exactly zero, the list is shorter. It drops the
-claim that more money is preferred, and the five conditions that come
-with it.
+claim that more money is preferred, and five of the six conditions
+that come with it. It keeps interchangeable units (`Homogeneous`).
 
 The Christmas club saver lends at zero. The zero-rate theorem does not
 reach him, because one of S2's conditions fails at once. A sum counts
