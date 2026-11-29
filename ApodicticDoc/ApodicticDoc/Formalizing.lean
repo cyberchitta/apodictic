@@ -121,10 +121,11 @@ The findings:
   *every* structure of a given shape, such as every plan the man might
   have. Make the claim about the one plan the theorem actually
   receives. The reason is a construction. A plan is only a rule saying
-  which ends each set of units would serve. So from any one plan you
-  can define a neighbour: the same plan, changed by one swap at one set
-  of units. The end swapped in is one he believes the good could
-  serve, as in swap dominance. Suppose swap dominance (`SwapDominant`)
+  which ends each set of units would serve. So you can define a neighbour
+  of a plan wherever, at some set of the units he holds, it would serve one end and
+  leave out another he believes the good could serve. The neighbour is
+  the same plan, with those two ends swapped at that set of units, as
+  in swap dominance. Suppose swap dominance (`SwapDominant`)
   were asserted of every plan. Then it would hold of a plan and of its
   neighbour. Take the set of units where the two differ. His plan's
   swap dominance says he prefers his plan's ends there to the
@@ -139,7 +140,8 @@ The findings:
   `no_rival_swap_dominant`, shown under {ref "theorems"}[The theorems].
   It takes two claims: asymmetry, and swap dominance of the man's
   plan. A
-  rival here is any plan whose ends, at some one set of units, are the
+  rival here is any plan whose ends, at some one set of the units he
+  holds, are the
   man's plan's ends with one swap made. At every other set of units it
   may differ from his plan in any way. The theorem says that no such
   rival also satisfies swap dominance.
