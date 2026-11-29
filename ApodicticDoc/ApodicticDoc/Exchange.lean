@@ -42,21 +42,24 @@ paragraph says four things:
 - The result: "After the exchange is made, both A and B have shifted to
   a higher position on their respective value scales."
 
-The paragraph also confines itself to "actions that are purely
-voluntary".
+The analysis this paragraph belongs to is confined to "actions that
+are purely voluntary" (p. 85).
 
 *The bridge.* "Otherwise they would not have agreed" infers what a man
 prefers from what he does. That is demonstrated preference
-(`DemonstratedPreference`). Its docstring is given in full under *The
-claims*. The law of marginal utility never needed it. Exchange cannot do
-without it. Every exchange theorem below runs back from what was done to
+(`DemonstratedPreference`). Its docstring is given in full under
+{ref "claims"}[The claims]. The law of marginal utility never needed it:
+no theorem under {ref "marginal-utility"}[Marginal utility] carries it.
+Exchange cannot do without it. Every exchange theorem below runs back from what was done to
 what was preferred, and each one carries the bridge. Three things mark
 how it is stated:
 
 - It is stated of one trade, not of action in general.
-- It ranks whole holdings. One is everything the man owns with one good.
-  The other is everything he owns with the other good. That is what a
-  trade chooses between.
+- It ranks whole holdings, not single goods. The holding he chose is
+  everything else he owns, with the good he gets. It is ranked above
+  what refusing would have left him with. In a voluntary trade
+  (`Trade.Voluntary`, below), what refusing would have left him with is
+  everything else he owns, with the good he gives.
 - It counts each holding by what the man believes its goods can do. It
   takes his beliefs at the moment of trading.
 
@@ -81,8 +84,8 @@ But counting a good this way is a choice. It has two consequences:
 Rothbard's case is single goods with separate uses. For those, counting
 by goods and counting by ends agree. The substitutes condition below
 (`Trade.KeptServesOtherEnds`) says that nothing he keeps is believed to
-serve an end either traded good serves. The two counts can part in
-two ways, one for each consequence above:
+serve an end either traded good serves. Each consequence above is a way
+the two counts can part:
 
 - A good counts for an end it could serve but would not be put to.
   Then the trade ranks what the goods could do, not what they would
@@ -91,9 +94,12 @@ two ways, one for each consequence above:
   Then the substitutes condition fails, since it says no kept good is
   believed to serve such an end.
 
-`Trade` and
-`Exchange` leave out any condition no proof uses. Five such conditions
-are listed after the theorems. The definitions:
+Three definitions follow. The first gives the ends a set of goods is
+believed to serve (`ActionFrame.ServedBy`). The second is one party's
+side of a trade (`Trade`). The third is an exchange: two trades, each
+party giving what the other gets (`Exchange`). `Trade` and `Exchange` leave out any
+condition no proof uses. Five such conditions are listed after the
+theorems.
 
 {docstring Apodictic.ActionFrame.ServedBy}
 
@@ -204,18 +210,21 @@ So knowledge does no work. It is not among the theorems'
 hypotheses, the claims and conditions a theorem takes. The
 unused-argument linter reports any hypothesis no proof uses, and a
 report fails the build. If knowledge were added as a hypothesis, the
-linter would report it.
+linter would report it. The linter can be switched off for a theorem,
+or silenced for one hypothesis. No exchange theorem is treated so (see
+{ref "manifest"}[The manifest]).
 
 *"Shifted to a higher position" — on which scale?* The same question
 came up under {ref "ladder-history"}[The ladder as a history]. Is the
 position judged on the scale of the moment he acted, or on a later one?
-Here too there are those two readings. The question is settled
-differently here. The reading under *The ladder as a history* did not
+Here too there are those two readings. What differs is what the later
+reading assumes. The reading under *The ladder as a history* did not
 assume a constant scale,
-either as a claim or as a condition. Here constancy enters as a
-condition, for one pair of holdings only. It enters because the
-later-judged result needs it. Without it that result fails, as a model
-below shows.
+either as a claim or as a condition. Here constancy of the scale enters as
+a condition, for one pair of holdings only (`Trade.RankingHolds`). It
+enters because the later-judged result needs it. Without it that
+result can fail, as a model below shows. That result also takes a
+second condition, on beliefs (`Trade.BeliefsHold`), given below.
 
 Judged on the scale and the beliefs of the moment of trading, Rothbard's
 result is a theorem (`MutualBenefit.better_off_judged_at_trade`). It is
@@ -296,9 +305,11 @@ In neither is A better off by his later lights.
 
 There is a third variant, where nothing changes. In it, every claim and
 condition of `reverse_valuations` and of `better_off_judged_later`
-holds of both parties' trades. So both trades can be handed to both of
-those theorems. That shows their conditions can all hold at once, so
-neither theorem is vacuous. The docstrings call this non-vacuity:
+holds of both parties' trades. So the exchange can be handed to
+`reverse_valuations`. Each party's trade can be handed to
+`better_off_judged_later`. That shows the conditions of each theorem
+can all hold at once. So neither theorem is vacuous. The docstrings
+call this non-vacuity:
 
 {docstring Apodictic.Model.barter_reverse_valuations_applies}
 
@@ -309,16 +320,19 @@ him a deceived party has not traded voluntarily: "Since the exchange has
 been made falsely, the actual form of which might not have been
 contracted had the other party not been deceived, this is not an example
 of voluntary exchange, but of one-sided theft" (p. 184). So his
-"voluntary" does part of the work the beliefs condition
-(`Trade.BeliefsHold`) does here. It is the part where someone else
-changed what the buyer believed. Voluntariness here (`Trade.Voluntary`)
-asks only what refusing would have cost. It cannot see deception. The
-cut here is finer. Take a buyer who was deceived, and a buyer who was
-simply mistaken. Both fail the beliefs condition (`Trade.BeliefsHold`).
-Only the first is outside Rothbard's "voluntary". So only the second is
-a case his paragraph covers. He is the mistaken buyer of the opening.
-The opening's second reading, of how the trade turns out, misses him. Here the condition that fails for him has
-a name: the beliefs condition (`Trade.BeliefsHold`).
+"voluntary" does part of the work of the beliefs condition
+(`Trade.BeliefsHold`). It is the part where someone else changed what
+the buyer believed. Voluntariness as the library defines it
+(`Trade.Voluntary`) asks only what refusing would have cost. It cannot
+see deception. The library's cut is finer. Take a buyer who was
+deceived, and a buyer who was simply mistaken. Both fail the beliefs
+condition.
+Only the first is outside Rothbard's "voluntary". So only the second
+buyer's trade is among the "purely voluntary" actions Rothbard
+confines the analysis to.
+The mistaken buyer is the buyer of the opening.
+The opening's second reading, of how the trade turns out, misses him. In the library, the condition that fails
+for him has a name: the beliefs condition.
 
 *The carried conditions.* The first manifest lists two fields of the
 exchange:
@@ -326,7 +340,10 @@ exchange:
 - What A gives, B gets.
 - What B gives, A gets.
 
-Neither says anything about the world. Suppose the good A hands over
+They are conditions in the manifest's sense: fields of an argument the
+theorem takes, which whoever supplies an exchange has already proved
+(see {ref "manifest"}[The manifest]). Neither says anything about the
+world. Suppose the good A hands over
 were not the good B receives. Then there would be no exchange to speak
 of. Whether a field says nothing about the world in this way is a
 judgement. The Lean cannot make it. It is made here as it is for the fields of a stock and a plan, under
@@ -382,7 +399,7 @@ itself. Of him the bridge, with voluntariness, says that he
 prefers his holding to itself. `Prefers` is meant as strict. But the
 library nowhere assumes that nothing is preferred to itself. That
 follows only from a claim of its own, asymmetry of preference
-(`AsymmetricPreference`, under *The claims*). The exchange theorems do
+(`AsymmetricPreference`, under {ref "claims"}[The claims]). The exchange theorems do
 not carry it. So as encoded nothing keeps him out. Assume the bridge
 of his trade, and the theorems still apply to him. They say only that he ranks a good,
 or a holding, above itself. Add asymmetry (`AsymmetricPreference`), and
@@ -404,8 +421,9 @@ It is a condition that his ranking of these two holdings did not turn
 *What a failure would point at.* Two of the conclusions name different
 places to look: reverse valuations (`MutualBenefit.reverse_valuations`)
 and the later-judged benefit (`MutualBenefit.better_off_judged_later`).
-The at-trade result (`MutualBenefit.better_off_judged_at_trade`) takes
-only the bridge and voluntariness. Say a man did not rank the good he got above the good he
+The at-trade result (`MutualBenefit.better_off_judged_at_trade`) needs
+no list of its own. It takes only the bridge and voluntariness, and
+both are on each list below. Say a man did not rank the good he got above the good he
 gave. Then look for one of these:
 
 - The trade was not voluntary (`Trade.Voluntary`).

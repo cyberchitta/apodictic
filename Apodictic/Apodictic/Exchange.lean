@@ -40,8 +40,9 @@ set of beliefs, and come apart into the two ways it can fail.
 
 namespace Apodictic
 
-/-- The ends the agent believes, at that time, that some good in
-`goods` can serve. A holding counts for this bundle. -/
+/-- Given a set of goods, the ends the agent believes, at that time,
+that some good in the set can serve. A holding counts for this
+bundle. -/
 def ActionFrame.ServedBy (praxis : ActionFrame) (agent : praxis.Agent)
     (time : praxis.Time) (goods : Set praxis.Means) : Set praxis.End :=
   {want | ∃ good ∈ goods, praxis.Believes agent time good want}
@@ -57,7 +58,7 @@ handing-over is a trade or a robbery. Which one it is depends on what
 refusing would have cost.
 
 Shape: our-reconstruction. That is, the choice of fields that set out
-a trade is ours. `kept` is read as the rest of the holding.
+a trade, and of their types, is ours. `kept` is read as the rest of the holding.
 A `Trade` whose given or received good is also among the kept
 describes no trade. Nothing rules that out, because no theorem in the
 library needs it ruled out. Rothbard assumes the two goods differ ("we
@@ -118,18 +119,21 @@ def Trade.KeptServesOtherEnds {praxis : ActionFrame} (trade : Trade praxis) :
 /-- **Separable from what is kept** — a condition on the situation, NOT
 a universal claim. Take two holdings that differ in one part only.
 If the agent prefers one holding to the other, he prefers its part to
-the other's. It speaks only of holdings whose rest is what this agent
-keeps in this trade. It speaks only of parts that share no end with
-the kept goods. So it reaches the two traded goods only if their ends
-share none with the kept goods' ends. The substitutes condition
-(`Trade.KeptServesOtherEnds`) says exactly that.
+the other's. The condition speaks only of holdings whose rest is what
+this agent keeps in this trade. It speaks only of parts that share no
+end with the kept goods. So the condition reaches the two traded goods
+only if their ends share none with the kept goods' ends. The
+substitutes condition (`Trade.KeptServesOtherEnds`) says exactly that.
 
-It is like independence of uses (`IndependentUses`). That condition
-says a preference between two bundles that differ in one end carries
-down to those two ends. The rest is any set, and the two ends lie
-outside it. This one says it of two parts that are sets of ends, with
-the rest fixed to one trade's holding. Nothing is said about any other
-holding the agent might rank. It fails for complements. A man who keeps a right shoe may
+Separability is like independence of uses (`IndependentUses`). That
+condition takes two bundles that differ in one end only. What the
+bundles share may be any set of ends that holds neither of the two. A
+preference between the bundles then carries down to the two ends.
+Separability says the same of two parts that are sets of ends,
+neither of which shares an end with the rest. The rest is fixed: it is the
+ends of what this agent keeps in this trade. Nothing is said about any other holding the agent might
+rank.
+Separability fails for complements. A man who keeps a right shoe may
 rank (right shoe + left shoe) above (right shoe + hat). He may still
 rank a hat above a left shoe on its own. The left shoe's worth is in
 the pair. Rothbard's p. 85 scales list the two goods alone. They never
