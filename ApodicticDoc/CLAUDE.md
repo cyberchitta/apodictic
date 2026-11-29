@@ -14,8 +14,10 @@ the placeholders of the skill's briefs.
   *Claims no theorem uses* after.
 - A part is a page. Every chapter but one is a single part: its whole
   file. *Marginal utility* (`MarginalUtility.lean`) has an opening page
-  and nine parts under it; there a part runs from its `# ` heading to
-  the next one.
+  and five parts under it; there a part runs from its `# ` heading to
+  the next one. One of them, *Rothbard's route*, is a single page of
+  five sections, each a `## ` heading with its own tag; a link to a
+  section goes to its anchor on that page.
 - A part's generated page is `site/verso/pages/<Part>.html`, or
   `site/verso/pages/Marginal-utility/<Part>.html`; the front page is
   `site/verso/pages/index.html`.
