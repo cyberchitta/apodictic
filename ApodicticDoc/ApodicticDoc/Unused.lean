@@ -33,26 +33,37 @@ the definition of action, follow in turn.
 Demonstrated preference in Rothbard's sense (`DemonstratedPreference`)
 is the bridge from what a man actually does to what he prefers. It is
 one of the claims under {ref "claims"}[The claims]. Rothbard states it
-of any action. Here it is asserted only of the one trade a theorem is
-handed. So the claim does not say that every act demonstrates
-preference. Theorems in three parts carry it:
+of any action: "Any action demonstrates choice based on preference"
+(*MES* p. 307). Here it is asserted only of the trades a theorem names. So the claim does not say that every act demonstrates
+preference. Theorems in three parts carry it. Each names, in its own statement,
+every trade it asserts it of:
 
 - *Exchange* (`MutualBenefit.reverse_valuations` and the other exchange
   theorems).
 - *The regression theorem* (`Regression.indirect_ranks_onward_ends`).
 - *Interest* (`PureInterest.struck_rate_positive`).
 
-Action itself is a definition here (`Action`). No derivation of the
-law of marginal utility uses it. The law is quoted under
-{ref "horses"}[The horses]. Each author's argument for the law is
+Action itself is a definition here (`Action`). Some theorems use it,
+as below. No derivation of the law of marginal utility does. The law
+is quoted under {ref "horses"}[The horses]. Each author's argument for the law is
 here called a route (see {ref "marginal-utility"}[Marginal utility]). On each route,
 the claim the law needs is about a plan: what the man would do with
 every part of his stock, settled in advance. It is not about anything
 he does. The case is made under {ref "finding"}[The finding].
 
-Other theorems do take an action. Five under
-{ref "time-preference"}[Time preference] do, and each carries a claim
-stated of that action. Two examples:
+Mises states the law as a ladder, from a supply of n–1 units to n.
+Besides the two routes, the library has a reading that takes that
+ladder as a history. It uses no plan. In
+place of a plan it takes a claim about what the man does
+(`ActsInOrder`). That claim is stated of an allocation: what he serves
+with the stock he holds (see {ref "vocabulary"}[The vocabulary]). It
+is not stated of an action. So this reading does not use `Action`
+either. That reading gives no route to the law (see
+{ref "ladder-history"}[The ladder as a history]).
+
+Other theorems do take an action. Outside the small frames, five do,
+all under {ref "time-preference"}[Time preference]. Each carries a
+claim stated of that action. Two examples:
 
 - `TimePreference.consumption_reveals` carries demonstrated time
   preference (`DemonstratedTimePreference`).
@@ -69,7 +80,9 @@ and there is at most one action. So the existence statement cannot
 rule out that there is only one action. What his step needs is that
 action is plural: that two distinct actions occur
 (`Mises.ActionRecurs`). The library names that too as a definition
-and asserts it nowhere. One theorem takes it as a hypothesis and
-refutes the second horn with it (`Mises.recurs_refutes_second_horn`).
+and asserts it nowhere. No claim in `Praxeology.lean` states it, so it
+is not one of the claims under {ref "claims"}[The claims] either. One
+theorem takes it as a named hypothesis and refutes the second horn
+with it (`Mises.recurs_refutes_second_horn`).
 
 {docstring Apodictic.Action}
