@@ -1,5 +1,14 @@
 import VersoManual
-import ApodicticDoc.Result
+import ApodicticDoc.Reading
+import ApodicticDoc.Claims
+import ApodicticDoc.MarginalUtility
+import ApodicticDoc.Exchange
+import ApodicticDoc.TimePreference
+import ApodicticDoc.Regression
+import ApodicticDoc.Interest
+import ApodicticDoc.PriceControls
+import ApodicticDoc.Vocabulary
+import ApodicticDoc.Unused
 
 open Verso.Genre Manual
 
@@ -8,14 +17,19 @@ set_option pp.rawOnError true
 /-
 The archaeology part was DROPPED (human decision 2026-09-06): its
 narrative duplicated `_notes/`, its docstring quotes duplicated
-`Result`, and its crashes were rationale for an encoding the library
-no longer uses. `ApodicticDoc.Rejected` went the same way once the
-switch to structures made both crashes unreachable. History lives in
-`_notes/`; this package emits one part.
+the result part, and its crashes were rationale for an encoding the
+library no longer uses. `ApodicticDoc.Rejected` went the same way once
+the switch to structures made both crashes unreachable. History lives
+in `_notes/`.
+
+One chapter per theorem target (human decision 2026-11-29), each in a
+file of its own, with the shared chapters before them and the
+reference chapters after.
 -/
 #doc (Manual) "Apodictic: Machine-Checked Praxeology" =>
 
-Mises claimed that the theorems of praxeology are "perfectly certain
+Mises claimed that the theorems of praxeology, the general theory of
+human action, are "perfectly certain
 and incontestable, like the correct mathematical theorems" (*Human
 Action*, ch. II, §3). They follow, he held, from the plain fact that
 people act, as strictly as a theorem follows from its axioms, and from
@@ -25,38 +39,61 @@ consequence holds only if the deduction does. That is what is tested
 here — whether the deduction runs from the fact of action alone, and
 if not, what else it needs.
 
-The test is run on one law, the law of marginal utility, and on both
-derivations the tradition gives it: Rothbard's in full, and Mises's
-beside it, each rebuilt in Lean 4, a proof assistant. The law
-itself is not Rothbard's. It is ordinary economics — he calls it "this
-fundamental law of economics" and notes it is "sometimes known as the
-law of diminishing marginal utility", and he is emphatic that other
-writers reach it too, wrongly in his view, from psychology. What is
-his is *how it is got*: deduced, he says, from the axiom of human
-action. The deduction is what is supposed to carry the law to
-certainty, so the deduction is what is audited here.
-
 Spoken arguments run on enthymemes — steps that leave a premise
 unstated because a reader will supply it without noticing. A proof
-assistant supplies nothing. Anything the argument passes over in
+assistant is a program that checks every step of a proof. It supplies
+nothing. Anything the argument passes over in
 silence has to be written down before the proof will go through, and
 written somewhere a reader can find it.
 
-**What the audit found.** The derivation goes through, and it needs one
-praxeological claim to do it. That claim is not about anything the man
-does. It credits him with a settled answer, held in advance, to what
-he would do with every stock of horses smaller than the one he has —
-and Rothbard's own restriction is that a man needs no such scale in
-advance, because it shows up only in his concrete choices. He named
-this law as the one exception to that rule, and what he offered to
-warrant the exception is the derivation that needs it. A second demand, weaker,
-is what the law's usual wording needs, and he grounds that one
-elsewhere. Nothing here shows the law false, and nothing in the proof
-runs in a circle. What is left is a question about the warrant — and
-Mises, who gets to the law by another road, arrives at a premise of
-the same shape and offers it none.
+The test is run on six conclusions of Mises and Rothbard. The argument
+for each is rebuilt in Lean 4, a proof assistant, in whole or in part.
+Each has a part of its own:
 
-The case for all of it — the passages, the claim, the conditions, the
-theorems, and the manifest each theorem carries — is in {ref "result"}[The Result].
+- {ref "marginal-utility"}[Marginal utility]: the law of marginal
+  utility, on Rothbard's derivation and on Mises's.
+- {ref "exchange"}[Exchange]: Rothbard's doctrine that both parties to
+  a voluntary exchange benefit.
+- {ref "time-preference"}[Time preference]: two things. One is the
+  doctrine that a satisfaction is preferred sooner rather than later.
+  Both authors state it as universal. The other is Mises's argument
+  that action is impossible without that preference.
+- {ref "regression"}[The regression theorem]: Mises's account of where
+  a medium of exchange can come from.
+- {ref "interest"}[Interest]: Rothbard's argument that a pure rate of
+  interest can never be zero or negative.
+- {ref "price-controls"}[Price controls]: the first step of Rothbard's
+  argument that a price below the market's equilibrium creates an
+  additional shortage, and a price above it a surplus.
 
-{include 1 ApodicticDoc.Result}
+Two parts come before them. {ref "reading"}[How to read it] explains
+the terms every part uses, and where to look for what a theorem
+assumes. {ref "claims"}[The claims] lists every premise meant to hold
+of all action, with the theorems that rest on it.
+
+Two parts of reference come after. {ref "vocabulary"}[The vocabulary]
+gives the definitions that the theorems and the claims are written
+in.
+{ref "unused-claims"}[Claims no theorem uses] sets out the one
+statement at the centre of the doctrine that no theorem here carries:
+that there is any action at all.
+
+{include 1 ApodicticDoc.Reading}
+
+{include 1 ApodicticDoc.Claims}
+
+{include 1 ApodicticDoc.MarginalUtility}
+
+{include 1 ApodicticDoc.Exchange}
+
+{include 1 ApodicticDoc.TimePreference}
+
+{include 1 ApodicticDoc.Regression}
+
+{include 1 ApodicticDoc.Interest}
+
+{include 1 ApodicticDoc.PriceControls}
+
+{include 1 ApodicticDoc.Vocabulary}
+
+{include 1 ApodicticDoc.Unused}

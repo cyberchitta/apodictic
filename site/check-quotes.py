@@ -46,7 +46,7 @@ SOURCES = ROOT / "_notes" / "sources"
 TARGETS = [
     *sorted((ROOT / "Apodictic" / "Apodictic").glob("*.lean")),
     ROOT / "ApodicticDoc" / "ApodicticDoc.lean",
-    ROOT / "ApodicticDoc" / "ApodicticDoc" / "Result.lean",
+    *sorted((ROOT / "ApodicticDoc" / "ApodicticDoc").glob("*.lean")),
     ROOT / "README.md",
 ]
 

@@ -1,0 +1,50 @@
+<section><h1>1. How to read it<span class="permalink-widget inline"><a href="/How-to-read-it/" title="Permalink">🔗</a></span></h1><p><strong>What this is.</strong> This document rebuilds arguments of Mises and
+Rothbard in Lean 4. Lean is a proof assistant: a program that checks
+every step of a proof. Each argument has a part of its own: the law
+of marginal utility, exchange, time preference, the regression
+theorem, interest and price controls. The aim is to find the premises the verbal
+arguments leave unstated.</p><p><strong>Terms.</strong> These words are used in every part.</p><ul><li><p>The library is the Lean code in which every step is checked.</p></li><li><p>A docstring is the text attached to a name in the library.</p></li><li><p>A theorem's signature lists everything it takes: its claims, its
+  conditions, and the things they speak of, such as a man and his
+  stock of goods.</p></li><li><p>A praxeological claim, or claim, is a premise meant to hold of all
+  action, not only in some situations. In the library each claim is a
+  structure: a named bundle of statements, kept in the file
+  <code>Praxeology.lean</code>. See <a href="/The-claims/#claims">The claims</a>.</p></li><li><p>A condition says something about the situation, not about action as
+  such. Where one fails, the theorem says nothing. Each argument's part
+  gives its own. Those of the law of marginal utility are under
+  <a href="/Marginal-utility/The-conditions/#conditions">The conditions</a>.</p></li><li><p>The linter (<code>#lint only unusedArguments</code>) runs on every build, in
+  every file whose theorems carry a claim or a condition. It fails the
+  build when one of those theorems lists anything it never uses. An
+  exception is a name marked with <code>_</code>. That mark records that the hypothesis does no work,
+  and each such case is a finding (see <a href="/Marginal-utility/The-manifest/#manifest">The manifest</a>).</p></li><li><p>A frame (<code>ActionFrame</code>) is a world of agents, goods, ends and times,
+  with what each agent believes and prefers. The library builds some
+  small frames. Some show that the claims and conditions can hold
+  together. Others show that one premise does not give another.</p></li><li><p>The vocabulary is the library's terms, such as a man's stock of
+  goods and his plan for it. See <a href="/The-vocabulary/#vocabulary">The vocabulary</a>.</p></li></ul><p><strong>How to read it.</strong> Lean will not let a proof skip a step. A premise the
+argument needs must be written down, or the proof does not check. It
+goes into the theorem's own statement, or into a definition the
+statement names. So there is one fixed place to look. Read the
+statement, the definitions it names, and the definitions those name in
+turn. Every assumption the theorem rests on is there, or in Lean's
+logical background. The small frames, and every theorem about them,
+are in one file (<code>Consistency.lean</code>). For every theorem outside it,
+that background is two axioms of ordinary mathematics (<code>propext</code>,
+<code>Quot.sound</code>). It holds no claim about economics. Theorems in that file
+may also use a third (<code>Classical.choice</code>). No theorem outside that file
+depends on it.</p><p>The statement is also printed as a manifest. The project's command
+<code>#manifest</code> derives it from the theorem. It sorts what the statement
+lists into kinds: the claims, the conditions, and the things they
+speak of. Some conditions do not appear in the statement itself. They
+are fields of the structures the theorem takes as arguments, such as a
+man's stock of goods. Those structures are definitions the statement
+names. <code>#manifest</code> looks inside each of them that the library defines,
+and prints their conditions too. It looks one level deep. Anything
+deeper is in a definition that one of those names, and so on down. The
+law of marginal utility carries two such conditions:</p><ul><li><p>Every unit of the stock is believed to serve exactly the ends the
+  good can serve, by his lights (<code>stock.unitsAlike</code>).</p></li><li><p>Whatever units the man's plan is asked about, it would serve no end
+  the good is not believed able to serve (<code>plan.servesOnlyWhatItCan</code>).</p></li></ul><p>The line headed <em>logical background</em> is Lean's own. See
+<a href="/Marginal-utility/The-manifest/#manifest">The manifest</a>.</p><p>Each docstring here is taken from the library each time this document
+is built. It is shown with the Lean signature it is attached to. Lean
+checks that signature. It does not check the docstring's words. Each
+manifest is printed by Lean during the same build. The prose around
+them is not checked by Lean.
+</p></section>

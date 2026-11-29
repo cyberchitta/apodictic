@@ -6,11 +6,21 @@ the placeholders of the skill's briefs.
 
 ## Where things are
 
-- The document is `ApodicticDoc/ApodicticDoc/Result.lean`. A part runs
-  from its `# ` heading to the next one.
-- A part's generated page is
-  `site/verso/pages/The-Result/<Part>.html`; the front page is
-  `site/verso/pages/The-Result.html`.
+- The document is `ApodicticDoc/ApodicticDoc.lean` (the front page and
+  the order of the chapters) and one file a chapter in
+  `ApodicticDoc/ApodicticDoc/`. There is one chapter per theorem
+  target, with *How to read it* and *The claims* before them and *The
+  vocabulary* and *Claims no theorem uses* after.
+- A part is a page. Every chapter but one is a single part: its whole
+  file. *Marginal utility* (`MarginalUtility.lean`) has an opening page
+  and ten parts under it; there a part runs from its `# ` heading to
+  the next one.
+- A part's generated page is `site/verso/pages/<Part>.html`, or
+  `site/verso/pages/Marginal-utility/<Part>.html`; the front page is
+  `site/verso/pages/index.html`.
+- A new target is a new chapter file, an `import` and an `{include 1 …}`
+  in `ApodicticDoc.lean`, a line in the front page's list, and the
+  file's name in `site/check-duplication.py`.
 - The source editions are in the lab notebook. The session's private
   instructions say where, and how to search the extraction. A brief's
   `<SOURCES>` is filled from those.
@@ -50,8 +60,8 @@ the exit status.
   `%%% tag %%%` block; `rg -n '%%%'` on the document lists them. Adding
   a tag changes heading anchors, not page URLs.
 - The common terms (library, docstring, signature, linter, frame,
-  vocabulary) are defined under *Terms* on *The Result*, the front
-  page.
+  vocabulary) are defined under *Terms* in *How to read it*
+  (`{ref "reading"}`).
 
 ## Fixed through a rewrite
 
@@ -81,5 +91,5 @@ part's next pass goes in the lab notebook.
 - `<WHAT-THE-DOCUMENT-IS>`: a document that audits Austrian economics
   (Mises, Rothbard) with a proof assistant.
 - `<COMMON-TERMS>`: Terms such as library, docstring, signature,
-  linter, frame and vocabulary are defined once on the front page
-  (*The Result*, under *Terms*).
+  linter, frame and vocabulary are defined once, in the part *How to
+  read it*, under *Terms*.

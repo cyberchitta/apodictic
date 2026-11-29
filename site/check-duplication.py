@@ -61,7 +61,17 @@ N = 8
 # lifted from these rather than from the HTML, because quotation marks are
 # what mark a quotation and the emitted page does not preserve them reliably.
 AUTHORED = [
-    "ApodicticDoc/ApodicticDoc/Result.lean",
+    "ApodicticDoc/ApodicticDoc.lean",
+    "ApodicticDoc/ApodicticDoc/Reading.lean",
+    "ApodicticDoc/ApodicticDoc/Claims.lean",
+    "ApodicticDoc/ApodicticDoc/MarginalUtility.lean",
+    "ApodicticDoc/ApodicticDoc/Exchange.lean",
+    "ApodicticDoc/ApodicticDoc/TimePreference.lean",
+    "ApodicticDoc/ApodicticDoc/Regression.lean",
+    "ApodicticDoc/ApodicticDoc/Interest.lean",
+    "ApodicticDoc/ApodicticDoc/PriceControls.lean",
+    "ApodicticDoc/ApodicticDoc/Vocabulary.lean",
+    "ApodicticDoc/ApodicticDoc/Unused.lean",
     "Apodictic/Apodictic/Praxeology.lean",
     "Apodictic/Apodictic/MarginalUtility.lean",
     "Apodictic/Apodictic/Urgency.lean",

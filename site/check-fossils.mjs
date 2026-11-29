@@ -50,6 +50,9 @@ const RULES = [
   // --- part slugs dropped by the restructure (2026-09-06) ---
   { pattern: /href="\/The-Result\/(Axioms|Commitments|Hypotheses|Theorems|Vocabulary|Findings|Not-in-the-base|Consistency|The-receipt|The-one-premise|The-one-claim)\//,
     why: "part renamed by the restructure; this link 404s" },
+  // --- one chapter per target (2026-11-29): the single chapter is gone ---
+  { pattern: /The-Result\//,
+    why: "the 'The Result' chapter was dropped 2026-11-29; parts are top-level or under /Marginal-utility/" },
 ];
 
 function walk(dir, out = []) {

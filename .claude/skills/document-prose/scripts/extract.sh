@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # Prints one generated page as the text a reader sees. Code listings become
 # "[code listing]": the follow-the-page reader must not lean on them.
-# Usage: extract.sh site/verso/pages/The-Result/<Part>.html > <file outside the repo>
+# Usage: extract.sh site/verso/pages/<Part>.html > <file outside the repo>
 if ((BASH_VERSINFO[0] < 5)); then
   echo "needs bash 5+, found $BASH_VERSION" >&2
   exit 1
