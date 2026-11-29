@@ -445,12 +445,14 @@ someone acquired `m` on an earlier day `k`, against some good `g`. And
 say `g` was then a medium. Then someone acquired `g` before `k`, for
 an end other than passing it on.
 
-Both claims, and the conditions `begins` and `purposive`, are carried
-for every good. The statement does not name the good paid for `m`. The
-proof finds it in the record. So the hypotheses are needed of whatever
-good it finds. The statement carries them for every good, which covers
-any good it might find. In particular `begins` then holds of every
-good: on day 0, nobody appraises any good as a medium. -/
+Both claims, and the conditions `History.BeginsBeforeMedium` and
+`History.AcquisitionsPurposive`, are carried for every good. The
+statement does not name the good paid for `m`. The proof finds it in
+the record. So the proof uses the hypotheses of whatever good it
+finds. The statement carries them for every good, which covers any
+good it might find. In particular `History.BeginsBeforeMedium` then
+holds of every good: on day 0, nobody appraises any good as a
+medium. -/
 theorem prior_money_relates_back {praxis : MediumFrame}
     (history : History praxis) (m : praxis.Means) (n : ℕ)
     (twoDemands : ∀ g, TwoPartialDemands praxis g)

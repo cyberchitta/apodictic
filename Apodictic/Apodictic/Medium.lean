@@ -100,10 +100,11 @@ beliefs about it are read at `date k`. The `time` fields of the
 exchange's two trades are not consulted. Nothing says the record is
 complete. The claim about the record (`AppraisalFromPast`) allows an
 appraisal of a good as a medium after day 0 only where the record shows an earlier
-exchange of that good. A record that leaves exchanges out allows no
-more such appraisals, and may allow fewer. So the claim, asserted of
-an incomplete record, can say more than it does of the complete
-record. -/
+exchange of that good. Removing an exchange from the record never
+makes the claim allow an appraisal it forbade before. Removing one can
+make the claim forbid an appraisal it allowed. So the claim,
+asserted of an incomplete record, is never weaker than of the complete
+one, and can be stronger. -/
 structure History (praxis : MediumFrame) where
   /-- The time of each day. -/
   date : ℕ → praxis.Time

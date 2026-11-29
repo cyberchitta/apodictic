@@ -24,8 +24,10 @@ economy. Bitcoin is one of them. Their first buyers paid money for
 them. What the theorem requires of such a medium depends on how its
 terms are read. Here each reading is written separately in Lean. So a
 move from one reading to another is a change of hypothesis, and the
-change shows in a signature. The end of the page says what each
-reading asks of a medium whose first buyers paid money.
+change shows in a signature. The end of the page takes three versions:
+a broad and a narrow reading of Mises's "other employments", and
+Rothbard's barter version. For each, the page says what it asks of a
+medium whose first buyers paid money.
 
 The theorem has two halves, and only one is here. It is the genetic
 half, about a medium's origin. The other half says that today's
@@ -63,7 +65,9 @@ traded before, and the theorem is not about that coin.
 
 The regress runs back through what happened. So there is a record of
 it (`History`). The record holds the exchanges made on each day. Days
-are counted from a first one.
+are counted from a first one. The Lean numbers that first day 0. The
+example below keeps Rothbard's numbers, so his day 1 is the record's
+day 0.
 
 {docstring Apodictic.History}
 
@@ -94,7 +98,7 @@ below:
 *Indirect exchange needs no new claim.* Take a man who trades for a
 good only to pass it on. He ranks what he expects to reach by passing
 it on above what the good he gave could do. That is the exchange
-theorem again, with onward ends counted like any others
+theorem again ({ref "exchange"}[Exchange]), with onward ends counted like any others
 (`Regression.indirect_ranks_onward_ends`). It carries the same claim
 and conditions as the exchange theorem. It adds one condition: that he
 wants the good for nothing else (`Trade.PurelyIndirect`). No theorem
@@ -128,9 +132,10 @@ the definitions above. On that reading, nobody appraises gold as a
 medium on days 1 to 3. Someone does on day 4.
 
 *The regress.* Mises states his conclusion in the negative. The
-negative form needs the fewest claims: one. Say nobody
-acquired the good, before a given day, for an end other than passing
-it on. Then on that day nobody appraises it as a medium. In the
+negative form carries one claim. The positive form, below, carries
+two. Say that before a given day nobody acquired the good for an end
+other than passing it on. Then on that day nobody appraises it as a
+medium. In the
 example, say nobody acquired gold before day 4 for an end other than
 passing it on. Then on day 4 nobody appraises gold as a medium:
 
@@ -179,7 +184,8 @@ claim and the conditions:
 - Say that end is not onward. Then his was an acquisition for an end
   other than passing the good on. The third condition (`noDirect`)
   says there was none.
-- The steps cannot go on for ever. Days are counted from a first one.
+- The steps cannot go on for ever. Each lands on an earlier day, and
+  days are counted from a first one.
   The first condition (`History.BeginsBeforeMedium`, below) says
   nobody appraises the good as a medium on that first day.
 
@@ -253,12 +259,12 @@ At each step back, the proof meets an acquirer and the end he wanted
 the good for. If the end is onward, the regress goes on. If it is not,
 the regress has arrived. The negative form never has to decide which.
 It concludes a denial: nobody appraises the good as a medium. So it is
-enough that each case leads to a contradiction. A non-onward end
+enough that either answer leads to a contradiction. A non-onward end
 contradicts its third condition (`noDirect`). An onward end makes the
 acquirer an appraiser on an earlier day, and the same argument rules
-that out. Ruling out both cases needs no decision between them. The
+that out. Ruling out both answers needs no decision between them. The
 positive form must hand over the acquisition. So at each step it must
-know which case it is in. Nothing in the vocabulary decides that. A sentence of
+know which answer holds. Nothing in the vocabulary decides that. A sentence of
 Mises's own decides it: "Thus the demand for a medium of exchange is
 the composite of two partial demands: the demand displayed by the
 intention to use it in consumption and production and that displayed
@@ -266,12 +272,13 @@ by the intention to use it as a medium of exchange". Read the two
 parts as leaving nothing over. Then the composite is the statement
 that each end is onward or is not. That statement is a case of the law
 of excluded middle. With excluded middle, every question would count
-as having a yes-or-no answer, whether or not anything settles it (see
-{ref "manifest"}[The manifest], on `Classical.choice`). The library's
-theorems do without it. The one exception is the file of small frames
-(`Consistency.lean`; see {ref "reading"}[How to read it]). Proofs that do
-without excluded middle are called constructive. So the statement enters as a named claim
-(`TwoPartialDemands`), not as logic.
+as having a yes-or-no answer, whether or not anything decides it (see
+{ref "manifest"}[The manifest], on `Classical.choice`). Proofs that do
+without excluded middle are called constructive. The library's
+theorems are constructive. The one exception is the file of small
+frames (`Consistency.lean`; see {ref "reading"}[How to read it]). So
+the statement enters as a named claim (`TwoPartialDemands`), not as
+logic.
 The sentence is Mises's. Reading "composite" as leaving nothing over
 is ours.
 
@@ -299,7 +306,7 @@ claim (`TwoPartialDemands`) decides less. It decides, for each end,
 whether that end is onward. Whether the good is a medium on a day asks
 something else: whether some agent, that day, believes it serves some
 onward end (`History.MediumAt`). That is a question about every agent
-and every end at once. No claim here settles it. It would take
+and every end at once. No claim here decides it. It would take
 excluded middle for that question too. The claim grants excluded
 middle for no other question (its *Does not say*, item 4).
 
@@ -326,10 +333,10 @@ ours.
 The narrow theorem adds nothing but the condition. It is the broad
 positive form, with the condition applied to the acquisition that form
 finds. The library also states the narrow negative form
-(`Regression.no_medium_without_narrow_acquisition`). Say nobody
-acquired the good before a given day for an end, other than passing
-it on, among those supplied.
-Then, given the condition, nobody appraises it as a medium that day.
+(`Regression.no_medium_without_narrow_acquisition`). Take the ends
+supplied as consumption or production, leaving out passing the good
+on. Say that before a given day nobody acquired the good for one of
+them. Then, given the condition, nobody appraises it as a medium that day.
 It too is the broad form with the condition applied.
 
 *Rothbard's two versions.* Rothbard states the origin twice, and
@@ -344,7 +351,7 @@ differently:
   (*MES* ed., p. 1021).
 
 The first version adds a clause to the conclusion. The clause is that
-the earlier acquisition, for an end other than passing the good on, was
+the earlier acquisition for an end other than passing the good on was
 made against a good not then a medium. The library does not derive
 that clause from its claims. It takes it as a condition on every
 earlier acquisition of the good (`History.FormedInBarter`). The conclusion's clause is that condition,
@@ -353,7 +360,7 @@ read Rothbard's days 1 to 3 as having no medium at all. Then nothing
 given for gold before day 4 was a medium, and the condition holds. It
 fails if, on some day before the day in question, the good was
 acquired against a good that someone then appraised as a medium. A
-good bought with money is one case:
+good bought with money before that day fails it:
 
 {docstring Apodictic.History.FormedInBarter}
 
@@ -397,7 +404,9 @@ acquisition of that good for an end of its own. It does not give that
 the acquisition was in barter. And the theorem carries both claims, and the two
 conditions on the record's start and on purposive acquisitions
 (`History.BeginsBeforeMedium`, `History.AcquisitionsPurposive`), for
-every good. Its docstring says why.
+every good. Its docstring says why. So it assumes, among other things,
+that on the record's first day nobody appraises any good at all as a
+medium.
 
 {docstring Apodictic.Regression.prior_money_relates_back}
 
@@ -424,13 +433,16 @@ is the claim again (`Regression.ownPastPrice_of_claim`).
 
 {docstring Apodictic.Regression.ownPastPrice_of_claim}
 
-*The case.* The library builds one frame to test this on. In it, a
-good is first believed fit only for eating. From the next day, it is
-also believed fit for passing on. In this frame both claims hold. So
-does every condition of the positive barter and narrow theorems. The
-negative forms are not tried on this frame. And on the
-second day someone appraises the good as a medium. So the theorems do
-not hold merely because nothing meets their hypotheses. The test is
+*A frame with a medium.* The library builds one frame to test this
+on. In it, a good is first believed fit only for eating. From the next
+day, it is also believed fit for passing on. In this frame both claims
+hold. So does every condition of three positive forms, for the second day:
+the broad one, the barter one and the narrow one. And on the second day someone
+appraises the good as a medium. So those three theorems do not hold
+merely because nothing meets their hypotheses (see
+{ref "reading"}[How to read it], on frames). The negative forms are not tried on this frame.
+The broad negative form's third condition (`noDirect`) fails here for every day after the
+first: on the first day, the good is acquired for eating. The test is
 thin, and it is worth saying where:
 
 - There is one agent. So the acquirer the regress finds is the same
@@ -447,16 +459,19 @@ thin, and it is worth saying where:
   (`Regression.indirect_ranks_onward_ends`) among them.
 
 *What a failure would point at.* Suppose a good is a medium. And no
-earlier acquisition of it, for an end other than passing it on, is to
-be found. Then one of these happened:
+earlier acquisition of it for an end other than passing it on is to
+be found. The positive form concludes such an acquisition. So one of
+its other hypotheses failed. The second claim (`TwoPartialDemands`)
+is taken up after the list. The others give one of these:
 
 - The record began inside a monetary economy, with the good already a
   medium on its first day (`History.BeginsBeforeMedium`).
 - Someone took the good believing it good for nothing
   (`History.AcquisitionsPurposive`).
 - The record is missing an exchange that happened. A missing exchange
-  can make only the claim fail: the claim is the one hypothesis that
-  asks the record for an exchange. Then the claim fails of the record.
+  can make only the first claim (`AppraisalFromPast`) fail: it is the
+  one hypothesis that asks the record for an exchange. Then the claim
+  fails of the record.
   It may still hold of the complete record.
 - The first claim failed (`AppraisalFromPast`). Someone appraised the
   good as a medium when it had never changed hands. He might have done
@@ -477,12 +492,13 @@ acquisition earlier than his.
 
 For a medium whose first buyers paid money, the versions come apart:
 
-- Rothbard's barter version is silent. Its condition fails wherever
-  the good was bought with money before the day in question.
+- Rothbard's barter version is silent: it says nothing of such a
+  medium. Its condition (`History.FormedInBarter`) fails wherever the
+  good was bought with money before the day in question.
 - The broad theorem is not silent on that account, since it never
   asks what was paid. Say the record begins before the good is a
   medium (`History.BeginsBeforeMedium`), and every acquisition was for
-  some end (`History.AcquisitionsPurposive`). Then it asks a question
+  some end (`History.AcquisitionsPurposive`). Then the theorem asks a question
   about the early acquirers. Did some early acquirer want the good for
   an end other than passing it on? Say the record shows none before a
   day on which the good is a medium. Then, by the negative form, the
@@ -490,7 +506,7 @@ For a medium whose first buyers paid money, the versions come apart:
   record is complete, it failed of the complete record too. If the
   record misses an exchange, the failure may be the record's alone.
 - The narrow theorem asks more: that what they wanted it for was
-  consumption or production. It is silent where the good was first
+  consumption or production. It says nothing where the good was first
   wanted for a game, a cause, or a test.
 
 This page does not answer these questions for Bitcoin. Nor does it say
