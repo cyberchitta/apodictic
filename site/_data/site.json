@@ -48,6 +48,11 @@
       "date": "2026-11-25",
       "version": "0.6.0",
       "note": "Interest."
+    },
+    {
+      "date": "2026-11-28",
+      "version": "0.7.0",
+      "note": "Price controls."
     }
   ]
 }
