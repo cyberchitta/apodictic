@@ -13,8 +13,9 @@ set_option verso.code.warnLineLength 0
 tag := "vocabulary"
 %%%
 
-Reference. These are the definitions the statements above are written
-in. Nothing earlier depends on having read them.
+Reference. These are the definitions the document's statements are
+written in. Nothing in the chapters before this one depends on having
+read them.
 
 Terms such as library, claim, condition and frame are explained under
 {ref "reading"}[How to read it]. What the audit turned up, its findings, is
@@ -51,7 +52,7 @@ The plan below, and an allocation further down, are each set against
 an action (`Action`). An action is one agent, at one time, using means
 he believes will bring about one chosen end. By acting he gives up at
 least one other end. Its definition is shown under *Claims no theorem
-uses*.
+uses*. It is a definition, not a claim: it asserts nothing.
 
 {docstring Apodictic.Stock}
 
@@ -68,8 +69,8 @@ the history reading, of an allocation. That reading is under
 - `unitsAlike` is a field of the stock. It says every unit is believed
   to serve exactly the ends the good can serve, by his lights
   (`stock.serves`). So once a stock holds at least one unit,
-  `unitsAlike` fixes `stock.serves`: it is the set of ends each unit
-  is believed to serve.
+  `unitsAlike` fixes `stock.serves`, that is, settles which set it is.
+  That set must be the set of ends each unit is believed to serve.
 
 Three claims quantify over those ends (see {ref "claims"}[The claims]).
 Two are the claims of the two routes: swap dominance (`SwapDominant`)
@@ -86,22 +87,29 @@ Each is a field inside such an argument: `unitsAlike` inside the
 stock, `servesOnlyWhatItCan` inside the plan or the allocation. So
 neither condition appears in the signature. Lean builds no stock
 without a proof of its `unitsAlike`, and no plan or allocation without
-a proof of its `servesOnlyWhatItCan`. So whoever supplies one has
-already discharged its condition, that is, proved it. Both conditions
-are still assumptions the theorems rest on. So `#manifest` reads one level in
-and reports them, and they are not hidden.
+a proof of its `servesOnlyWhatItCan`. So whoever supplies a stock, a
+plan or an allocation has already discharged its condition, that is,
+proved it. Yet the theorems still rest on both conditions. A theorem
+that takes a stock can be used
+only where `unitsAlike` has been proved of it. One that takes a plan or
+an allocation can be used only where `servesOnlyWhatItCan` has been
+proved of it. `#manifest` reads one level in and reports them, so
+they are not hidden.
 
-The two are not alike, and the manifest does not pretend otherwise:
+The two are not alike, though `#manifest` lists both under one
+heading, the conditions carried by the vocabulary:
 
 - Take a plan that puts a horse to a job the man does not believe a
   horse can do. That is not a situation that might obtain. It is an
   incoherent plan. So `servesOnlyWhatItCan` assumes nothing about the
-  world. The same field on an allocation is said of what he did. It
-  assumes nothing either.
-- A lame horse is a situation that might obtain. Say the man does not
-  believe it can do a job he believes his other horses can do. Then
-  his units are not believed to serve the same ends, and `unitsAlike`
-  fails. So `unitsAlike` does assume something about the world.
+  world. The same field on an allocation is said of what he did.
+  Putting a unit to such a job is not an allocation of that good, as
+  the definition of `Allocation` below says. So the field assumes
+  nothing there either.
+- A lame horse is a situation that might obtain. Say there is a job
+  the man believes his other horses can do. He does not believe the
+  lame horse can do it. Then his units are not believed to serve the
+  same ends, and `unitsAlike` fails. So `unitsAlike` does assume something about the world.
 
 Whether a carried condition assumes something about the world cannot
 be read off its statement in Lean. It is a judgement about the world,
@@ -109,9 +117,12 @@ so `#manifest` cannot make it (see {ref "manifest"}[The manifest]). It
 is made by hand, and the two bullets above are that judgement.
 
 The library has a rule for a condition that can fail. It becomes a
-named hypothesis wherever the linter allows. The linter allows a
-hypothesis only where some proof uses it. So such a condition stays a
-field only where no proof uses it. A condition no proof uses stays a
+named hypothesis wherever the linter allows. Without the `_` mark,
+that is wherever some proof uses the condition: as the library uses
+the linter, an unmarked hypothesis no proof uses fails it. Where the
+linter runs, and how it can be switched off, is under
+{ref "manifest"}[The manifest]. The rule's other half is that such a
+condition stays a field only where no proof uses it. A condition no proof uses stays a
 field if it does work in the vocabulary, that is, if it fixes what a
 claim speaks of. If it does no work, it is dropped.
 
@@ -125,13 +136,15 @@ plan that met it is still a plan, and the law still holds of it. See
 
 `unitsAlike` can fail too, yet it stays a field. No theorem's proof uses it, so
 as a hypothesis it would fail the unused-argument linter. Marking it
-with `_` would record that it does no work. But it does work: it fixes
-the ends the three claims above speak of. So, by the rule, it stays a
-field, and `#manifest` reports it.
+with `_` would record that it does nothing. But it does work in the
+vocabulary: in a stock with at least one unit, it fixes the ends the
+three claims above speak of. So, by the rule, it stays a field, and
+`#manifest` reports it.
 
-Interchangeability of units is *not* hidden down there. The plan is
-indexed by which exact units the man holds. That it depends only on
-how many of them there are is a separate named condition
+Interchangeability of units is *not* hidden down there. The plan
+gives ends for each set of units, not for each number of units. So two
+sets of the same size may get different ends. That the plan depends
+only on how many units a set holds is a separate named condition
 (`AllocationPlan.Homogeneous`). It is given in full under *The
 conditions*, along with the other conditions.
 
@@ -143,12 +156,13 @@ carries `Stock.Grows`:
 
 - The ladder judged on the earlier scale (`Temporal.ladder_judged_earlier`)
   does not need the growth. Added to that theorem as a hypothesis, the
-  growth fails the unused-argument linter. The theorem's earlier scale
-  is the ranking he held at the moment the theorem calls earlier
-  (`earlierTime`). Nothing in the theorem orders its two times.
+  growth fails the unused-argument linter. The theorem takes two
+  times, and names one of them `earlierTime`. Its earlier scale is the
+  ranking he held at that time. The name orders nothing: nothing in
+  the theorem says that time comes first.
 - The ladder judged on the later scale is written out as a statement
   (`Temporal.LadderJudgedLaterFromOrder`). That statement takes the
-  growth as a hypothesis. It is the only one that does. A counter-model
+  growth as a hypothesis. No other statement in the library does. A counter-model
   shows it false (`Model.later_judged_ladder_fails`).
 
 {docstring Apodictic.Allocation}

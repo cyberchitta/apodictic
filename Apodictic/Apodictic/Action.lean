@@ -72,8 +72,8 @@ structure ActionFrame where
   relation
   on single ends has no bundles to break down, so it could not state
   that condition at all. Ranging over bundles is what lets independence
-  of uses be a named hypothesis, instead of something the vocabulary
-  quietly enforces.
+  of uses be a named hypothesis, instead of something built into the
+  vocabulary, where no signature shows it.
 
   Audit note on shape: an assumption can hide in the shape of a
   structure, which fields it has and their types, where no signature
@@ -128,7 +128,8 @@ alternative end.
 
 The fields hold together as a package. Nothing with fewer parts
 counts as an action. The first five fields are the parts. The last
-three are requirements the parts must meet. But this is a definition, so it asserts nothing.
+three are requirements the parts must meet. But this is a definition,
+so it asserts nothing.
 Shape: our-reconstruction. That is, the choice of fields that set out
 an action, and their types, is ours.
 

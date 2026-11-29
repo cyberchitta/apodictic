@@ -63,11 +63,12 @@ the larger of two sub-stocks and not with the smaller
 sub-stock that would serve each. An `Action` has one chosen end. A
 single act of allocating cannot tell the served ends apart from one
 another. They all sit inside its one chosen end, as one package.
-Several acts at that time would still be what he does with the whole
-stock he holds. The law compares two sub-stocks, and the smaller is a part of
-the stock he might have held instead. What he would do with it is in
-the plan, and no act of the agent's exhibits it. So what the law of
-marginal utility rests on is not action at all. In the Lean, no
+The law compares two sub-stocks. The smaller is a set of units he
+might have held instead of the whole stock he holds. What he would do
+with it is in the plan, and no act of the agent's exhibits it. Several
+acts at that time would not exhibit it either. Together they would
+still be what he does with the whole stock he holds. So what the law
+of marginal utility rests on is not any act of his. In the Lean, no
 derivation of the law uses `Action`.
 
 The plan is indexed by WHICH units, not by how many. To say it depends
@@ -193,9 +194,11 @@ disposition the counterfactual readings need: Rothbard's route and
 Mises's, which ask what he would do with fewer units than he holds. This structure instead records one
 allocation of one stock at one time. It is indexed by nothing: not by
 sub-stock, not by size. What the agent would have done with fewer
-units is not in it. It cannot be asked of it. Mises's history — "if
-the supply available increases from n–1 units to n units" — is then
-two of these at two times. It is not one plan read at two sizes.
+units is not in it. That question cannot be asked of an allocation.
+Mises's words "if the
+supply available increases from n–1 units to n units", read as a
+history, are then about two of these at two times. They are not
+about one plan read at two sizes.
 
 Audit note on shape: `servesOnlyWhatItCan` is definitional, as for
 the plan. Putting a unit to an end the good is not believed able
@@ -219,7 +222,8 @@ the later time holds every unit of the stock at the earlier time, and
 one more.
 
 It says nothing about the order of the two times. `Time` carries no
-order, and this definition does not ask for one. The words "earlier"
+order in the frame (`ActionFrame`), and this definition does not ask
+for one. The words "earlier"
 and "later" are only the names of the two stocks. Nothing says the
 first stock's time comes before the second's. Leaving the order out lets a theorem show
 whether it needs one. The earlier-judged ladder
