@@ -317,8 +317,7 @@ asked what he would do with five horses. It is that we gave him a
 settled answer for every set at once. No act of his settles it.
 
 *The exemption.* The law itself says something about the man's
-choices before they are made. Rothbard saw a difficulty here. He
-exempted this law by name. He did it on that same page, in a subordinate
+choices before they are made. Rothbard exempted this law by name. He did it on that same page, in a subordinate
 clause, with no argument attached. No one can predict with certainty the
 course of a man's choices, he says, "except that they will follow the law of
 marginal utility, which was deduced from the axiom of action".
@@ -441,7 +440,8 @@ this page does not settle.
   is about what the man served as his stock grew. It uses a claim
   about what he actually does (`ActsInOrder`), and no plan at all. It
   proves the ladder only on the scale he ranked by before the stock
-  grew. The first two routes rest on a plan their authors refuse. This
+  grew. The first two routes rest on a plan their authors' rules
+  refuse (Mises's, on this document's reading). This
   one needs no plan, and needs two conditions instead. Any two wants
   the good was believed able to serve were ranked at
   the earlier moment, one way or the other
@@ -1169,7 +1169,10 @@ form. His premise is as counterfactual as Rothbard's. It says what the
 agent would serve at every smaller supply. And Mises restricts value
 scales exactly as Rothbard does, three chapters earlier: "These scales
 have no independent existence apart from the actual behavior of
-individuals" (ch. IV, §2). So the warrant problem is Mises's too.
+individuals" (ch. IV, §2). This document reads that rule as refusing
+his premise too: a standing counterfactual, settled before any
+behavior, whether or not it is a scale. So the warrant problem is
+Mises's too.
 
 The two authors meet it differently:
 
@@ -1449,8 +1452,11 @@ contradict. That is why the claim's status is our reconstruction and
 not theirs.
 
 *The trade.* The counterfactual routes need a plan that no act
-exhibits. Both authors deny a scale that stands apart from the
-concrete choices, and the plan is one (see {ref "circle"}[The circle]).
+exhibits. Each author's rule refuses what his route rests on. On Rothbard's route the plan
+with its claim is a scale apart from the concrete choices, which his
+rule denies. On Mises's
+it is a standing counterfactual, which this document reads his rule as
+refusing (see {ref "circle"}[The circle]).
 Judged on the later scale, the history needs a scale that no act can
 show to have stayed put. On their own doctrine a scale is known only
 from acts. Mises: "These scales have no independent existence apart
@@ -1464,7 +1470,8 @@ the two acts (`earlier.NoNewUses later`). Neither author addresses that conditio
 Nothing in the texts grants it, and nothing refuses it. So the two
 routes pay in different coin:
 
-- The counterfactual routes rest on something their authors refuse.
+- The counterfactual routes rest on something their authors' rules
+  refuse (Mises's, on this document's reading).
 - The history route, judged on the earlier scale, needs one condition
   across the two moments (`earlier.NoNewUses later`), and it is one
   they never examined.
@@ -1664,20 +1671,30 @@ So how far the premises reach is not the trouble, on either route.
 
 The trouble is what both premises are. Each is a claim about the plan.
 The plan is a settled answer, held in advance, for every one of those
-sub-stocks at once. It answers before any of the choosing. On the rule
-above, a scale shows up choice by concrete choice, as each choice is
-made (see *The finding*). So no act of his settles the plan. It is a scale that
-stands apart from the concrete choices. Both rules deny such a scale.
+sub-stocks at once. It answers before any of the choosing, so no act
+of his settles it. On the rule above, a scale shows up choice by
+concrete choice, as each choice is made (see *The finding*).
+
+- On Rothbard's route the plan with its claim (`SwapDominant`) is a
+  scale that stands apart from the concrete choices. His rule denies
+  such a scale.
+- On Mises's route the claim (`ServedInOrder`) asserts no preference.
+  It takes the ranking as given and says only what the plan serves. So
+  there the plan with its claim is no scale. It is still a standing
+  counterfactual: what he would serve at every smaller supply, settled
+  before any act. This document reads Mises's rule as refusing that,
+  scale or not.
+
 The case is made for Rothbard under *The finding*, and for Mises under
 *Mises's route*.
 
-*Where each meets the difficulty.* Rothbard sees the difficulty. The
-law says something about the man's choices before they are made. So
-does the plan. On p. 33, the page that states his rule, he says no one
-can predict with certainty the course of a man's choices, "except that
+*Where each meets the difficulty.* The difficulty is that plan,
+settled in advance for every sub-stock at once. The law says something about the man's choices before they are made. So
+does the plan. On p. 33, where Rothbard states his rule, he says no
+one can predict with certainty the course of a man's choices, "except that
 they will follow the law of marginal utility, which was deduced from
-the axiom of action". That subordinate clause exempts the law from the
-rule, by name. He attaches no argument. The circle runs like this:
+the axiom of action". That subordinate clause excepts the law, by name,
+from what no one can predict. He attaches no argument. The circle runs like this:
 
 - The clause says in advance what his choices will obey. The plan, too,
   says in advance what he would choose. His page refuses scales apart
@@ -1734,7 +1751,8 @@ cannot change the tense.
 That is a reason, not a result. Nothing here proves that no premise
 about actual choices can reach the law. No one has tried to prove it.
 What the audit has is two routes. Each rests on a standing
-counterfactual that its author disowns.
+counterfactual that its author's rule refuses. On Mises's route that
+is this document's reading.
 
 A third reading drops the one moment. It speaks only of what the man
 did. On it, he held the smaller supply at an earlier moment. It needs
@@ -1755,7 +1773,7 @@ The two have a common form. Each time, the warrant does not reach
 what it would have to warrant:
 
 - For the standing plan, the only warrant his page leaves room for is
-  the exemption. What it names is only the law.
+  the exemption. It names the law, not the plan.
 - Rothbard's definition of a supply is offered as the warrant for a
   plan that does not care which units the man has, only how many
   (`plan.Homogeneous`). What it reaches is a fact about the units

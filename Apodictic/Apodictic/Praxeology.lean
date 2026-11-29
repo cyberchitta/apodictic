@@ -108,8 +108,10 @@ A tension remains, and it is Rothbard's own. It is not that this claim
 reaches sub-stocks the agent does not hold. That reach is his (see
 *Anything about units not on hand*, below). It is that the claim
 attributes a STANDING disposition. The plan is one object, at one
-time. It assigns served ends to every sub-stock at once. That is a
-value scale formulated in advance of the choices it covers. It is the
+time. It assigns served ends to every sub-stock at once, and this
+claim ranks what it serves at each above every one-swap alternative.
+Plan and claim together are a value scale formulated in advance of the
+choices it covers. It is the
 thing Rothbard says is not needed. He holds that praxeology "may deal
 with utilities only as deduced from the concrete actions of human
 beings" (*MES* p. 882 n. 8). Inside this very chapter he writes that
@@ -120,19 +122,21 @@ scales" (*MES* p. 33). His actor needs no scale in advance. The scale
 is revealed choice by concrete choice as he goes. This claim gives him
 one up front.
 
-Yet on that same page he exempts this law from the restriction. He
+Yet on that same page he excepts this law from what no one can predict. He
 does it in a subordinate clause, without argument. Choices cannot be
 predicted "except that they will follow the law of marginal utility,
 which was deduced from the axiom of action". So the one thing that
 may be said in advance about the choices is that they follow the law.
-That is what licenses attributing the standing plan this claim is
-asserted of. And that plan is the premise the law is derived from. The warrant for the premise is
-the conclusion.
+That leaves the exemption as the only room his page gives the
+standing plan this claim is asserted of. He does not say it licenses
+one. And that plan is the premise the law is derived from. If the
+exemption is its warrant, the warrant for the premise is the
+conclusion.
 
 The circle is in the WARRANT, not in the proof. Nothing in the Lean
 is circular. `marginal_utility` derives the law from this claim. This
-claim is asserted, never proved. What is circular is Rothbard's
-licence for asserting it.
+claim is asserted, never proved. What is circular is the only licence
+his page leaves room for.
 
 It is asserted of ONE plan, not of every plan of that shape. That is
 not a hedge. Given one plan, a rival can always be defined: the same
@@ -258,8 +262,8 @@ that in the first case acting man has n units of a homogeneous supply
 and in the second case n–1 units." The reason takes the n–1 case as
 an assumption. It does not say what act would show the choice he would
 make there. And it is given for the definition, not for this claim.
-Rothbard exempts the law circularly. Mises assumes the counterfactual
-case. Neither warrants his counterfactual premise.
+The only warrant Rothbard's page leaves room for is circular. Mises
+assumes the counterfactual case. Neither warrants his counterfactual premise.
 
 Does not say:
 

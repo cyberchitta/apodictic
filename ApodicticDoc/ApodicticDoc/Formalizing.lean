@@ -114,7 +114,8 @@ The findings:
   does not prefer the second to the first. Rothbard writes as though
   the man's value scale were simply given: "the" marginal unit, "the"
   least urgent want (*MES* pp. 24–27). He never argues that there is
-  only one. Here that scale is the plan. What is proved is narrower:
+  only one. Here what stands in for that scale is the plan, held to
+  swap dominance. What is proved is narrower:
   no rival plan that, at some set of units, is one swap from his also
   satisfies swap dominance. The theorem says nothing of a rival plan
   that is never a single swap from his, at any set of units.
