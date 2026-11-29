@@ -19,7 +19,7 @@ creates an additional shortage, and a price above it a surplus.
 The minimum wage is his case of the second. This part rebuilds the
 first step of that argument: at or below a price that clears the
 market, at least as many buyers are willing as sellers, and more
-under one further condition. Lean checks the step. It carries
+under one further condition. Lean checks the step. The step carries
 no claim: no premise meant to hold of all action. What it needs is in
 its conditions and in the shape of the market it speaks of. Both are
 set out below.
@@ -79,19 +79,15 @@ sellers (`Market.supplied`).
 
 {docstring Apodictic.Market.supplied}
 
-Four choices here are the library's. The first and the last widen
-Rothbard's case: his market is one instance of each. The second arises
-only once a buyer's limits can differ by unit. There it is one of
-several readings. The third his own example bears out.
-
+Four choices here are the library's:
 
 - A buyer's limit may differ from unit to unit. Rothbard gives each
   buyer one limit. His case is the special case where a buyer's limit
   is the same for every unit.
 - Willing to buy means willing for at least one unit on offer. Where
-  every buyer's limit is the same for every unit, that is the same as
-  being willing for a particular unit, whichever is picked
-  (`Market.willingToBuy_iff_of_homogeneous`).
+  every buyer's limit is the same for every unit, being willing for at
+  least one unit is the same as being willing for a particular unit,
+  whichever is picked (`Market.willingToBuy_iff_of_homogeneous`).
 - Limits count as met when the price equals them. Rothbard's Table 2
   fits this reading (below). So does his seller Z5, "whose minimum
   selling price is 89", who "is just able to make his sale at 89"
@@ -99,6 +95,11 @@ several readings. The third his own example bears out.
 - Prices are of any kind that has an order, not only sums of money.
   The order may leave some pairs of prices incomparable (it is a
   preorder).
+
+The first and the last choice widen Rothbard's case: his market is one
+instance of each. The second arises only once a buyer's limits can
+differ by unit. There it is one of several readings. The third his own
+example bears out.
 
 The library builds Rothbard's market and recomputes Table 2 from his
 two lists, reading both limits as met at equality. Every row matches:
@@ -110,8 +111,8 @@ theorem names it as a condition:
 
 - One unit per seller and one purchase per buyer. This is Rothbard's
   own setup (pp. 112–113).
-- The limit prices are given, and they do not move with the price
-  called. Where they come from is not modelled. The frame's
+- The limit prices are given. They stay the same whatever price the
+  buyers and sellers are counted at. Where they come from is not modelled. The frame's
   preferences (`Prefers`) are not used, so nothing ties a limit price
   to what the agent prefers.
 - There are finitely many buyers and sellers. Lean needs this to count
@@ -122,7 +123,9 @@ theorem names it as a condition:
   sizes. Nothing says every two prices are comparable. Nothing
   needs it. Apart from counting, the theorems about a general market
   use only given comparisons, one price at or below another, and that
-  this order is transitive.
+  this order is transitive. Two theorems take a further condition, that
+  every buyer's limit is the same for every unit (`Market.Homogeneous`,
+  below). They also use the equal limits it states.
 
 *The schedules slope.* As the price rises, quantity demanded does not
 rise, and quantity supplied does not fall. This is a theorem, not an
@@ -135,11 +138,7 @@ willing at any higher one.
 {docstring Apodictic.Market.supplied_monotone}
 
 *Clearing.* A price clears the market (`Market.Clears`) when the two
-counts are equal there. Rothbard describes a cleared market three ways.
-The library takes the first, because it needs only the two counts. The
-second would need a model of bidding, and the third a pairing of
-buyers with sellers. Neither is built. So the library does not show
-that the three say the same:
+counts are equal there. Rothbard describes a cleared market three ways:
 
 - The price is "a resting point where the quantity demanded is equal
   to the quantity supplied" (p. 116).
@@ -147,6 +146,11 @@ that the three say the same:
   sellers to bid prices down" (p. 116).
 - "All those buyers and sellers who are willing to make exchanges can
   do so" (p. 117).
+
+The library takes the first, because it needs only the two counts. The
+second would need a model of bidding, and the third a pairing of
+buyers with sellers. Neither is built. So the library does not show
+that the three say the same.
 
 {docstring Apodictic.Market.Clears}
 
@@ -166,8 +170,12 @@ At that price, the quantity supplied is at most the quantity demanded
 The library shows it strict under one more condition
 (`Market.Between`): some buyer is willing at the price and not at the
 clearing price, or some seller is willing at the clearing price and not
-at the price. A buyer of that kind makes the demand step strict. A
-seller of that kind makes the supply step strict.
+at the price. A buyer of that kind makes the demand step strict. He is
+counted in demand at the price and not at the clearing price. Every
+buyer counted at the clearing price is counted at the price too. A
+seller of that kind makes the supply step strict. He is counted in
+supply at the clearing price and not at the price. Every seller counted
+at the price is counted at the clearing price too.
 
 {docstring Apodictic.Market.Between}
 
@@ -250,9 +258,16 @@ which no price clears:
 
 {docstring Apodictic.Model.PriceControl.wholeUnits_never_clears}
 
-So a clearing price may not exist in a market of whole units.
-Rothbard's market is one: it counts whole horses. His numbers happen to
-give a clearing price, at 89.
+In this market prices are whole numbers, from 0 up. At 0, one buyer is willing
+and no seller. At 1, one buyer and two sellers. Above 1, no buyer and
+two sellers. Supply jumps from none to two at 1, and demand is never
+more than one. So a clearing price may not exist in a market of whole
+units. Rothbard's horse market is also a market of whole units: it
+counts whole horses. His two lists happen to give a clearing price, at
+89.
+
+The library builds no market in which divisibility gives a clearing
+price.
 
 *Homogeneous units are not needed for the static step.* Rothbard stipulates them. The
 library states them as a condition (`Market.Homogeneous`): every buyer
@@ -272,15 +287,17 @@ applies to it:
 
 {docstring Apodictic.Model.PriceControl.unlike_shortage}
 
-What `Market.Homogeneous` does is narrower. Under it, a buyer's willingness
-does not depend on which unit is asked about. So the count is a count of
+What `Market.Homogeneous` does is shown by the two theorems that take
+it. Under it, a buyer's willingness does not depend on which unit is asked
+about (`Market.willingToBuy_iff_of_homogeneous`). So the count is a count of
 buyers of the good, whichever unit is taken:
 
 {docstring Apodictic.Market.demanded_eq_of_homogeneous}
 
 Units, and Rothbard's denial that indifference is shown in action, are
 taken up under {ref "finding"}[The finding]. The static step does not
-reach that question, because it never uses the condition. Whether a
+reach that question, because no theorem of the static inequality
+takes `Market.Homogeneous`. Whether a
 later step does is not built here.
 
 *The minimum wage.* The mirror theorem runs the other way. At a price
@@ -298,7 +315,11 @@ Read of labor, the buyers are employers and the sellers are workers. A
 unit is one worker's service. A wage floor above the clearing wage, with
 someone between the two wages, then gives more workers willing than
 employers willing. The library's case is a
-small market read this way:
+small market read this way. Employer A would pay up to 10 and employer
+B up to 6. Worker A would take 4 and worker B 8. At 7, one employer and
+one worker are willing, so 7 clears. Worker B is between 7 and 9:
+willing at 9, not at 7. At a floor of 9, one employer is willing and
+two workers:
 
 {docstring Apodictic.Model.PriceControl.jobs_surplus}
 
@@ -312,5 +333,5 @@ marginal value product". Neither enters the theorem.
 
 Each seller offers one unit. Read of labor, a worker offers one unit
 of service, and an employer wants one. So the count of willing workers
-is a count of people, not of hours offered. A surplus here is a
-surplus of workers.
+is a count of people, not of hours offered. A worker who would offer
+more hours still counts once. A surplus here is a surplus of workers.
