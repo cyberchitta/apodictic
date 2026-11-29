@@ -53,6 +53,11 @@
       "date": "2026-11-28",
       "version": "0.7.0",
       "note": "Price controls."
+    },
+    {
+      "date": "2026-11-29",
+      "version": "0.7.1",
+      "note": "Marginal utility regrouped and tightened."
     }
   ]
 }
