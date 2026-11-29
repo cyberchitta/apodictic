@@ -121,9 +121,11 @@ n–1" (*Human Action*, ch. VII, §1).
 It is a definition of a statement (a `def` of a `Prop`), not a
 theorem, and deliberately so. It says what the law asserts and proves
 nothing. It is reached twice below, from two different premise sets.
-`ladder_holds` derives it from Rothbard's premise. `ladder_from_order`
-derives it from Mises's own bridge, `ServedInOrder`: that the agent
-serves in order of urgency. Which premises
+`ladder_holds` derives it from Rothbard's premise (`SwapDominant`),
+with independence of uses and decidable equality of ends.
+`ladder_from_order` derives it from Mises's own bridge,
+`ServedInOrder`: that the agent serves in order of urgency. That
+theorem also takes comparability of the good's ends. Which premises
 each spends is on each theorem's signature. -/
 def LadderHolds {praxis : ActionFrame} {agent : praxis.Agent}
     {time : praxis.Time} {stock : Stock praxis agent time}
@@ -211,7 +213,8 @@ theorem ladder_for_every_served
 of uses** — the control comes back positive.
 
 `LadderHolds` follows outright from `SwapDominant` and
-`IndependentUses`. Mises's own derivation is the dilemma about
+`IndependentUses`, given decidable equality of ends
+(`DecidableEq praxis.End`). Mises's own derivation is the dilemma about
 intermediate stages and the appeal to the category of action, set out
 below. This theorem takes no premise from that derivation. So, once
 the conclusion is read counterfactually (as `LadderHolds`: two
@@ -371,8 +374,8 @@ Neither `SwapDominant` nor `IndependentUses` appears. Two things
 stand in their place. The agent serves in order of urgency
 (`ServedInOrder`). And the ends the good can serve are comparable
 (`ComparableServiceable`). That is a genuinely different premise set
-for the same conclusion. Such a set is what the second theorem target
-was for.
+for the same conclusion. Finding such a set is what this theorem
+target was for.
 
 The argument is Mises's own, made honest. The added end is
 serviceable and unserved at the smaller supply. Suppose it were MORE

@@ -125,8 +125,9 @@ What it does NOT spend, as the signature shows:
 
 The argument is Mises's. The newly served want was serviceable and
 unserved before. Comparability ranks it against a want served before,
-one way or the other. Had it ranked above, acting in order would have
-served it. So it ranks below.
+one way or the other. Had it ranked above that served want, acting in
+order would require it to have been served before too. It was not. So
+it ranks below.
 
 Mises's sentence picks out "the least urgent or least painful among
 all those wants which could be removed by means of the supply n–1",

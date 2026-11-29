@@ -617,8 +617,10 @@ is a single unargued sentence: "It is nothing else than the reverse of the
 statement that what satisfies more is preferred to what gives smaller
 satisfaction."
 
-This does not rule Mises's derivation out. It shows that the dilemma
-is not the premise the law needs. -/
+This does not rule Mises's route out: the ladder follows from
+`ServedInOrder` and comparability of the good's ends
+(`Mises.ladder_from_order`). It shows that the dilemma is not the
+premise the law needs. -/
 theorem recurs_does_not_deliver_ladder :
     Mises.ActionRecurs Plural ∧ ¬ Mises.LadderHolds pluralPlan := by
   refine ⟨plural_actionRecurs, ?_⟩
@@ -925,12 +927,14 @@ Every premise of Rothbard's law holds here, in both its forms. Swap
 dominance (`SwapDominant`) holds. Uses are independent
 (`IndependentUses`). Units are interchangeable (`Homogeneous`). And
 there are two one-unit steps in a row (`OneMore`): from no units to
-one, and from one to two. So `marginal_utility` and
-`marginal_utility_chain` both apply to this frame, and not vacuously.
+one, and from one to two. The sets they reach have sizes 1 and 2.
+The frame decides equality of ends (`DecidableEq`). So every
+hypothesis of `marginal_utility` and of `marginal_utility_chain` can
+be met here at once.
 
 Comparability (`ComparableServiceable`) fails. So
-`Mises.ladder_from_order` does not apply at all: its premise is
-unavailable.
+`Mises.ladder_from_order` does not apply at all: its comparability
+premise is not met.
 
 Comparability is a condition. So this is what "Mises's law covers
 fewer situations" means concretely. It means an agent with two ends he

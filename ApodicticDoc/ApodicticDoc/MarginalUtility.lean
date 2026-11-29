@@ -170,8 +170,8 @@ condition (`IndependentUses`, under {ref "theorems"}[The theorems]),
 instead of building it into the ranking.
 
 A property of the ranking is added only where some theorem needs it,
-as a named premise of that theorem. Asymmetry is one, and it is a
-claim: the rival-plan theorem takes it, and the law does not
+as a named premise of that theorem. Asymmetry is one. It is a claim.
+The rival-plan theorem takes it, and the law does not
 (`AsymmetricPreference`, under
 {ref "theorems"}[The theorems]). On this route the law needs neither transitivity nor completeness
 (see {ref "other-findings"}[The other findings]).
@@ -232,7 +232,8 @@ tag := "finding"
 {ref "horses"}[The horses]. Rothbard says it was "deduced from the
 axiom of action" (p. 33). So one would expect it to need only claims
 about what people do. On both routes the authors wrote, it needs
-exactly one praxeological claim. That claim is not about action. It is
+exactly one claim, in the sense of {ref "reading"}[How to read it].
+Yet the claim the law needs is not itself about action. It is
 about a plan: what the man would do with every part of his stock,
 settled in advance. It is not about any act he performs. Each route has
 its own such claim:
@@ -281,15 +282,18 @@ X, Y and Z. The man holds three units of X, four of Y and two of Z:
 (3X, 4Y, 2Z). The refused scale is for (6X, 8Y, 5Z). What he allows is different: his choices "for
 adding and subtracting from stock take place in this region". The
 region is that of the stock he has. So the line between what he allows
-and what he refuses is drawn around the stock in hand. It is not drawn
-at some distance from it. Each of his own steps adds or takes away one
-unit of the stock held at that point. His upward build is made of
-such steps: the man "successively finds one horse, then a second, then
-a third" (p. 24). Stepping down one unit at a time from six horses
-reaches
-every set of horses cut from those six. The formal claim
-(`SwapDominant`) speaks only of those sets. It reaches no further than
-he does.
+and what he refuses is drawn around the stock in hand.
+
+The formal claim (`SwapDominant`) stays inside that line. It reaches
+no further than he does. Three steps show it:
+
+- Each of his own steps adds or takes away one unit of the stock held
+  at that point. His upward build is made of such steps: the man
+  "successively finds one horse, then a second, then a third" (p. 24).
+- Stepping down one unit at a time from six horses reaches every set
+  of horses cut from those six.
+- The formal claim speaks only of those sets: the sets cut from the
+  stock he holds.
 
 *The trouble is timing.* What matters is when the answer is settled.
 Rothbard restricts value scales in two phrases (p. 33):
@@ -317,7 +321,9 @@ asked what he would do with five horses. It is that we gave him a
 settled answer for every set at once. No act of his settles it.
 
 *The exemption.* The law itself says something about the man's
-choices before they are made. Rothbard exempted this law by name. He did it on that same page, in a subordinate
+choices before they are made. On that same page Rothbard made one
+exception, by name: the law is the one thing about a man's choices
+that can be predicted with certainty. He made it in a subordinate
 clause, with no argument attached. No one can predict with certainty the
 course of a man's choices, he says, "except that they will follow the law of
 marginal utility, which was deduced from the axiom of action".
@@ -326,9 +332,8 @@ Read the clause slowly, because everything turns on it. Before a man
 makes his choices, Rothbard will say only one thing about them with
 certainty: they
 will obey the law of marginal utility. The plan, too, says in advance
-what the man would choose. His page refuses scales apart from the
-concrete choices. Of his choices in advance, it says with certainty
-only that they will follow the law. So on that page the
+what the man would choose. Rothbard's page refuses scales apart from
+the concrete choices. So on that page the
 exemption is the only room left for a standing plan, one that answers
 for every smaller set of horses as well as for the stock in hand. That
 step is this document's. Rothbard does not say the exemption licenses
@@ -352,15 +357,17 @@ looks. It enforces three things about the assumption:
 
 It cannot ask whether Rothbard was entitled to assume it. No machine
 check can. That question took a reader. The reader held the stated claim in one
-hand and Rothbard's own rule about value scales in the other. And the
-question could be asked at all only because the encoding refused to
-let the claim stay unsaid.
+hand and Rothbard's own rule about value scales in the other. The
+stated claim was there to hold because of the first of the three
+things above: the encoding refused to let the claim stay unsaid.
 
 This is not an objection from outside. The rule is Rothbard's. So is
 the exemption. The claim is Rothbard's in doctrine. Its one-swap form
 is this document's encoding, not Rothbard's.
 
-*The second demand: units.* The same plan has to carry a second thing.
+*A second demand: units.* The first demand on the plan is the one
+above: swap dominance (`SwapDominant`). The same plan has to carry a
+second thing.
 That thing belongs to a question usually discussed apart from this
 one: the question of units. The law is expected to founder on them:
 
@@ -396,9 +403,12 @@ theorem in the library proves it
 (`unitsAlike_not_entail_homogeneous`). Equal serviceability is a fact
 about the horses (`unitsAlike`, a condition carried by the stock). The wording
 needs a fact about the man's plan for them. Take one stable of two
-horses, each able to serve any want. It carries a plan that treats the
-two alike. It also carries a plan that does not. The stock cannot
-settle it, because the plan is a separate thing.
+horses, each able to serve any want. Two plans (`AllocationPlan`) can
+be written for that one stable. One treats the two horses alike. The
+other does not: what it would serve depends on which horse is in the
+set. Nothing about the horses tells the two plans apart. So the stock
+cannot settle whether the man's plan treats his horses alike, because
+the plan is a separate thing.
 
 His definition of a supply has a second half, about valuation. That
 half would settle it: the man "must have valued each horse or each cow
@@ -409,10 +419,10 @@ indifference among them. So taking it back is what keeps indifference
 out of the law. The cost is that the definition no longer carries the
 condition the law's wording needs.
 
-*Two demands.* The encoding keeps them apart:
+*Two demands.* The encoding keeps the two demands on the plan apart:
 
-- The one the law is derived from is a *praxeological claim*
-  (`SwapDominant`, on Rothbard's route). It rides on the signature of
+- The one the law is derived from is a *claim* (`SwapDominant`, on
+  Rothbard's route). It rides on the signature of
   every theorem that uses it. If it is false, praxeology has asserted
   something false, and the law loses its proof on this route.
 - The one its wording needs is a *condition* of the size form of the
@@ -426,8 +436,8 @@ None of this makes the law wrong. The machine checked the reasoning.
 The conclusion follows. The proof uses only what the statement lists.
 One question is left, and it is a narrow one. May praxeology help
 itself to that standing plan? The only warrant his page leaves room
-for is circular, as shown above. Whether praxeology has another warrant,
-this page does not settle.
+for is circular, as shown above. Whether praxeology can warrant the
+plan some other way, this page does not settle.
 
 *The other routes.* Rothbard's is not the only derivation.
 
@@ -442,7 +452,8 @@ this page does not settle.
   proves the ladder only on the scale he ranked by before the stock
   grew. The first two routes rest on a plan their authors' rules
   refuse (Mises's, on this document's reading). This
-  one needs no plan, and needs two conditions instead. Any two wants
+  one needs no plan. To prove the ladder on that earlier scale, it
+  needs two conditions instead. Any two wants
   the good was believed able to serve were ranked at
   the earlier moment, one way or the other
   (`earlier.ComparableServiceable`). And he learned no new use for the
@@ -548,22 +559,30 @@ So there are two one-horse steps: `small` to `medium`, then `medium` to
 adds is less urgent than what the fifth added. That is because what
 the fifth added is still being served when he has five, and what the
 sixth adds is not. That the first of the two is a one-horse step
-(`stock.OneMore small medium`) is not used. Interchangeability
+(`stock.OneMore small medium`) is not used. In the Lean that
+hypothesis is named `_firstStep`. The `_` records that it does no
+work (see {ref "manifest"}[The manifest]). Interchangeability
 of units (`plan.Homogeneous`) is not needed either, because the chain names
 which horses. Besides swap dominance, independence of uses and the
-two one-horse steps, the chain form takes one more premise: that wants can be told apart
-(`DecidableEq praxis.End`, under
-{ref "horses-lean"}[The horses in Lean]). It is not about action.
-Urgency, which the chain form applies, needs it to form a bundle with
-one want taken out, without Lean's classical axiom.
+two one-horse steps, the chain form takes one more premise: the
+condition on the data, that wants can be told apart
+(`DecidableEq praxis.End`; see {ref "manifest"}[The manifest]). How
+that premise came to light is under
+{ref "formalizing-findings"}[Findings about the formalizing]. It is not about action.
+Every theorem of the derivation carries it: served over unserved,
+urgency, and both forms of the law. Served over unserved uses it to
+form a bundle with one want taken out and put back, without Lean's
+classical axiom. Urgency carries it because it applies that step, and both
+forms of the law because they apply urgency.
 
 {docstring Apodictic.marginal_utility_chain}
 
 Said by the size of the supply, the law compares what a fifth horse
-adds with what a sixth adds. The two one-horse steps need not share a
-horse. The fifth runs from `belowSmaller` to `smaller`, a set of five.
-The sixth runs from `belowLarger`, a set of five that need not be
-the same one, to `larger`.
+adds with what a sixth adds. The two one-horse steps are taken
+separately. The fifth runs from `belowSmaller`, a set of four, to
+`smaller`, a set of five. The sixth runs from `belowLarger`, a set of
+five, to `larger`, all six. `belowLarger` need not be the same five
+as `smaller`.
 Interchangeability of units (`plan.Homogeneous`) is used exactly once:
 to say that `smaller` and `belowLarger` would serve the same ends.
 After that, the argument is urgency over again.
@@ -586,9 +605,11 @@ Five other parts cite this theorem, so it is shown here:
 {ref "formalizing-findings"}[Findings about the formalizing],
 {ref "claims"}[The claims], {ref "mises-route"}[Mises's route],
 {ref "conditions"}[The conditions] and
-{ref "vocabulary"}[The vocabulary]. *The conditions* uses it to show
-that, given asymmetry, a claim about every plan the man might have can
-be refuted.
+{ref "vocabulary"}[The vocabulary]. *The conditions* uses it this
+way. Take the claim that every plan the man might have satisfies swap
+dominance. Build a rival one swap from a plan that satisfies it. Given
+asymmetry, this theorem says the rival does not. So that claim is
+refuted.
 
 {docstring Apodictic.no_rival_swap_dominant}
 
@@ -654,7 +675,8 @@ The findings fall into two groups.
 - On Rothbard's route the law needs neither transitivity of preference
   nor completeness (both are explained under
   {ref "horses"}[The horses]). Rothbard assumes a single ranked value
-  scale (Figure 3, pp. 25–26). The law does not need one. The ordering
+  scale (Figure 3, pp. 25–26). The law does not need a ranking that
+  ranks every pair of ends, or a transitive one. The ordering it states
   comes from the plan instead, through swap dominance (`SwapDominant`)
   and independence of uses (`IndependentUses`).
 - Interchangeability of units (`plan.Homogeneous`) is not needed for
@@ -664,7 +686,8 @@ The findings fall into two groups.
   chain of named units (`marginal_utility_chain`). Among the law's
   theorems, interchangeability is needed exactly once: to state the law
   by size of supply (`marginal_utility`). So interchangeability bears
-  on the wording, not on the derivation. Where it fails, the law stated
+  on the wording by size, not on the derivation: urgency and the chain
+  form go through without it. Where it fails, the law stated
   by size says nothing, and the chain form still holds. That is why it
   is a condition and not a praxeological claim.
 - Rothbard makes interchangeability part of what a supply *is*
@@ -690,13 +713,15 @@ The findings fall into two groups.
   more units. Therefore, every unit will always be valued equally with
   every other" (p. 320). And a lost unit costs the lowest-ranked use
   "regardless of which end the unit is supplying at present" (p. 458).
-- That "Therefore" is the step refuted by the two-horse stable under
-  {ref "finding"}[The finding] (`unitsAlike_not_entail_homogeneous`). Units can be alike in what
+- That "Therefore" starts from an interchangeable supply. The two-horse
+  stable under {ref "finding"}[The finding]
+  (`unitsAlike_not_entail_homogeneous`) shows what such units do not
+  give. Units can be alike in what
   they can do. That does not make a plan blind to which of them it
   has. Pages 24 and 320 can look opposed. On p. 24 interchangeability
   "does not mean that the concrete units are actually valued equally".
   On p. 320 "every unit will always be valued equally with every other"
-  follows a "Therefore". The objection to that "Therefore" holds even
+  follows a "Therefore". What the stable shows holds even
   if the two pages are consistent. Grant the usual reconciliation.
   On it, p. 24 is about units taken on one after another. Page 320 is
   about units in a stock, each valued at the margin. Both readings are
@@ -741,8 +766,9 @@ the `n` most urgent wants. This plan satisfies swap dominance
 more things hold here. The first three are the chain form's
 conditions:
 
-- Wants can be told apart (`DecidableEq praxis.End`). For any two
-  wants, whether they are the same want can be decided.
+- Wants can be told apart (`DecidableEq praxis.End`), the condition on
+  the data. For any two wants, whether they are the same want can be
+  decided.
 - Uses are independent (`IndependentUses agent time`, under
   {ref "conditions"}[The conditions]). Here the horses' jobs do not
   complement one another.
@@ -845,10 +871,11 @@ and frame are explained under {ref "reading"}[How to read it].
 
 Rothbard's is not the only derivation the tradition offers. Mises
 reaches the same law in *Human Action* (ch. VII, §1). His argument has
-a wholly different shape. The library carries his route as a second
-target. It is built in a module that cannot see Rothbard's theorems at
-all. So whatever his argument spends has to be stated there, and it
-shows on the signature. This part asks what his argument spends. A
+a wholly different shape. The library carries his route as a target
+of its own. It is built in a module, a file of the library, that
+cannot see Rothbard's theorems at all. So whatever premises his argument uses have to be stated there,
+and they show on the signature. This part asks what his argument
+spends: which premises it uses. A
 proof that could reach for Rothbard's lemmas would have assumed the
 answer to that question.
 
@@ -879,21 +906,16 @@ would not make if, other things being equal, his supply were only n–1
 units". Mises prefaces that definition with a remark: establishing it
 does not transcend praxeological reasoning. The remark returns at the
 end of this part. On another reading, the ladder is a history of
-acquisitions. That reading is a separate target, set out under *The
-ladder as a history*.
+acquisitions. That reading is a separate target, set out under
+{ref "ladder-history"}[The ladder as a history].
 
-The docstrings below speak of a few things from the vocabulary (see
-{ref "vocabulary"}[The vocabulary]):
-
-- A sub-stock is a set of units cut from the man's stock (see
-  {ref "conditions"}[The conditions]). Each supply compared here is
-  one.
-- The plan (`AllocationPlan`): for any sub-stock, which wants he would
-  serve with exactly those units. It is settled in advance.
-- The preference (`Prefers`): his ranking of one bundle of wants above
-  another. A bundle is a set of wants. Nothing more is built into the
-  ranking. The same ranking of single wants is `PrefersEnd`. One want
-  is more urgent than another when he prefers it in that ranking.
+The docstrings below speak of sub-stocks, the man's plan
+(`AllocationPlan`) and his preference (`Prefers` for bundles of wants,
+`PrefersEnd` for single wants, where the preferred want is the more
+urgent). Preference is not assumed transitive or complete. The plan
+and the preference are defined under {ref "vocabulary"}[The vocabulary].
+A sub-stock is a set of units cut from his stock (see
+{ref "conditions"}[The conditions]).
 
 {docstring Apodictic.Mises.marginalEmployment}
 
@@ -909,16 +931,28 @@ sub-stock, and one the good can serve that the plan would leave
 unserved. Swap the second in for the first. Then the man prefers what
 the plan would serve to what the swap leaves him. Whether
 Rothbard may assume this at all is the warrant problem, set out under {ref "finding"}[The finding]. Add
-independence of uses (`IndependentUses`, under
-{ref "conditions"}[The conditions]). Does the ladder
-(`Mises.LadderHolds`) follow outright from these two? It does. So his
-conclusion needs nothing beyond Rothbard's premise and independence of
-uses. The docstrings below call this check the control. It comes back
-positive: the ladder follows. The proof is a few lines. Two things
-fall out of it:
+two conditions:
 
-- The upward direction is narration. The ladder's statement holds two
-  supplies, `fewer` and `more`, at one time. Nothing in it runs upward
+- Independence of uses (`IndependentUses`, under
+  {ref "conditions"}[The conditions]).
+- The condition on the data: any two wants can be told apart
+  (`DecidableEq praxis.End`, see {ref "manifest"}[The manifest]).
+
+Does the ladder (`Mises.LadderHolds`) follow outright from these? The
+docstrings below call this check the control: it tests Rothbard's
+premise with these two conditions, before anything of Mises's is
+added. The ladder does
+follow from them. The first theorem below
+(`Mises.ladder_for_every_served`) proves the ladder's conclusion for
+every want served at the smaller supply. The second
+(`Mises.ladder_holds`) proves the ladder itself, by applying the
+first. Neither takes any premise of Mises's. So his conclusion needs
+nothing beyond Rothbard's premise and the two conditions. The proofs
+are a few lines. Two things follow, one from the ladder's statement
+and one from the proofs:
+
+- The upward direction is narration. The ladder's statement
+  (`Mises.LadderHolds`) holds two supplies, `fewer` and `more`, at one time. Nothing in it runs upward
   or downward.
 - The least-urgent qualifier does no work at all. The proof consumes
   only that the want was served at the smaller supply. The machine can
@@ -930,7 +964,8 @@ fall out of it:
 {docstring Apodictic.Mises.ladder_holds}
 
 The marginal employment (`Mises.marginalEmployment`), meanwhile, is
-Rothbard's marginal ends (`marginalEnds`) under another name. It is
+Rothbard's marginal ends (`marginalEnds`, under
+{ref "theorems"}[The theorems]) under another name. It is
 the same set, by definition. So there is one law on the table, not
 two. What differs between the authors is only the argument for it.
 
@@ -950,10 +985,12 @@ implied in the category of action". He argues it so:
   general conditions presupposed in the category of action. Only the
   first case remains.
 
-The dilemma is encoded as it stands. The second horn is read through
-its stated consequence: there could be only one action
-(`Mises.AtMostOneAction`). It is not read through an invented measure
-of how much uneasiness remains. That keeps the vocabulary as it was.
+The dilemma is encoded as it stands. His "intermediate stages" could
+be read as degrees of uneasiness. That would need a new measure of how
+much uneasiness remains, which the vocabulary does not have. Instead
+the second horn is read through its stated consequence: there could be
+only one action (`Mises.AtMostOneAction`). That keeps the vocabulary
+as it was.
 Two small frames then check the argument's two steps, one frame for
 each step.
 
@@ -971,9 +1008,9 @@ plural: that two distinct actions occur (`Mises.ActionRecurs`). The
 bare statement that there is action (`Mises.ActionOccurs`) does not
 deliver plurality. That statement is what the tradition calls the
 axiom of action, in the only form the tradition states it: there is
-action. The library names it as a definition and asserts it nowhere.
-This is the first time the library has put it to any work. It was too
-weak for the job.
+action. The library states it as a definition and asserts it nowhere.
+Here, for the first time, the library asks what it could do: whether
+it refutes the second horn. It is too weak for that job.
 
 {docstring Apodictic.Model.existence_does_not_refute_second_horn}
 
@@ -990,9 +1027,15 @@ features:
   Not empty means some want really is preferred to another. With
   nothing preferred, every ranking the ladder asks for would fail at
   once, and the failure would show nothing.
-- With no units, its plan would serve the less urgent want. Only with
-  one unit would it serve the more urgent one too. That is what breaks
-  the law.
+- It has two wants, one more urgent than the other, and a stock of one
+  unit. Its plan says what he would serve with no units, and what with
+  the one unit. With no units, it would serve the less urgent want.
+  Nothing in the vocabulary forbids that. A plan (`AllocationPlan`) has
+  one requirement besides its list of wants for each sub-stock: every
+  want it lists is one the good can serve. Nothing ties how many wants
+  it lists to how many units there are. With the one unit, the plan
+  would serve the more urgent want too. So the unit adds a want more
+  urgent than one already served. That is what breaks the law.
 
 That frame meets everything the dilemma establishes. And it breaks the
 law.
@@ -1000,13 +1043,14 @@ law.
 {docstring Apodictic.Model.recurs_does_not_deliver_ladder}
 
 So the dilemma does not supply the premise the law needs. What carries
-Mises from it to the law is a single sentence. In his text it comes
-straight after this one: "Thus the law of marginal utility is already
-implied in the category of action." He offers it as though it added
-nothing: "It is nothing else than the reverse of the statement that
-what satisfies more is preferred to what gives smaller satisfaction."
-That second sentence is where his premise for the law lives. It is
-reconstructed below as `ServedInOrder`. The sentence is unargued.
+Mises from it to the law is a single sentence. After the dilemma he
+writes: "Thus the law of marginal utility is already implied in the
+category of action." The single sentence comes straight after that.
+He offers it as though it added nothing: "It is nothing else than the
+reverse of the statement that what satisfies more is preferred to what
+gives smaller satisfaction." That sentence is where his premise for
+the law lives. It is reconstructed below as `ServedInOrder`. The
+sentence is unargued.
 
 *His premise, reconstructed.* There is a tempting reading of that
 sentence. It adds a scale of satisfaction to the vocabulary. The scale
@@ -1020,7 +1064,7 @@ removes. That reading was refused, for three reasons:
 - A satisfaction scale would still have to be connected to which want
   a unit serves. That connection is the premise all over again.
 
-The reading used instead is a generous one. It asks strictly less of
+The reading used instead is generous to Mises. It asks strictly less of
 the plan than Rothbard's premise taken with independence of uses and
 asymmetry (the theorem each way is below, under *The two premise
 sets, related*). The agent serves in order of urgency
@@ -1080,14 +1124,20 @@ manifest of Apodictic.Mises.ladder_from_order
 Hold it against the manifest of `marginal_utility`, printed under
 {ref "manifest"}[The manifest]. These are gone:
 
-- Swap dominance (`SwapDominant`).
-- Independence of uses (`IndependentUses agent time`).
-- The condition on the data (`DecidableEq praxis.End`).
-- The one-unit steps (`stock.OneMore`), as hypotheses. They sit inside
+- Swap dominance (`SwapDominant`), Rothbard's claim.
+- Independence of uses (`IndependentUses agent time`): a preference
+  between two bundles that differ in one want carries down to a
+  preference between those two wants.
+- The condition on the data (`DecidableEq praxis.End`): any two wants
+  can be told apart.
+- The one-unit steps (`stock.OneMore`), as hypotheses. Each says that
+  one sub-stock is another plus one unit. They sit inside
   the ladder's statement (`Mises.LadderHolds`) instead. It speaks of
   every pair of sub-stocks one unit apart.
 - Interchangeability of units (`plan.Homogeneous`), and the two sizes
-  (`smallerSize`, `largerSize`). Mises's ladder compares within one
+  (`smallerSize`, `largerSize`): Rothbard's size-based form
+  (`marginal_utility`) compares a supply of `n` units with one of
+  `n + 1`. Mises's ladder compares within one
   step: the added want against a want served at the same smaller
   supply. So it never needs two sub-stocks of one size to serve the
   same ends. Rothbard's chain form (`marginal_utility_chain`, under
@@ -1100,22 +1150,21 @@ Two things are the same in both manifests. The conditions carried by
 the vocabulary are the same two (`stock.unitsAlike`,
 `plan.servesOnlyWhatItCan`). The logical background is the same,
 `[propext, Quot.sound]` (see {ref "manifest"}[The manifest]). The
-comparison of the two manifests is what the second target was for. It
+comparison of the two manifests is what this target was for. It
 is not a verdict on one reconstruction. It is a trade between
 two, computed from the signatures rather than argued.
 
-*The two premise sets, related.* Are the routes independent, then?
-Not quite. The relation runs one way. Grant three things:
+*The two premise sets, related.* Are the two premise sets unrelated,
+then? Not quite. The relation runs one way. Grant three things:
 
 - Rothbard's premise (`SwapDominant`).
 - Independence of uses (`IndependentUses agent time`).
 - Asymmetry of preference (`AsymmetricPreference`).
 
 Then the agent serves in order of urgency (`ServedInOrder`).
-These three entail Mises's bridge. Asymmetry is the third
-claim under *The claims*. The theorem below spends it, as do the
-rival-plan theorem (`no_rival_swap_dominant`) and four theorems under
-*Interest*.
+These three entail Mises's premise. Asymmetry is the third
+claim under *The claims*. The theorem below uses it. The other
+theorems that use it are listed under {ref "vocabulary"}[The vocabulary].
 Mises states asymmetry, as a law of thought (*Human Action*, ch. II,
 §2), so its status is explicit-in-tradition (the status labels are
 explained under {ref "claims"}[The claims]).
@@ -1143,7 +1192,7 @@ for the weaker premise with comparability of wants
 asks less of the agent's plan and more of the agent's value scale.
 Comparability is a condition, not a claim. So the price is paid in
 situations: where comparability fails, Mises's route is silent. There
-are agents to whom Rothbard's law applies and Mises's route does
+are situations where Rothbard's law applies and Mises's route does
 not. The gap is narrow. Why it is narrow is itself a small
 finding. Swap dominance, with independence of uses (`IndependentUses`),
 already ranks each served want against each unserved one the good
@@ -1161,8 +1210,9 @@ one question. May praxeology help itself to a standing plan? A
 standing plan is settled in advance. It answers for every set of the
 man's units at once, and no act of his settles it. Rothbard's rule is
 that "value scales do not exist in a void apart from the concrete
-choices of action" (p. 33). The plan with its claim (`SwapDominant`)
-is a scale of the kind that rule denies. That is the case made under *The finding*.
+choices of action" (p. 33). This document reads the plan with its
+claim (`SwapDominant`) as a scale of the kind that rule denies. That
+is the case made under *The finding*.
 
 Mises's route does not escape that question. It meets it in another
 form. His premise is as counterfactual as Rothbard's. It says what the
@@ -1176,14 +1226,16 @@ Mises's too.
 
 The two authors meet it differently:
 
-- Rothbard exempts the law by name, on the page that states his rule.
-  No one can predict with certainty the course of a man's choices, he
-  says, "except that they will follow the law of marginal utility,
-  which was deduced from the axiom of action". That clause is the only
-  room his page leaves for a standing plan. That step is this
-  document's: he does not say the clause licenses one. The law is then
-  proved from that plan. So the only warrant his page leaves room for
-  is circular (see *The finding*).
+- On the page that states his rule, Rothbard adds a subordinate
+  clause. It makes one exception: the law of marginal utility, by
+  name, is the one thing about a man's choices that can be predicted
+  with certainty.
+  That clause is the only room his
+  page leaves for a standing plan. That step is this document's: he
+  does not say the clause licenses one. The law is then proved from
+  that plan. So the only warrant his page leaves room for is circular.
+  The clause is quoted, and the case made, under
+  {ref "finding"}[The finding].
 - Mises prefaces his definition with a remark: "We do not transcend
   the sphere of praxeological reasoning in establishing the following
   definition". The definition is the marginal employment, quoted near
@@ -1198,7 +1250,10 @@ The two authors meet it differently:
   assumption. It does not say what act would show the choice he would
   make there. And it is given for the definition, not for the premise.
 
-Neither warrants his premise. That is as far as this part goes.
+So neither author warrants his premise. The only warrant Rothbard's
+page leaves room for is circular. Mises's reason is given for his
+definition, not for his premise. That is as far as
+this part goes.
 
 # The ladder as a history
 %%%
@@ -1218,10 +1273,11 @@ horses. The law compares the six he holds with five he might have held
 instead. He does not hold those five. So the comparison is with a
 supply he does not hold.
 
-Both routes get that comparison from a plan (`AllocationPlan`). A
-sub-stock is a set of units cut from the man's stock. The plan says,
-for each sub-stock, which wants he would serve with exactly those
-units (see {ref "vocabulary"}[The vocabulary]).
+Both routes get that comparison from a plan (`AllocationPlan`), which
+says in advance what he would serve with each sub-stock of his stock.
+The plan is defined under {ref "vocabulary"}[The vocabulary]. A
+sub-stock is a set of units cut from his stock (see
+{ref "conditions"}[The conditions]).
 
 There is another way to read the ladder. Rothbard tells it that way himself:
 "suppose that the isolated individual successively finds one
@@ -1239,8 +1295,9 @@ says in advance what he would serve with each sub-stock of his stock.
 
 The library carries this reading in a module of its own. The module
 imports the claims. It imports neither route's theorems. So it cannot
-borrow a result from either route. Whatever it spends shows on its
-theorem's signature. Its objects are these:
+borrow a result from either route. Whatever premises it uses show on
+its theorem's signature. Below, what a theorem uses is what it spends.
+Its objects are these:
 
 - Two actual allocations (`Allocation`). Each records the wants he
   served with the stock he held at one moment.
@@ -1265,10 +1322,11 @@ the wants remaining. These wants, however, must be ranked lower than
 the wants that the previous horse has satisfied." Ranked lower on
 which scale? The man ranks at every moment he acts. He ranked when he
 held one horse. He ranks again when he holds two. Rothbard's sentence
-does not say which ranking it means. Neither does Mises's. A proof
-assistant will not let that go unsaid. So the ladder
-(`Temporal.Ladder`) takes as an argument the moment whose scale does
-the ranking:
+does not say which ranking it means. Neither does Mises's. In the
+library a preference is always a preference at a time: `Prefers`
+takes a time. So the comparison cannot be stated without naming the
+moment whose scale ranks. The ladder (`Temporal.Ladder`) therefore
+takes that moment as an argument:
 
 {docstring Apodictic.Temporal.Ladder}
 
@@ -1375,12 +1433,18 @@ says is about the earlier act. Whatever he passed over then ranked
 below whatever he served then. The want the second horse later goes to
 is simply one of the wants he passed over. The added unit is
 narration.
-On this reading, the ladder is acting in order, restated about a want
-the next horse happens to serve.
+Judged on the earlier scale, then, the ladder is acting in order,
+restated about a want the next horse happens to serve.
 
-*Judged on the later scale, it does not follow.* Grant, at both
-moments, the one-moment claim and condition the earlier-scale theorem
-used, and one claim more:
+*Judged on the later scale, it does not follow.* The premises below
+are the hypotheses of the statement that follows them
+(`Temporal.LadderJudgedLaterFromOrder`). They grant more than the
+earlier-scale theorem needed. A small frame meets every one of them,
+and the ladder judged on the later scale still fails. So what is
+missing is none of them. It is a relation between the two scales
+(see below).
+Grant, at both moments, the one-moment claim and condition the
+earlier-scale theorem used, and one claim more:
 
 - He acts in order (`ActsInOrder before`, `ActsInOrder after`). This
   is a claim.
@@ -1416,7 +1480,7 @@ outranks the want served with one. Judged there, the ladder fails.
 *What would close the gap, and why it is not assumed.* It would take a
 relation between the man's scales at the two moments. The later scale
 would rank what the earlier ranked, the same way. Call that constancy.
-Both authors deny it. Mises: "value judgments are not immutable" (*Human Action*, ch. V,
+Neither author grants it. Mises: "value judgments are not immutable" (*Human Action*, ch. V,
 §4). Rothbard's own actor changes his mind between moments, a few
 pages before the horses: "the ranking on his preference scale shifts
 to this order" (p. 18). So the history reading does not assume
@@ -1441,22 +1505,29 @@ law from a premise about a plan (`SwapDominant`, `ServedInOrder`; see
 {ref "circle"}[The circle]). So judging that way brings back the plan,
 and the circle with it.
 
-Constancy is not all they deny. They also deny something that bears
-on the claim this reading does spend, acting in order (`ActsInOrder`).
+The reading does part from them on another point: the claim it spends.
 Both hold that a scale of value exists only as it is read off what a
-man does. So a scale and the act it was read from cannot disagree. The
-passages are quoted in `ActsInOrder`'s docstring under
-{ref "claims"}[The claims]. The library keeps the ranking apart from
-the act. That way the claim can say something an act could
-contradict. That is why the claim's status is our reconstruction and
-not theirs.
+man does. So, on their view, a scale and the act it was read from
+cannot disagree. The passages are quoted in `ActsInOrder`'s docstring
+under {ref "claims"}[The claims]. The claim this reading spends,
+acting in order (`ActsInOrder`), says that what he serves agrees with
+how he ranks. The library keeps the ranking apart from the act. That
+way the claim can say something an act could contradict. On their
+view, no act could. That is why the claim's status is our
+reconstruction and not theirs.
 
-*The trade.* The counterfactual routes need a plan that no act
-exhibits. Each author's rule refuses what his route rests on. On Rothbard's route the plan
-with its claim is a scale apart from the concrete choices, which his
-rule denies. On Mises's
-it is a standing counterfactual, which this document reads his rule as
-refusing (see {ref "circle"}[The circle]).
+*The trade.* Call the two routes with a plan the counterfactual
+routes: they say what he would do, not what he did. They need a plan
+that no act exhibits. Each author has a rule about value scales (both
+are quoted under {ref "circle"}[The circle]). Each rule refuses what
+that author's route rests on:
+
+- On Rothbard's route this document reads the plan with its claim as
+  a scale apart from the concrete choices. His rule denies such a
+  scale.
+- On Mises's route the plan with its claim is a standing
+  counterfactual. This document reads his rule as refusing it.
+
 Judged on the later scale, the history needs a scale that no act can
 show to have stayed put. On their own doctrine a scale is known only
 from acts. Mises: "These scales have no independent existence apart
@@ -1471,16 +1542,16 @@ Nothing in the texts grants it, and nothing refuses it. So the two
 routes pay in different coin:
 
 - The counterfactual routes rest on something their authors' rules
-  refuse (Mises's, on this document's reading).
+  refuse (Mises's rule, on this document's reading).
 - The history route, judged on the earlier scale, needs one condition
   across the two moments (`earlier.NoNewUses later`), and it is one
   they never examined.
-  Judged on the later scale, it needs constancy, which they deny.
+  Judged on the later scale, it needs constancy, which neither grants.
 
 Reading the ladder as a history moves the cost. It does not remove it.
 
-*What a failure would point at.* Suppose the ladder, read as a
-history, fails of a real case. Its manifest says where to look.
+*What a failure would point at.* Suppose the ladder judged on the
+earlier scale fails in a real case. Its manifest says where to look.
 Some conditions are built into its vocabulary: fields of the stocks
 and allocations it takes, such as each allocation serving only wants
 the good is believed able to serve. Whoever supplies a stock or an
@@ -1626,10 +1697,9 @@ This part sets them side by side. It says plainly what the audit
 establishes about them, and what it does not. It is short, because
 most of the work is already done.
 
-Two words recur below. A sub-stock is a set of units cut from the
-man's stock (see {ref "conditions"}[The conditions]). The plan
-(`AllocationPlan`) says, for each sub-stock, which wants he would
-serve with exactly those units (see {ref "vocabulary"}[The vocabulary]).
+The man's plan (`AllocationPlan`) is defined under
+{ref "vocabulary"}[The vocabulary]. A sub-stock is a set of units cut
+from his stock (see {ref "conditions"}[The conditions]).
 
 *Both deny needing what both use.* Here are the two authors' rules
 about value scales:
@@ -1658,16 +1728,13 @@ The premises come first. Why the rule forbids them comes after.
 So the two premises (`SwapDominant`, `ServedInOrder`) range over the
 same region: every subset of the stock in hand. Neither reaches past
 it. They do speak of supplies he does not hold: the sub-stocks smaller
-than his stock. The obvious complaint is that this is the trouble.
-{ref "finding"}[The finding] shows the complaint fails:
-
-- Reasoning about such supplies is Rothbard's own practice.
-- One-unit steps down, of the kind he takes, reach every sub-stock
-  from the stock in hand.
-- On p. 33, the line between what he allows and what he refuses is
-  drawn around the stock in hand.
-
-So how far the premises reach is not the trouble, on either route.
+than his stock. One might complain that speaking of those supplies is
+what goes wrong. {ref "finding"}[The finding] shows that complaint
+fails for Rothbard's premise. Each of Rothbard's own steps adds or
+takes away one unit. Repeated, steps of that kind down from a stock
+reach every sub-stock of it. His premise reaches no further. Mises's premise ranges over exactly the
+same sub-stocks, so it too reaches no further than those steps. So
+how far the premises reach is not the trouble, on either route.
 
 The trouble is what both premises are. Each is a claim about the plan.
 The plan is a settled answer, held in advance, for every one of those
@@ -1675,9 +1742,9 @@ sub-stocks at once. It answers before any of the choosing, so no act
 of his settles it. On the rule above, a scale shows up choice by
 concrete choice, as each choice is made (see *The finding*).
 
-- On Rothbard's route the plan with its claim (`SwapDominant`) is a
-  scale that stands apart from the concrete choices. His rule denies
-  such a scale.
+- On Rothbard's route this document reads the plan with its claim
+  (`SwapDominant`) as a scale that stands apart from the concrete
+  choices. His rule denies such a scale.
 - On Mises's route the claim (`ServedInOrder`) asserts no preference.
   It takes the ranking as given and says only what the plan serves. So
   there the plan with its claim is no scale. It is still a standing
@@ -1693,13 +1760,13 @@ settled in advance for every sub-stock at once. The law says something about the
 does the plan. On p. 33, where Rothbard states his rule, he says no
 one can predict with certainty the course of a man's choices, "except that
 they will follow the law of marginal utility, which was deduced from
-the axiom of action". That subordinate clause excepts the law, by name,
-from what no one can predict. He attaches no argument. The circle runs like this:
+the axiom of action". That subordinate clause makes one exception, by
+name: the law is the one thing about a man's choices that can be
+predicted with certainty. He attaches no argument. The circle runs like this:
 
-- The clause says in advance what his choices will obey. The plan, too,
-  says in advance what he would choose. His page refuses scales apart
-  from the concrete choices. Of his choices in advance, it says with
-  certainty only that they will follow the law. So
+- The clause says in advance what the man's choices will obey. The
+  plan, too, says in advance what the man would choose. Rothbard's
+  page refuses scales apart from the concrete choices. So
   the clause is the only room the page leaves for a standing plan: one
   settled in advance, for every sub-stock at once.
 - That step is this document's. Rothbard does not say the clause
@@ -1708,32 +1775,27 @@ from what no one can predict. He attaches no argument. The circle runs like this
 - So if the clause is the plan's warrant, the warrant for the premise
   is the law it is used to prove.
 
-Mises meets the difficulty differently. He sets down his definition of
-the marginal employment (`Mises.marginalEmployment`). It is the
-employment a man makes at n units "but would not make if, other things
-being equal, his supply were only n–1 units". So it is counterfactual,
-as his premise is: it turns on what he would do if his supply were
-smaller. He prefaces
-the definition with a remark: "We do not transcend the sphere of
-praxeological reasoning in establishing the following definition"
-(ch. VII, §1). He follows it with a reason: "It follows necessarily
-from our assumptions that people act (choose) and that in the first
-case acting man has n units of a homogeneous supply and in the second
-case n–1 units." The reason takes the n–1 case as an assumption. It
-does not say what act would show the choice he would make there. And
-it is given for the definition, not for the premise.
+Mises's page is different. He defines the marginal employment
+(`Mises.marginalEmployment`): the employment a man makes at n units
+"but would not make if, other things being equal, his supply were only
+n–1 units". That
+definition is counterfactual, as his premise is. Mises prefaces the
+definition with a remark: establishing it does not transcend
+praxeological reasoning. After the definition he gives a reason. The
+reason takes the case of n–1 units as an assumption. It is given for
+the definition, not for the premise. The remark and the reason are
+quoted under {ref "mises-route"}[Mises's route].
 
-The only warrant Rothbard's page leaves room for is the law itself,
-and that is a circle. Mises assumes the counterfactual case, and gives his premise
-no warrant.
+So the only warrant Rothbard's page leaves room for is circular. Mises's reason assumes the counterfactual case.
+For his premise he gives none.
 
 *The weaker premise does not help.* Mises's premise
 (`ServedInOrder`) is strictly weaker than two claims and a condition
 taken together:
 
-- Rothbard's premise (`SwapDominant`).
-- Independence of uses (`IndependentUses`).
-- Asymmetry of preference (`AsymmetricPreference`).
+- Rothbard's premise (`SwapDominant`), a claim.
+- Independence of uses (`IndependentUses`), the condition.
+- Asymmetry of preference (`AsymmetricPreference`), a claim.
 
 The three entail it (`Contrast.rothbard_entails_servedInOrder`). It
 does not entail Rothbard's premise
@@ -1742,23 +1804,32 @@ under *Mises's route*. A reader might hope that weakening it further reaches
 something about actual choices alone. Here is the reason to expect
 not. On both routes the law compares two supplies at one moment. The
 man holds one of them. So whatever premise delivers the law at one
-moment has to say something about the supply he does not hold. The
-only thing that can be said about that supply is what he would do with
-it. That is the counterfactual tense: what he would do, not what he
-did. Weakening the premise changes how much it says in that tense. It
+moment has to say something about the supply he does not hold. He
+does nothing with a supply he does not hold. So what the premise says
+of it is what he would do with it. That is the counterfactual tense:
+what he would do, not what he did. Weakening the premise changes how much it says in that tense. It
 cannot change the tense.
 
 That is a reason, not a result. Nothing here proves that no premise
-about actual choices can reach the law. No one has tried to prove it.
+about actual choices can reach the law. The library does not attempt
+that proof.
 What the audit has is two routes. Each rests on a standing
 counterfactual that its author's rule refuses. On Mises's route that
 is this document's reading.
 
 A third reading drops the one moment. It speaks only of what the man
 did. On it, he held the smaller supply at an earlier moment. It needs
-no plan. It pays instead with conditions. One is that he learned no
-new use for the good between the two moments (`earlier.NoNewUses
-later`). The part called
+no plan. It proves the ladder on the scale he ranked by at that
+earlier moment. For that it needs a claim about what he did
+(`ActsInOrder`) and two conditions, in place of a plan:
+
+- At the earlier moment, any two wants the good was believed able to
+  serve were ranked, one way or the other
+  (`earlier.ComparableServiceable`).
+- He learned no new use for the good between the two moments
+  (`earlier.NoNewUses later`).
+
+The part called
 {ref "ladder-history"}[The ladder as a history] sets it out.
 
 *One shape, if you like.* What follows is a reading, not a finding.
@@ -1773,7 +1844,9 @@ The two have a common form. Each time, the warrant does not reach
 what it would have to warrant:
 
 - For the standing plan, the only warrant his page leaves room for is
-  the exemption. It names the law, not the plan.
+  the p. 33 clause that names the law as the one thing about a man's
+  choices that can be predicted with certainty. It names the law, not
+  the plan.
 - Rothbard's definition of a supply is offered as the warrant for a
   plan that does not care which units the man has, only how many
   (`plan.Homogeneous`). What it reaches is a fact about the units
@@ -1789,29 +1862,29 @@ cannot say.
 - Each derivation follows from its stated premise and conditions.
 - Each premise is a claim about what the man would do.
 - Each author restricts value scales to what the man does do.
-- Neither author gives his premise a warrant that stands apart from
-  the law.
+- Neither author warrants his premise. The only warrant Rothbard's
+  page leaves room for is circular, on this document's reading. Mises
+  gives his premise none.
 
 Not established:
 
 - That the law is false.
-- That praxeology cannot have it.
+- That praxeology cannot have the law. Nothing here proves that no
+  premise about actual choices can reach it (see *The weaker premise
+  does not help*, above).
 
-One more fact sits beside the second. The third reading above has a
-theorem (`Temporal.ladder_judged_earlier`). It proves the ladder read
-as a history: each want the later allocation serves, and the earlier
-did not, ranks below the least urgent want the earlier one served (see
-{ref "ladder-history"}[The ladder as a history]). It rests on
-acting in order (`ActsInOrder`), a claim about what the man actually
-does, and on no plan. It also takes two conditions. So a ladder does
-follow from a claim about action without a plan, but only on the
-scale he ranked by before the stock grew. On
-the later scale the ladder does not follow from acting in order
-(`Model.later_judged_ladder_fails`). What it reaches, and what
-it costs, is under *The ladder as a history*.
+One theorem bears on that second item. On the third reading above,
+Mises's ladder, read as a history, does follow from a claim about what
+the man actually does: that he acts in order of urgency
+(`ActsInOrder`). No plan is needed (`Temporal.ladder_judged_earlier`).
+It follows only on the scale he ranked by before his stock grew, and
+it takes the two conditions above. On the later scale the ladder does not
+follow from acting in order, even with both conditions
+(`Model.later_judged_ladder_fails`). Why
+is under {ref "ladder-history"}[The ladder as a history].
 
 The audit began with a question. Is the certainty Mises claimed for
 this law the certainty of a theorem? The answer is as narrow as the
 two lists under *What is and is not established*. Each derivation is
-as certain as its premise. The premises are the part nobody has
-derived.
+as certain as its premise. The premises are the part neither author
+derives, and the library assumes them rather than proving them.
