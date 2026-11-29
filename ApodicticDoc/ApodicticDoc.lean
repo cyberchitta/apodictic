@@ -1,6 +1,8 @@
 import VersoManual
 import ApodicticDoc.Reading
 import ApodicticDoc.Claims
+import ApodicticDoc.Manifest
+import ApodicticDoc.Formalizing
 import ApodicticDoc.MarginalUtility
 import ApodicticDoc.Exchange
 import ApodicticDoc.TimePreference
@@ -66,10 +68,14 @@ Each has a part of its own:
   argument that a price below the market's equilibrium creates an
   additional shortage, and a price above it a surplus.
 
-Two parts come before them. {ref "reading"}[How to read it] explains
+Four parts come before them. {ref "reading"}[How to read it] explains
 the terms every part uses, and where to look for what a theorem
 assumes. {ref "claims"}[The claims] lists every premise meant to hold
 of all action, with the theorems that rest on it.
+{ref "manifest"}[The manifest] shows how to read the list of what a
+theorem takes, and how far to trust it.
+{ref "formalizing-findings"}[Findings about the formalizing] gives what
+the formalizing itself turned up, across the parts.
 
 Two parts of reference come after. {ref "vocabulary"}[The vocabulary]
 gives the definitions that the theorems and the claims are written
@@ -81,6 +87,10 @@ that there is any action at all.
 {include 1 ApodicticDoc.Reading}
 
 {include 1 ApodicticDoc.Claims}
+
+{include 1 ApodicticDoc.Manifest}
+
+{include 1 ApodicticDoc.Formalizing}
 
 {include 1 ApodicticDoc.MarginalUtility}
 

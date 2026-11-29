@@ -9,11 +9,12 @@ the placeholders of the skill's briefs.
 - The document is `ApodicticDoc/ApodicticDoc.lean` (the front page and
   the order of the chapters) and one file a chapter in
   `ApodicticDoc/ApodicticDoc/`. There is one chapter per theorem
-  target, with *How to read it* and *The claims* before them and *The
-  vocabulary* and *Claims no theorem uses* after.
+  target, with *How to read it*, *The claims*, *The manifest* and
+  *Findings about the formalizing* before them and *The vocabulary* and
+  *Claims no theorem uses* after.
 - A part is a page. Every chapter but one is a single part: its whole
   file. *Marginal utility* (`MarginalUtility.lean`) has an opening page
-  and ten parts under it; there a part runs from its `# ` heading to
+  and nine parts under it; there a part runs from its `# ` heading to
   the next one.
 - A part's generated page is `site/verso/pages/<Part>.html`, or
   `site/verso/pages/Marginal-utility/<Part>.html`; the front page is

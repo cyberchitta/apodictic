@@ -1,13 +1,14 @@
 pages/index.html
 pages/How-to-read-it.html
 pages/The-claims.html
+pages/The-manifest.html
+pages/Findings-about-the-formalizing.html
 pages/Marginal-utility.html
 pages/Marginal-utility/The-horses.html
 pages/Marginal-utility/The-finding.html
 pages/Marginal-utility/The-other-findings.html
 pages/Marginal-utility/The-conditions.html
 pages/Marginal-utility/The-theorems.html
-pages/Marginal-utility/The-manifest.html
 pages/Marginal-utility/Mises-route.html
 pages/Marginal-utility/The-circle.html
 pages/Marginal-utility/The-ladder-as-a-history.html

@@ -26,7 +26,7 @@ So it is not one of the claims under {ref "claims"}[The claims]. A
 claim is added there only when some theorem first needs it.
 
 The doctrine that people act splits into three here (see
-{ref "other-findings"}[The other findings]). The existence statement
+{ref "formalizing-findings"}[Findings about the formalizing]). The existence statement
 above is one of the three. The other two, demonstrated preference and
 the definition of action, follow in turn.
 
@@ -50,9 +50,9 @@ the claim the law needs is about a plan: what the man would do with
 every part of his stock, settled in advance. It is not about anything
 he does. The case is made under {ref "finding"}[The finding].
 
-Other theorems do take an action. Two theorems under
-{ref "time-preference"}[Time preference] do. Each carries a claim
-stated of one action:
+Other theorems do take an action. Five under
+{ref "time-preference"}[Time preference] do, and each carries a claim
+stated of that action. Two examples:
 
 - `TimePreference.consumption_reveals` carries demonstrated time
   preference (`DemonstratedTimePreference`).

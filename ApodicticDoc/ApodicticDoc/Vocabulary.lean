@@ -18,8 +18,9 @@ in. Nothing earlier depends on having read them.
 
 Terms such as library, claim, condition and frame are explained under
 {ref "reading"}[How to read it]. What the audit turned up, its findings, is
-under {ref "finding"}[The finding] and
-{ref "other-findings"}[The other findings].
+under {ref "finding"}[The finding],
+{ref "other-findings"}[The other findings] and
+{ref "formalizing-findings"}[Findings about the formalizing].
 
 The basic vocabulary is deliberately bare. Preference is just a
 relation. It is not assumed transitive. It is not assumed to rank

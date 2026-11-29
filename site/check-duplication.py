@@ -64,6 +64,8 @@ AUTHORED = [
     "ApodicticDoc/ApodicticDoc.lean",
     "ApodicticDoc/ApodicticDoc/Reading.lean",
     "ApodicticDoc/ApodicticDoc/Claims.lean",
+    "ApodicticDoc/ApodicticDoc/Manifest.lean",
+    "ApodicticDoc/ApodicticDoc/Formalizing.lean",
     "ApodicticDoc/ApodicticDoc/MarginalUtility.lean",
     "ApodicticDoc/ApodicticDoc/Exchange.lean",
     "ApodicticDoc/ApodicticDoc/TimePreference.lean",

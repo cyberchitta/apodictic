@@ -98,7 +98,7 @@ set of units. Such a neighbour can break the claim. So a claim of that
 form is refutable by construction. Hence a rule of method: each claim
 about a plan is made of the one plan a theorem is handed, never of
 every plan. The rule is set out under
-{ref "other-findings"}[The other findings].
+{ref "formalizing-findings"}[Findings about the formalizing].
 
 A dotted name, such as `Apodictic.Model.Impulse`, is a name in the
 library. Names under `Apodictic.Model` are in `Consistency.lean`: the
@@ -158,8 +158,9 @@ The next three are about time:
   is stated of one act. Taking a satisfaction and forgoing the same
   satisfaction later shows a preference for the sooner. Like the fifth,
   it runs from an act to his ranking. It is set out under *Time
-  preference*. One theorem there carries this claim
-  (`TimePreference.consumption_reveals`).
+  preference*. Two theorems there carry this claim
+  (`TimePreference.consumption_reveals`,
+  `TimePreference.noConsuming_of_demonstrated`).
 - The eighth is a weak form of the seventh
   (`NoConsumingWithoutPreference`). It too is stated of one act. An
   act that takes a satisfaction and forgoes the same satisfaction later

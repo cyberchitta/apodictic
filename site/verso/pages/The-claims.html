@@ -11,7 +11,7 @@ grounded. <code>#lint only unusedArguments</code> runs on every build. It fails
 the build when a listed assumption does no work. So the list is held
 from both sides:</p><ul><li><p>Lean rejects a theorem that leaves a premise off. Without the
   premise, the proof does not check.</p></li><li><p>The linter rejects a theorem that lists a premise it never uses.</p></li></ul><p>That is the reason to do this on a machine. The hold is not perfect.
-Where it gives is set out under <a href="/Marginal-utility/The-manifest/#manifest">The manifest</a>.</p><p>Below, a theorem is said to <strong>spend</strong> a claim when its proof uses it.</p><p>Each claim records three things:</p><ul><li><p><strong>Source</strong>: a citation, or "tacit". <strong>MES</strong> is Rothbard's <strong>Man, Economy,
+Where it gives is set out under <a href="/The-manifest/#manifest">The manifest</a>.</p><p>Below, a theorem is said to <strong>spend</strong> a claim when its proof uses it.</p><p>Each claim records three things:</p><ul><li><p><strong>Source</strong>: a citation, or "tacit". <strong>MES</strong> is Rothbard's <strong>Man, Economy,
   and State</strong>. Citations of Mises and Rothbard are to the Mises Institute
   editions.</p></li><li><p><strong>Status</strong>: a verdict, or two, from the three listed next.</p></li><li><p><strong>Does not say</strong>: the stronger nearby claims it deliberately avoids.</p></li></ul><p>The three verdicts are these:</p><ul><li><p>explicit-in-tradition: Rothbard or Mises say it.</p></li><li><p>suppressed-premise: their argument, as written, uses the claim as
   stated here, and they never state it.</p></li><li><p>our-reconstruction: the claim as stated here is ours (a form, a
@@ -43,7 +43,7 @@ set of units. Such a neighbour can break the claim. So a claim of that
 form is refutable by construction. Hence a rule of method: each claim
 about a plan is made of the one plan a theorem is handed, never of
 every plan. The rule is set out under
-<a href="/Marginal-utility/The-other-findings/#other-findings">The other findings</a>.</p><p>A dotted name, such as <code>Apodictic.Model.Impulse</code>, is a name in the
+<a href="/Findings-about-the-formalizing/#formalizing-findings">Findings about the formalizing</a>.</p><p>A dotted name, such as <code>Apodictic.Model.Impulse</code>, is a name in the
 library. Names under <code>Apodictic.Model</code> are in <code>Consistency.lean</code>: the
 small frames and the theorems about them.</p><p>There are eleven. The first three are these:</p><ul><li><p>The first is the premise of Rothbard's derivation (<code>SwapDominant</code>).
   On his route it is the only claim the law of marginal utility needs.
@@ -85,8 +85,9 @@ small frames and the theorems about them.</p><p>There are eleven. The first thre
   is stated of one act. Taking a satisfaction and forgoing the same
   satisfaction later shows a preference for the sooner. Like the fifth,
   it runs from an act to his ranking. It is set out under <strong>Time
-  preference</strong>. One theorem there carries this claim
-  (<code>TimePreference.consumption_reveals</code>).</p></li><li><p>The eighth is a weak form of the seventh
+  preference</strong>. Two theorems there carry this claim
+  (<code>TimePreference.consumption_reveals</code>,
+  <code>TimePreference.noConsuming_of_demonstrated</code>).</p></li><li><p>The eighth is a weak form of the seventh
   (<code>NoConsumingWithoutPreference</code>). It too is stated of one act. An
   act that takes a satisfaction and forgoes the same satisfaction later
   is not that of a man who, at the time of acting, lacks a preference
