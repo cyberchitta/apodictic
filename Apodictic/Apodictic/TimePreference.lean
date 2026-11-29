@@ -57,11 +57,11 @@ service more. The first renders that service at the earlier date.
 That dated service is called `soon`. The second renders it at the
 later date. That one is called `late`. The first is read as the less
 durable good, since that one service of it comes sooner. "Values the
-total service equally" is read as two things. The two services are the same satisfaction. And everything
-else is the same `rest`.
+total service equally" is read as two things. The two services are
+the same satisfaction. And everything else is the same `rest`.
 
 The conclusion is a preference, not a choice. No claim in the library
-runs from the ranking to which good the agent picks. -/
+runs from the ranking to which of two goods the agent picks. -/
 theorem less_durable_preferred
     {praxis : DatedFrame} {agent : praxis.Agent} {now : praxis.Time}
     (rest : Set praxis.End) (soon late : praxis.End)
@@ -178,7 +178,8 @@ preference for the sooner at the first date". What the argument spends
 is in the signature:
 
 - the claim that the act refutes the absence of that preference
-  (from Mises's first sentence: without it, "he would never consume");
+  (from Mises's first sentence: without the preference, "he would
+  never consume");
 - that the act consumes at that date;
 - that each day's offer is the same satisfaction as the next (his "the
   same alternative");
@@ -190,14 +191,18 @@ That follows from how Mises words the step. He carries the ABSENCE of a
 preference forward ("he would not consume tomorrow either"). So does
 `NoPreferenceCarries`. Getting the preference itself back from that
 needs excluded middle: at the first date he either prefers the sooner
-or does not. The library does not assume excluded middle. The condition
-could be carried the other way instead, as a preference passed back
-from each date to the one before. Then it would give the preference
-directly.
+or does not. No library theorem depends on excluded middle, outside
+the file of small frames (`Consistency.lean`). Suppose the condition
+were carried the other way instead, as a preference passed back from
+each date to the one before. Suppose too that the act showed the
+preference itself (`DemonstratedTimePreference`). Then the argument
+would reach the preference at the first date directly. No theorem
+here takes that route.
 
-Nor does the act need to show the preference itself. Mises's
+The regress as built does not need the act to show the preference
+itself. Mises's
 "reveals", in the same section (`DemonstratedTimePreference`), says
-that it does show it. That claim gives the one used here
+that the act does show the preference. That claim gives the one used here
 (`noConsuming_of_demonstrated`), but the regress does not need the
 extra. What it carries forward from the first date is the absence of
 the preference. So the act has only to refute that absence at its own

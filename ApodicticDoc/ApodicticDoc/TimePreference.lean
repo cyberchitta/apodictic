@@ -34,9 +34,9 @@ decides when they are met.
 ordered, and an end had no date. That was because no theorem asked for
 either. Time
 preference cannot be stated without them. So the vocabulary grows
-here. It grows by extending the frame (`DatedFrame`), not by editing
-it. The earlier theorems are stated over the unextended frame
-(`ActionFrame`). So none of them gets vocabulary it does not use.
+here. The old frame (`ActionFrame`) is not edited. A new frame
+(`DatedFrame`) extends it. The earlier theorems are stated over the old
+frame. So none of them gets vocabulary it does not use.
 Three things are added:
 
 - Times get a bare relation, "before" (`Before`). It has no
@@ -101,8 +101,12 @@ reading. And there the sooner is not preferred:
 {docstring Apodictic.Model.valuation_reading_strict_half_fails}
 
 So, on Rothbard's reading, time preference asserts one
-thing. Take two ends, one before the other, the sooner not yet past.
-One is ranked above the other. Neither author argues for that. And it
+thing. On that reading, "the same satisfaction" means "the later is
+not preferred to the sooner". Put that in the claim in place of
+sameness. Then the claim says this. Take two ends, one before the
+other, the sooner not yet past. If the later is not preferred to the
+sooner, then the sooner is preferred to the later. Neither author
+argues for that. And it
 sits badly with a doctrine of Rothbard's own: indifference cannot
 be demonstrated in action. On this reading the claim rules out one
 case: two dated ends, neither preferred to the other. That is exactly
@@ -251,7 +255,9 @@ The "reveals" sentence is this: "He who consumes a nonperishable good
 instead of postponing consumption for an indefinite later moment
 thereby reveals a higher valuation of present satisfaction". It is the
 third new claim (`DemonstratedTimePreference`). It too is stated of
-one act. It says the act shows the preference itself:
+one act. It says the act shows the preference itself. Its docstring
+names its counterpart for trades (`DemonstratedPreference`), under
+{ref "claims"}[The claims]:
 
 {docstring Apodictic.DemonstratedTimePreference}
 
@@ -267,13 +273,16 @@ three conditions:
 - That the absence of a preference carries from day to day
   (`NoPreferenceCarries`), shown below too.
 
-The sequence's docstring keeps sameness (`SameAlternative`) out of
-its fields, because it can fail. The library's rule is that a
-condition that can fail becomes a named hypothesis wherever the linter
-allows, and the linter allows one only where a proof uses it.
-Sameness is used by a proof, so it is a hypothesis. One unit to one
-end can fail too. No proof uses it, so it is not a hypothesis. It
-fixes nothing a claim speaks of, so it is in no field either (see
+The sequence (`Morrows`) keeps sameness (`SameAlternative`) out of
+its fields, because it can fail. Its docstring, below, says so. The
+library's rule is that a condition that can fail becomes a named
+hypothesis wherever the linter allows, and the linter allows one only
+where a proof uses it. Sameness is used by a proof, so it is a
+hypothesis. Contrast a condition that can fail and that no proof
+uses. An example from another page is one unit to one end, a
+condition a man's plan for his stock might meet: each unit serves an
+end of its own. It can fail, but no proof uses it, so it is not a
+hypothesis. It fixes nothing a claim speaks of, so it is in no field either (see
 {ref "vocabulary"}[The vocabulary]). The fields that stay, and why
 each assumes nothing about the world, are under *The carried
 conditions* below.
@@ -402,8 +411,9 @@ Two more findings come out of the regress:
 - It comes out only as a double negation. Mises carries the *absence*
   of a preference forward. So the argument refutes his having no
   preference on the first day. This argument yields the preference
-  itself only with excluded middle. The library's theorems outside
-  `Consistency.lean` do without excluded middle. With excluded
+  itself only with excluded middle. The library's theorems do without
+  excluded middle, outside `Consistency.lean`, the file of small frames
+  (see {ref "reading"}[How to read it]). With excluded
   middle, every question would count as having a yes-or-no answer, whether or not
   anything settles it (see {ref "manifest"}[The manifest], on
   `Classical.choice`).
@@ -451,6 +461,11 @@ That each day's offer is the same satisfaction as the next is not of
 that kind. The good may perish. So it is not a field. It is the named
 condition above (`SameAlternative`).
 
+The two fields of the sequence are used by the regress's proof. They give the
+dates of the offers and their order. They cannot fail, so the rule
+that a condition which can fail becomes a named hypothesis does not
+apply to them. They stay fields.
+
 The manifest lists the three fields of the act because the regress is
 stated of an act. No step of its proof uses them. They still do work.
 They are the requirements an act must meet, so they settle what counts
@@ -465,8 +480,8 @@ them. They cannot fail, so the rule that a condition which can fail
 becomes a named hypothesis does not apply to them. One other proof,
 not the regress's, does use them: it shows that only one action is
 possible in a frame that tests a step of Mises's
-(`Model.solitary_action_unique`; see {ref "mises-route"}[Mises's
-route]).
+(`Model.solitary_action_unique`, of the frame `Model.Solitary`; see
+{ref "mises-route"}[Mises's route]).
 
 *What "before" was asked for.* Nothing. No proof here uses any
 property of "before". None uses that it is transitive. None uses even
@@ -474,21 +489,24 @@ that no time comes before itself. "Sooner" enters every statement as a
 label on a pair of dates. It is never a step in an argument. Lean was
 expected to force an order on time here. It did not.
 
-*What a failure would point at.* Say a man prefers a satisfaction
-later. Then one of these failed:
+*What a failure would point at.* Say a man does not prefer the
+sooner of two dated ends to the later. Then one of these failed:
 
 - The two dated ends were the same satisfaction for him
-  (`SameSatisfaction`). It fails where the good perishes, or the
-  enjoyments cannot be had together. It fails where the later is
+  (`SameSatisfaction`). It fails where the good perishes. It fails
+  where two enjoyments cannot be had together, as in Mises's case: "A
+  man cannot on the same evening attend performances of Carmen and of
+  Hamlet" (*Human Action*, ch. XVIII, §2). It fails where the later is
   surer.
 - The sooner one was not already past (`notPast`).
 - The claim itself (`TimePreference`).
 
-Say he prefers the less durable good less. Then one of the same
+Say he does not prefer the less durable good. Then one of the same
 failed. Or the sooner service clashed with the rest of the stream
-(`LiftsOverRest`). Say the regress does not bite. Then one of these
-failed:
+(`LiftsOverRest`). Say the regress's conclusion fails: on the first
+day he had no preference for the sooner. Then one of these failed:
 
+- He consumed on the day in question (`ConsumesAt`).
 - The offer was the same from day to day (`SameAlternative`).
 - His lack of preference carried (`NoPreferenceCarries`).
 - Without a preference for the sooner, he does not consume
@@ -502,7 +520,8 @@ pay now for a kiss from the movie star of their choice, at each of
 several delays.
 Nothing was paid. Each named a price, and that price is the only
 choice on record. They were told to assume each outcome was certain at
-its date. So the later kiss was not surer, which rules out one way
+its date. So, by the terms of the question, the later kiss was not
+surer, which rules out one way
 sameness fails (under *What a failure would point at*). "Subjects on average were
 willing to pay more to experience a kiss delayed by 3 days than an
 immediate kiss or one delayed by three hours or one day" (Loewenstein,

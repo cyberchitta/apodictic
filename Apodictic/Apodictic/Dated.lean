@@ -102,7 +102,9 @@ def Morrows.ConsumesAt {praxis : DatedFrame} {agent : praxis.Agent}
 situation. Say on some date the agent does not prefer the offer now to
 the offer on the morrow. Then he does not on the next date either.
 
-This is constancy of the scale, cut to the one thing the regress
+This is a constancy of the scale, carried from each date's comparison
+of its offer with the next to the next date's comparison, and cut to
+the one thing the regress
 spends: the ABSENCE of a preference, for this sequence, from one date
 to the next. Both authors deny constancy in general (Rothbard: scales
 "differ for the same individual at different times", *MES* p. 17). -/
