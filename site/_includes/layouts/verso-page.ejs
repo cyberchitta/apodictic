@@ -7,13 +7,16 @@ layout: layouts/base.ejs
 <%
   const current = p;
   const bookToc = verso.toc;
-  const renderToc = (nodes) => {
+  // The menu shows two levels: chapters and their pages. Sections inside
+  // a page (Rothbard's route's) are reached on the page itself.
+  const tocDepth = 2;
+  const renderToc = (nodes, level = 1) => {
     let out = '<ol class="verso-toc">';
     for (const n of nodes) {
       const here = n.url === current.url;
       out += `<li${here ? ' class="current"' : ''}>`;
       out += `<a href="${n.url}">${n.sectionNum ? `<span class="num">${n.sectionNum}</span> ` : ''}${n.title}</a>`;
-      if (n.children && n.children.length) out += renderToc(n.children);
+      if (level < tocDepth && n.children && n.children.length) out += renderToc(n.children, level + 1);
       out += '</li>';
     }
     return out + '</ol>';
