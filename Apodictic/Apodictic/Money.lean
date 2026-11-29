@@ -255,3 +255,5 @@ def Trade.RefusalKeepsSum
 end Loans
 
 end Apodictic
+
+#lint only unusedArguments
