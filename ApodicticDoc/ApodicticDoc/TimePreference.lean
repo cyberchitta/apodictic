@@ -276,8 +276,12 @@ three conditions:
 The sequence (`Morrows`) keeps sameness (`SameAlternative`) out of
 its fields, because it can fail. Its docstring, below, says so. The
 library's rule is that a condition that can fail becomes a named
-hypothesis wherever the linter allows, and the linter allows one only
-where a proof uses it. Sameness is used by a proof, so it is a
+hypothesis wherever the linter allows. As the library uses the linter,
+a hypothesis no proof uses fails it, unless the hypothesis is marked
+with `_`, and that mark records a hypothesis that does no work (see
+{ref "manifest"}[The manifest]). So, unless it is marked with `_`, a
+condition that can fail is a named hypothesis only where a proof uses
+it. Sameness is used by a proof, so it is a
 hypothesis. Contrast a condition that can fail and that no proof
 uses. An example from another page is one unit to one end, a
 condition a man's plan for his stock might meet: each unit serves an

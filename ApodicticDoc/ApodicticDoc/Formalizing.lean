@@ -67,7 +67,7 @@ The findings:
   says that, at a trade, the man prefers the holding he chose to what
   refusing would have left him with. Of the three, only the bridge
   says what anyone prefers. Rothbard states it of any action. Here it
-  is stated only of the one trade a theorem is handed (see
+  is asserted only of the trades a theorem names (see
   {ref "claims"}[The claims]). So it does not say that every act
   demonstrates preference. The law of marginal utility never needs it:
   the law's theorems take no trade, and are proved without it. Three

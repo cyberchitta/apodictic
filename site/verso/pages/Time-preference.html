@@ -383,8 +383,12 @@ three conditions:</p><ul><li><p>That the act in question consumes (<code>Consume
   (<code>NoPreferenceCarries</code>), shown below too.</p></li></ul><p>The sequence (<code>Morrows</code>) keeps sameness (<code>SameAlternative</code>) out of
 its fields, because it can fail. Its docstring, below, says so. The
 library's rule is that a condition that can fail becomes a named
-hypothesis wherever the linter allows, and the linter allows one only
-where a proof uses it. Sameness is used by a proof, so it is a
+hypothesis wherever the linter allows. As the library uses the linter,
+a hypothesis no proof uses fails it, unless the hypothesis is marked
+with <code>_</code>, and that mark records a hypothesis that does no work (see
+<a href="/The-manifest/#manifest">The manifest</a>). So, unless it is marked with <code>_</code>, a
+condition that can fail is a named hypothesis only where a proof uses
+it. Sameness is used by a proof, so it is a
 hypothesis. Contrast a condition that can fail and that no proof
 uses. An example from another page is one unit to one end, a
 condition a man's plan for his stock might meet: each unit serves an
@@ -554,7 +558,7 @@ date.</p></div></div><code class="hl lean block" data-lean-context="examples"><s
   logical background: []
 
   (1 trailing binders belong to the conclusion, not the signature)
-</span></code></span></span><span class="keyword token" data-binding="kw-occ-«command#manifest_»-14593" data-verso-hover="136">#manifest</span><span class="inter-text"> </span><span class="unknown token" data-binding="">TimePreference.regress</span></span><span class="inter-text">
+</span></code></span></span><span class="keyword token" data-binding="kw-occ-«command#manifest_»-14851" data-verso-hover="136">#manifest</span><span class="inter-text"> </span><span class="unknown token" data-binding="">TimePreference.regress</span></span><span class="inter-text">
 </span><span class="unknown token" data-binding=""></span></code><pre class="hl lean lean-output information"><span class="verso-message"><span class="text"></span><span class="text"></span><span class="text">manifest of Apodictic.TimePreference.regress
 
   praxeological claims:
