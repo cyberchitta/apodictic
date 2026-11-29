@@ -57,8 +57,10 @@ namespace Temporal
 least painful among all those wants which could be removed by means of
 the supply n–1", said of an actual allocation at its own time.
 
-A situational condition on an end handed to a theorem, never asserted
-to exist; as in `Apodictic.Mises.LeastUrgentServed`. -/
+A definition used inside the ladder's statement, not a claim and not a
+condition of any theorem. It is said of an end the ladder quantifies
+over, and never asserted to exist; as in
+`Apodictic.Mises.LeastUrgentServed`. -/
 def LeastUrgentServed {praxis : ActionFrame} {agent : praxis.Agent}
     {time : praxis.Time} {stock : Stock praxis agent time}
     (allocation : Allocation stock) (want : praxis.End) : Prop :=

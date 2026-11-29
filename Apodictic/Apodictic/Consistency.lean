@@ -937,8 +937,8 @@ Comparability (`ComparableServiceable`) fails. So
 premise is not met.
 
 Comparability is a condition. So this is what "Mises's law covers
-fewer situations" means concretely. It means an agent with two ends he
-has never had occasion to rank against each other. Suppose
+fewer situations" means concretely. It means an agent with a pair of
+ends the frame leaves unranked. Suppose
 comparability were a claim. Then praxeology would assert that no such
 agent exists. This frame would then be a counter-example to the claim,
 not a gap in the theorem's reach. -/
