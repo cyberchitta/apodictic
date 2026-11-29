@@ -95,8 +95,8 @@ with `want` added to the set with `other` added. Then he prefers
 `want` to `other`. So a preference between two bundles that differ in
 exactly one end carries down to a preference between those two ends.
 It fails where uses are complementary. Say end B is worth having only
-alongside end A, and A is in the set. He may prefer the set with B
-added to the set with some C added. Yet on their own he may not prefer
+alongside end A, and C is some other end. A is in the set, and B and C
+are not. He may prefer the set with B added to the set with C added. Yet on their own he may not prefer
 B to C. Then this condition fails. It is named here so that the theorems
 that need it carry it as a hypothesis. It is also named so that a reader can point at it
 where it does not hold.

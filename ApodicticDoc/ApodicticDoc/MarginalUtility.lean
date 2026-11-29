@@ -17,26 +17,31 @@ tag := "marginal-utility"
 Terms such as library, claim and condition are explained under
 {ref "reading"}[How to read it].
 
-The law of marginal utility is audited on both derivations the
-tradition gives it: Rothbard's in full, and Mises's beside it. The law
-itself is not Rothbard's. It is ordinary economics — he calls it "this
-fundamental law of economics" and notes it is "sometimes known as the
-law of diminishing marginal utility", and he is emphatic that other
-writers reach it too, wrongly in his view, from psychology. What is
-his is *how it is got*: deduced, he says, from the axiom of human
-action. The deduction is what is supposed to carry the law to
-certainty, so the deduction is what is audited here. The law is
-quoted under {ref "horses"}[The horses].
+The law of marginal utility is audited here on both routes the
+tradition gives it. A route is one author's verbal argument for the
+law. Rothbard's is in *Man, Economy, and State* (*MES*, pp. 24–27).
+Mises's is in *Human Action* (ch. VII, §1). Rothbard's route is
+audited in full. Mises's is audited too, and compared with Rothbard's
+(see {ref "mises-route"}[Mises's route]).
 
-*The result.* Rothbard says the law of marginal utility was "deduced
-from the axiom of action" (*MES* p. 33). So one would expect it to need
-only claims about what people do. Each author gives one verbal
-argument for the law. Here these are called routes: Rothbard's in
-*Man, Economy, and State* (pp. 24–27), and Mises's in *Human Action*
-(ch. VII, §1; see {ref "mises-route"}[Mises's route]). Each route is
-rebuilt here as a proof in Lean. On each route the proof of the law
-checks. On each it needs exactly one claim. On neither route is that
-claim about action:
+The law itself is not Rothbard's. It is ordinary economics — he calls
+it "this fundamental law of economics" and notes it is "sometimes
+known as the law of diminishing marginal utility", and he is emphatic
+that other writers reach it too, wrongly in his view, from psychology.
+What is his is *how it is got*. He says the law was "deduced from the
+axiom of action" (*MES* p. 33). That deduction is his route. It is
+what is supposed to carry the law to certainty. So what is audited
+here is his route. The law is quoted
+under {ref "horses"}[The horses].
+
+*The result.* The axiom of action, in the only form the tradition
+states it, is that there is action (see
+{ref "mises-route"}[Mises's route]). So one would expect the law to
+need only claims about action: claims about what people do. Each route
+is rebuilt here as a proof in Lean. On each route the proof of the law
+checks. On each the law needs exactly one claim. It also needs some
+conditions on the situation (see {ref "conditions"}[The conditions]).
+On neither route is that claim about action:
 
 - On Rothbard's route it is swap dominance (`SwapDominant`). It is set
   out under {ref "horses"}[The horses].
@@ -46,14 +51,26 @@ claim about action:
 
 Each is about a plan. A man holds a stock of a good, such as horses.
 His plan is what he would do with every part of that stock, settled in
-advance. Neither claim is about anything he does.
-A third reading of the law trades the plan for a claim about what he
-does (`ActsInOrder`). It proves less in return: the law only on the
-scale he ranked by before his stock grew. That reading is under
+advance (see {ref "vocabulary"}[The vocabulary]). It says what he
+*would* do. It is not a choice he makes, and no act of his settles it
+(see {ref "finding"}[The finding]). So neither claim is about anything
+he does.
+
+The library also reads the law a third way, in a module of its own.
+Mises states the law as a ladder, from a supply of n–1 units to n.
+That reading uses no plan. It speaks of the wants he actually served
+with the units he held at an earlier moment, and those he serves with
+the units he holds at a later one. In place of a plan it takes a claim
+about what he does (`ActsInOrder`). It gets less in return. Judged by
+his preferences at the earlier moment, the ladder is a theorem. That
+theorem never uses the growth of his stock, so it is not a route to
+the law. Judged by his preferences at the later moment, the ladder
+does not follow. That reading is under
 {ref "ladder-history"}[The ladder as a history].
 
 Nothing here shows the law false. What is left is a question about the
-warrant for each route's claim. The case is made for Rothbard under
+warrant for each route's claim: the grounds for asserting it. The case
+is made for Rothbard under
 {ref "finding"}[The finding], and for Mises under
 {ref "mises-route"}[Mises's route]. {ref "circle"}[The circle] sets the
 two side by side.
@@ -1590,11 +1607,13 @@ law says nothing. It is silent, not wrong.
 The list speaks of the man's plan (`AllocationPlan`). For each set of
 his units, the plan says which wants he would serve with exactly those
 units. Such a set is a sub-stock. The plan is under
-{ref "vocabulary"}[The vocabulary].
+{ref "vocabulary"}[The vocabulary]. A want and an end are the same
+thing in the library (`End`). The docstrings below mostly say *end* for a
+want and *agent* for the man.
 
 - One more unit (`stock.OneMore fewer more`). The two piles compared
-  are both sub-stocks: both are cut from the units on hand. They
-  differ by exactly one unit. So the theorems that carry it compare
+  are both sub-stocks: both are cut from the units on hand. The larger
+  (`more`) is the smaller (`fewer`) plus one unit. So the theorems that carry it compare
   only parts of the man's own stock. Rothbard's route and Mises's
   route carry it. The ladder read as a history does not.
 - Independence of uses (`IndependentUses agent time`). A bundle is a
@@ -1615,11 +1634,13 @@ units. Such a set is a sub-stock. The plan is under
   it (`Mises.ladder_from_order`). So does the ladder read as a history
   (`Temporal.ladder_judged_earlier`). No theorem on
   Rothbard's route carries it. That route's claim is swap dominance
-  (`SwapDominant`, under {ref "claims"}[The claims]). At any sub-stock,
-  swap one want the plan serves for one the good can serve but the plan
-  leaves unserved. He prefers the wants the plan would serve there to
-  the wants left after the swap. With independence of uses, this ranks
-  some pairs of wants. At any sub-stock, he prefers every want the plan
+  (`SwapDominant`, under {ref "claims"}[The claims]). It says this.
+  Take any sub-stock, and a want the plan would serve with it. Swap
+  that want for one the good can serve but the plan would leave
+  unserved with that sub-stock. Then he prefers the wants the plan
+  would serve with that sub-stock to the same wants with that one swap
+  made. Swap dominance, with independence of uses, ranks some pairs of
+  wants. At any sub-stock, he prefers every want the plan
   would serve to every want the good can serve that the plan would
   leave unserved (`served_over_unserved`, under
   {ref "theorems"}[The theorems]). Every pair of wants that route's
@@ -1642,12 +1663,18 @@ units. Such a set is a sub-stock. The plan is under
 No theorem here has to pick out which plan is the man's. Each is
 handed a plan, and its statement is about that plan. The other way
 would be a claim about every plan the man might have. Such a claim can
-be refuted by construction. From any one plan a neighbour can be
-built: the same plan, changed by one swap at one set of units. Take
-the claim that every such plan satisfies swap dominance. If preference
-is asymmetric, the neighbour of a plan that satisfies it does not
-(`no_rival_swap_dominant`, under {ref "theorems"}[The theorems]). So
-nothing here is said of every plan. The one condition here that
+be refuted by construction. Take a plan, and a sub-stock at which
+it would serve one want and leave unserved another the good can serve.
+From them a neighbour can be built: the same plan, with those two
+wants swapped at that sub-stock. Take the claim that every plan he
+might have satisfies swap dominance. Asymmetry of preference
+(`AsymmetricPreference`, under {ref "claims"}[The claims]) says: if he
+prefers one bundle to another, he does not prefer the second to the
+first. Given asymmetry, the neighbour of a plan that satisfies swap
+dominance does not satisfy it
+(`no_rival_swap_dominant`, under {ref "theorems"}[The theorems]). So,
+given asymmetry, the claim about every plan fails wherever such a neighbour can be
+built. So nothing here is said of every plan. The one condition here that
 speaks of a plan (`plan.Homogeneous`) ranges over every sub-stock.
 But it is a condition on the one plan the theorem is handed. So
 there is no rival plan anyone could build to refute the theorem. This
@@ -1670,6 +1697,8 @@ Other parts take conditions of their own:
   given in full under *Interest*. Some of the interest theorems take
   interchangeability of units too. They take it of his plan for a
   stock of future money (`futurePlan.Homogeneous`).
+- Price controls takes conditions about a market, a controlled price
+  and a price that clears it. They are given in full under *Price controls*.
 
 {docstring Apodictic.Stock.OneMore}
 
