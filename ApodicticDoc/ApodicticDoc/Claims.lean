@@ -43,8 +43,11 @@ Below, a theorem is said to *spend* a claim when its proof uses it.
 Each claim records three things:
 
 - *Source*: a citation, or "tacit". *MES* is Rothbard's *Man, Economy,
-  and State*. Citations of Mises and Rothbard are to the Mises Institute
-  editions.
+  and State*. Citations of *MES* and of Mises's *Human Action* are to
+  the Mises Institute editions. One citation is an exception. A
+  docstring repeats a citation that *MES* makes, to an essay of
+  Rothbard's. Its pages are those *MES* gives, in the 1956 volume where
+  the essay appeared.
 - *Status*: a verdict, or two, from the three listed next.
 - *Does not say*: the stronger nearby claims it deliberately avoids.
 
@@ -92,12 +95,17 @@ The claims speak of a few things from the vocabulary:
 - Times have names. `now` is the present time of a claim. It is a
   variable: any time can play that part.
 
-Take a claim about every plan the man might have. From any one plan
-a neighbour can be defined: the same plan, changed by one swap at one
-set of units. Such a neighbour can break the claim. So a claim of that
-form is refutable by construction. Hence a rule of method: each claim
-about a plan is made of the one plan a theorem is handed, never of
-every plan. The rule is set out under
+Take a claim about every plan the man might have. Such a claim can
+be refuted by construction. Take a plan, and a set of units on hand at
+which it would serve one end and leave out another the good can serve.
+From them a neighbour can be defined: the same plan, with those two
+ends swapped at that set of units. Suppose swap dominance, the first
+claim below, were asserted of every plan he might have. Given
+asymmetry of preference, the third, the neighbour of a plan that
+satisfies swap dominance does not satisfy it
+(`no_rival_swap_dominant`). So that claim cannot hold of both the
+plan and its neighbour. Hence a rule of method: each claim about a plan
+is made of the one plan a theorem is handed, never of every plan. The rule is set out under
 {ref "formalizing-findings"}[Findings about the formalizing].
 
 A dotted name, such as `Apodictic.Model.Impulse`, is a name in the
@@ -125,9 +133,9 @@ There are eleven. The first three are these:
   Take a plan that satisfies swap dominance, and a rival plan for the
   same stock. At one set of units on hand, the rival would serve what
   the first would serve there, with one change. One end the first
-  would serve is swapped out. In its place is an end the good can
-  serve that the first would leave out there. Given asymmetry, the
-  theorem says the rival does not also satisfy swap dominance.
+  would serve there is swapped out. In its place is an end the good can serve that the first would leave
+  out there. Given asymmetry, the theorem says the rival does not also
+  satisfy swap dominance.
 
 The next two are about what a man actually does, not what he would do:
 
@@ -149,11 +157,14 @@ The next three are about time:
 - The sixth is time preference (`TimePreference`). A satisfaction is
   preferred sooner rather than later. One theorem under
   {ref "time-preference"}[Time preference] carries it
-  (`TimePreference.less_durable_preferred`). So do the interest
-  theorems that conclude a preference or a rate
-  (`PureInterest.present_sum_preferred`,
-  `PureInterest.present_sum_preferred_to_less` and the three loan
-  theorems under {ref "interest"}[Interest]).
+  (`TimePreference.less_durable_preferred`). So do five theorems under
+  {ref "interest"}[Interest]. Two conclude a preference for a present
+  sum (`PureInterest.present_sum_preferred`,
+  `PureInterest.present_sum_preferred_to_less`). Two conclude that a
+  loan demonstrates no preference. One is at a rate of exactly zero
+  (`PureInterest.no_loan_at_zero_rate`). The other is at any rate not
+  above zero (`PureInterest.no_loan_at_nonpositive_rate`). One concludes that
+  every rate struck is positive (`PureInterest.struck_rate_positive`).
 - The seventh is its demonstration (`DemonstratedTimePreference`). It
   is stated of one act. Taking a satisfaction and forgoing the same
   satisfaction later shows a preference for the sooner. Like the fifth,
@@ -197,14 +208,17 @@ day nobody appraises it as a medium. The positive form turns it round.
 Say the good is a medium on some day. Then on an earlier day, someone
 acquired it for an end other than passing it on. At each step back,
 the proof meets an acquirer and the end he wanted the good for. The
-positive form has to decide whether that end is onward or not. The
-negative form never has to decide. So the positive forms carry the
+positive form has to decide whether that end is reached by passing
+the good on or not. The negative form never has to decide. So the positive forms carry the
 tenth claim (`Regression.direct_acquisition_before`,
 `Regression.narrow_acquisition_before`, `Regression.barter_origin`,
 `Regression.prior_money_relates_back`). The negative forms do not.
-Two other theorems carry it too
-(`Regression.partial_demands_exhaust`,
-`Regression.only_onward_without_direct`).
+Two other theorems carry it too. One says the sort leaves no end
+over: every end a man believes the good serves is reached by passing it
+on, or is not (`Regression.partial_demands_exhaust`). The other
+follows from it. Say a man believes the good serves no end but
+passing it on. Then the ends he believes it serves are those reached
+by passing it on (`Regression.only_onward_without_direct`).
 
 The eleventh is the interest theorems' own claim. It is about sums of
 money (`MoreMoneyPreferredWhenSpent`). Take two sums of money, one
