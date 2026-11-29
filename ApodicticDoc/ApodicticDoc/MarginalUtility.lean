@@ -77,9 +77,9 @@ Lean, in five sections:
 - {ref "finding"}[The finding] gives what the audit found: the one
   claim the law needs on this route, and why its warrant is in
   question.
-- {ref "other-findings"}[The other findings] lists the rest of what it
-  found about the law.
 - {ref "theorems"}[The theorems] states the derivation step by step.
+- {ref "other-findings"}[The other findings] lists the rest of what the
+  audit found about the law.
 - {ref "horses-lean"}[The horses in Lean] builds his six horses in the
   library, and proves his two conclusions about them.
 
@@ -89,8 +89,7 @@ tag := "horses"
 %%%
 
 
-Rothbard derives the law of marginal utility over pp. 24–27 of *Man,
-Economy, and State*. He states it on p. 27:
+Rothbard states the law on p. 27:
 
 > The greater the supply of a good, the lower the marginal utility;
   the smaller the supply, the higher the marginal utility.
@@ -156,46 +155,32 @@ now, because the argument's shape turns on the second.
   need not put A over C. It is not assumed complete: two bundles need
   not be ranked either way. No numbers are attached.
 
-Rothbard's argument is one of two routes to the law (see
-{ref "marginal-utility"}[Marginal utility]). On it the law needs one claim: swap
+On this route the law needs one claim: swap
 dominance (`SwapDominant`). It ties the plan to the ranking. Take any
-set of his horses. Swap any want the plan would serve for any want a
-horse could serve but the plan would leave unserved. Then he prefers what
+set of his horses. Swap any want the plan would serve for any want
+that, by his lights, a horse could serve but the plan would leave
+unserved. Then he prefers what
 the plan would serve to what the swap leaves him.
 
 Ranking bundles, not single wants, is what lets the step from bundles
-to single wants be a named condition (`IndependentUses`).
+to single wants be a named condition (`IndependentUses`, under
+{ref "theorems"}[The theorems]).
 
 A property of the ranking is added only when some theorem forces it.
-On this route the law forces neither transitivity nor completeness. The order among
-single wants comes from swap dominance (`SwapDominant`), with
-independence of uses (`IndependentUses`). See
-{ref "theorems"}[The theorems] and
-{ref "other-findings"}[The other findings].
+On this route the law forces neither transitivity nor completeness
+(see {ref "other-findings"}[The other findings]).
 
 The full definitions are under {ref "vocabulary"}[The vocabulary]. The
 parts between here and that one can be read without them.
 
-The plan is where the trouble starts. It is worth seeing why now,
-before the formal statement makes it look inevitable.
-
-Rothbard's argument compares six horses with five. But the man has
-six. What he would do with five is not anything he does. It is a plan,
-and it covers stocks he does not own. His own words give it away:
-"which the larger stock *would have* satisfied".
-
-The trouble is not that the plan covers such stocks. Rothbard reasons
-about them himself. The trouble is that the plan is settled in
-advance. It answers for every set of horses at once. It is not a
-choice he makes, and no act of his settles it. That matters because
-Rothbard holds that "value scales do not exist in a void apart from
-the concrete choices of action" (p. 33). On the same page he exempts
-this law from that rule, with no argument. The case is made under
-{ref "finding"}[The finding].
+The plan is where the trouble starts. It is settled in advance: it
+answers for every set of horses at once, and no act of his settles it.
+The case is made under {ref "finding"}[The finding].
 
 His first passage is about acquiring horses one after another. It can
 be read with no plan at all, as a history of what he did with each.
-That reading returns under *The ladder as a history*.
+That reading returns under
+{ref "ladder-history"}[The ladder as a history].
 
 A later passage (p. 27) decides how the plan has to be written down:
 
@@ -237,15 +222,8 @@ tag := "finding"
 %%%
 
 
-*In brief.* Rothbard states the law of marginal utility on p. 27 of
-*Man, Economy, and State*:
-
-> The greater the supply of a good, the lower the marginal utility;
-  the smaller the supply, the higher the marginal utility.
-
-The marginal utility is the least important end the stock serves:
-"This least important end fulfilled by the stock is known as …
-marginal utility" (p. 27). Rothbard says the law was "deduced from the
+*In brief.* The law of marginal utility is quoted under
+{ref "horses"}[The horses]. Rothbard says it was "deduced from the
 axiom of action" (p. 33). So one would expect it to need only claims
 about what people do. On both routes the authors wrote, it needs
 exactly one praxeological claim. That claim is not about action. It is
@@ -263,13 +241,8 @@ Go back to Rothbard's man with six horses (see
 {ref "horses"}[The horses]). On Rothbard's route the claim
 (`SwapDominant`) is about what the man *would* do. For each set of
 horses he might have, which wants would he serve? The answer is a
-plan. It is not a choice he makes.
-
-The claim ties the plan to his ranking. A bundle is a set of wants.
-Take any set of his horses and the bundle the plan would serve with
-it. Make any single swap: trade any want served for any want a horse
-could serve, by his lights, that the plan leaves out. The claim says he prefers the bundle
-the plan would serve to the bundle after the swap.
+plan. It is not a choice he makes. The claim ties the plan to his
+ranking, as stated under {ref "horses"}[The horses].
 
 Rothbard's own premise packs two claims into one sentence (*MES*
 p. 24):
@@ -447,176 +420,14 @@ this page does not settle.
   is about what the man served as his stock grew. It spends a claim
   about what he actually does (`ActsInOrder`), and no plan at all. It
   proves the ladder only on the scale he ranked by before the stock
-  grew. On that scale it is a short theorem. It restates acting in
-  order about a want the next horse happens to serve. It also needs
+  grew. It pays for doing without a plan in a different coin. The
+  first two routes rest on a plan their authors refuse. This one needs
   two conditions. Any two wants the good can serve were ranked at the
   earlier moment, one way or the other
-  (`earlier.ComparableServiceable`). He learned no new use for the
-  good between the two moments (`earlier.NoNewUses later`). On the
-  later scale the ladder does not follow from acting in order, even
-  granted at both moments (`Model.later_judged_ladder_fails`). It pays
-  for doing without a plan in a different coin. The first two routes
-  rest on a plan their authors refuse. This one needs a man who learned
-  no new use for the good between the two acts. Neither author
-  addresses that condition. Nothing in the texts grants it, and nothing
-  refuses it. The part called {ref "ladder-history"}[The ladder as a history] sets it out.
-
-## The other findings
-%%%
-tag := "other-findings"
-%%%
-
-
-The audit turned up more than the one claim. Here is the rest of
-what it found about the law itself. Findings about the
-formalizing, several of which first came up here, are under
-{ref "formalizing-findings"}[Findings about the formalizing]. Rothbard
-states the law on
-p. 27 of *Man, Economy, and State*:
-
-> The greater the supply of a good, the lower the marginal utility;
-  the smaller the supply, the higher the marginal utility.
-
-The marginal utility is the least important end the stock serves:
-"This least important end fulfilled by the stock is known as …
-marginal utility" (p. 27). Here a want and an end are the same thing
-(`End`). A bundle is a set of ends.
-
-Two pieces of the library recur below. They are set out under
-{ref "horses"}[The horses] and {ref "finding"}[The finding].
-
-- The plan (`AllocationPlan`): for any set of units the man might
-  have, which ends he would serve with them.
-- Swap dominance (`SwapDominant`), the one claim the law needs on
-  Rothbard's route. Take any set of his units, and the ends the plan
-  would serve with it. Make any single swap: take out any end the plan
-  would serve, and put in any end it leaves out that he believes the
-  good could serve. The claim says he prefers what the plan would
-  serve to what the swap leaves him.
-
-The findings fall into two groups.
-
-*What the derivation is, and what it delivers.*
-
-- Rothbard's derivation takes one step. It starts from what he calls
-  the "universal fact that action uses scarce means to satisfy the
-  most urgent of the not yet satisfied wants" (p. 24). He asserts that
-  premise. The library's proof has three steps, and only the first
-  does any work (see {ref "theorems"}[The theorems]). So it too has one
-  working step, and is faithful to him. So the audit's point is not
-  the proof. It is the premise. He calls the law "derived from the
-  fundamental axiom of human action" (p. 27). That derivation rests on
-  an assertion.
-- The law is strict, as Rothbard's is. The theorem
-  (`marginal_utility`) says that every end marginal at the smaller
-  supply is preferred to every end marginal at the larger. It is not
-  the weaker claim that the one is ranked no lower. That weaker form,
-  non-increasing marginal utility, is the neoclassical one. It is not
-  his.
-- Nothing assumes that exactly one end is given up. Rothbard's phrase
-  "the marginal unit" takes that for granted. Here, when the supply
-  shrinks by one unit, the law holds for every end given up.
-- One unit to one end is not needed at all. Rothbard assumes it. He
-  flags the assumption: "each unit of means is capable of serving one
-  of the ends". He prefaces it "We assume for simplicity"
-  (pp. 25–26). It reads like a premise of the derivation. It is not a
-  premise of any theorem here. At first the library built it into the
-  definition of a plan (`AllocationPlan`). There it sat in a field of
-  the plan, not in any theorem's statement. It has since been taken
-  out. No theorem asked for it back. Without it, adding one unit may
-  add no new end. The law speaks of every end a one-unit step adds.
-  Where the step adds none, the law says nothing about it. Every plan
-  that met the assumption is still a plan, and the law still holds of
-  it. So dropping the assumption loses nothing. The six horses meet it:
-  each horse added serves one more end, so there the law speaks (see
-  {ref "horses"}[The horses]). It is a simplification its own
-  author flagged. The ordering the law states does not need it.
-- The proof never uses the fact that the end at the smaller supply is
-  the marginal one. The law holds for every end served there. It holds
-  against every end the next unit would add. Something stronger holds
-  still. A theorem (`served_over_unserved`) shows that a served end
-  beats *any* unserved end that could be served, not only the one the
-  next unit reaches. Rothbard's statement claims less than his premise
-  delivers.
-
-*What the law does not need.* Rothbard's text supplies most of it.
-
-- On Rothbard's route the law needs neither transitivity of preference
-  nor completeness. Transitive would mean that A over B and B over C
-  puts A over C. Complete would mean that any two bundles are ranked
-  one way or the other. Rothbard assumes a single ranked value scale
-  (Figure 3, pp. 25–26). The law does not need one. The ordering comes
-  from the plan instead, through swap dominance (`SwapDominant`) and
-  independence of uses (`IndependentUses`, explained below).
-- Interchangeability of units (`plan.Homogeneous`) is not needed for
-  the ordering. It is the condition that any two sets of his units of
-  the same size would serve the same ends. Here the plan is indexed by
-  which units, not by how many. With that, two theorems go
-  through without interchangeability:
-  the urgency principle (`urgency_principle`), and the law along a
-  chain of named units (`marginal_utility_chain`). The chain is three
-  named sets of units, each one unit more than the last. Among the
-  law's theorems, interchangeability is needed exactly once: to state
-  the law by size of supply (`marginal_utility`). The phrase "the plan
-  at `n` units" picks out one thing only if two piles of the same size
-  serve the same ends. So interchangeability bears on the wording, not
-  on the derivation. Where it fails, the law stated by size says
-  nothing, and the chain form still holds. That is why it is a
-  condition and not a praxeological claim.
-- Rothbard makes interchangeability part of what a supply *is*
-  (p. 23). On his definition, a stock where it fails is not one good
-  but several. But what his definition fixes is a fact about the
-  units. It speaks of units "equally capable of rendering the same
-  service". The wording needs a fact about the man's plan for them. So
-  his definition does not deliver the condition. One stock can carry a
-  plan that cares only how many units it has, and a plan that cares
-  which. The library's counter-model is two horses, each able to serve
-  any want, with one plan of each kind
-  (`unitsAlike_not_entail_homogeneous`, a theorem). So no condition on
-  the units can decide it.
-- Indifference between units is needed nowhere. No claim or condition
-  in the library says the man is indifferent between units, and the
-  law is proved without one. Rothbard defines a supply with the words
-  "valued equally" and "regards ... indifferently" (p. 23). He takes
-  them back on the next page: interchangeability "does not mean that
-  the concrete units are actually valued equally" (p. 24). The
-  formalization follows p. 24.
-- Three times Rothbard treats which unit goes as making no difference.
-  Twice he gets the answer from interchangeability (pp. 26–27,
-  p. 320). On p. 458 he refers back to "the basic law of utility". In
-  none of the three does he state a condition on the plan (`plan.Homogeneous`).
-  With six horses: "As a result of the interchangeability of units, it
-  does not matter to him which of the six units he must lose"
-  (pp. 26–27). In the recapitulation of fundamentals: "The definition
-  of a good is that it consists of an interchangeable supply of one or
-  more units. Therefore, every unit will always be valued equally with
-  every other" (p. 320). And a lost unit costs the lowest-ranked use
-  "regardless of which end the unit is supplying at present" (p. 458).
-- That "Therefore" is the step the counter-model refutes
-  (`unitsAlike_not_entail_homogeneous`). Units can be alike in what
-  they can do. That does not make a plan blind to which of them it
-  has. Pages 24 and 320 can look opposed. On p. 24 interchangeability
-  "does not mean that the concrete units are actually valued equally".
-  On p. 320 "every unit will always be valued equally with every other"
-  follows a "Therefore". The objection to that "Therefore" holds even
-  if the two pages are consistent. Grant the usual reconciliation.
-  On it, p. 24 is about units taken on one after another. Page 320 is
-  about units in a stock, each valued at the margin. Both readings are
-  still facts about the units or their valuation. The size-based
-  wording needs a fact about the plan over sets of units. In these
-  three passages Rothbard's prose never marks that distinction. The
-  machine would not leave it
-  unmarked.
-- Independence of uses is a condition on the situation
-  (`IndependentUses agent time`). Take two bundles that are the same
-  except that one has one end where the other has another. It says
-  that preferring the first bundle to the second carries down to
-  preferring its end to the other's. So it can be stated at all only
-  once preference ranges over bundles of ends, not just single ends.
-  It fails where uses are complementary: where one end is worth having
-  only alongside another. There the law says nothing. The law's
-  statement carries the condition. So the statement itself shows where
-  the law is silent.
+  (`earlier.ComparableServiceable`). And he learned no new use for the
+  good between the two moments (`earlier.NoNewUses later`). Neither
+  author addresses the second. The part called {ref "ladder-history"}[The ladder as a history] sets it
+  out.
 
 ## The theorems
 %%%
@@ -624,8 +435,7 @@ tag := "theorems"
 %%%
 
 
-Rothbard's route is one of the two routes to the law (see
-{ref "marginal-utility"}[Marginal utility]). On it the derivation has three steps:
+On Rothbard's route the derivation has three steps:
 
 - Served over unserved (`served_over_unserved`). Every end the man
   would serve with a set of his horses is preferred to every end a
@@ -650,7 +460,7 @@ that, the size form too is urgency again.
 Start with Rothbard's six horses, set out under
 {ref "horses"}[The horses]. There his ten ends are numbered by rank,
 in order of importance (pp. 25–26). With six horses the man serves ends
-1–6. Ends 7–10 remain unsatisfied. A bundle is a set of ends. Take
+1–6. Ends 7–10 remain unsatisfied. Take
 the bundle he serves, `{1,2,3,4,5,6}`. The claim (`SwapDominant`) says
 the following. Swap any served end for any unserved end a horse could have
 served. Then he prefers what he would have had to what the swap leaves
@@ -754,6 +564,127 @@ be refuted.
 
 {docstring Apodictic.no_rival_swap_dominant}
 
+## The other findings
+%%%
+tag := "other-findings"
+%%%
+
+
+The audit turned up more than the one claim. Here is the rest of
+what it found about the law itself. Findings about the
+formalizing, several of which first came up here, are under
+{ref "formalizing-findings"}[Findings about the formalizing]. The law
+is quoted, and the plan (`AllocationPlan`) and swap dominance
+(`SwapDominant`) are set out, under {ref "horses"}[The horses].
+
+The findings fall into two groups.
+
+*What the derivation is, and what it delivers.*
+
+- Rothbard's derivation takes one step. It starts from what he calls
+  the "universal fact that action uses scarce means to satisfy the
+  most urgent of the not yet satisfied wants" (p. 24). He asserts that
+  premise. The library's proof has three steps, and only the first
+  does any work (see {ref "theorems"}[The theorems], above). So it too has one
+  working step, and is faithful to him. So the audit's point is not
+  the proof. It is the premise. He calls the law "derived from the
+  fundamental axiom of human action" (p. 27). That derivation rests on
+  an assertion.
+- The law is strict, as Rothbard's is. The theorem
+  (`marginal_utility`) says that every end marginal at the smaller
+  supply is preferred to every end marginal at the larger. It is not
+  the weaker claim that the one is ranked no lower. That weaker form,
+  non-increasing marginal utility, is the neoclassical one. It is not
+  his.
+- Nothing assumes that exactly one end is given up. Rothbard's phrase
+  "the marginal unit" takes that for granted. Here, when the supply
+  shrinks by one unit, the law holds for every end given up.
+- One unit to one end is not needed at all. Rothbard assumes it. He
+  flags the assumption: "each unit of means is capable of serving one
+  of the ends". He prefaces it "We assume for simplicity"
+  (pp. 25–26). It reads like a premise of the derivation. It is not a
+  premise of any theorem here. At first the library built it into the
+  definition of a plan (`AllocationPlan`). There it sat in a field of
+  the plan, not in any theorem's statement. It has since been taken
+  out. No theorem asked for it back. Without it, adding one unit may
+  add no new end. The law speaks of every end a one-unit step adds.
+  Where the step adds none, the law says nothing about it. Every plan
+  that met the assumption is still a plan, and the law still holds of
+  it. So dropping the assumption loses nothing. The six horses meet it:
+  each horse added serves one more end, so there the law speaks (see
+  {ref "horses"}[The horses]). It is a simplification its own
+  author flagged. The ordering the law states does not need it.
+- The proof never uses the fact that the end at the smaller supply is
+  the marginal one. The law holds for every end served there. It holds
+  against every end the next unit would add. Served over unserved
+  (`served_over_unserved`, under {ref "theorems"}[The theorems]) gives
+  more still. Rothbard's statement claims less than his premise
+  delivers.
+
+*What the law does not need.* Rothbard's text supplies most of it.
+
+- On Rothbard's route the law needs neither transitivity of preference
+  nor completeness (both are explained under
+  {ref "horses"}[The horses]). Rothbard assumes a single ranked value
+  scale (Figure 3, pp. 25–26). The law does not need one. The ordering
+  comes from the plan instead, through swap dominance (`SwapDominant`)
+  and independence of uses (`IndependentUses`).
+- Interchangeability of units (`plan.Homogeneous`) is not needed for
+  the ordering. Here the plan is indexed by which units, not by how
+  many. With that, two theorems go through without interchangeability:
+  the urgency principle (`urgency_principle`), and the law along a
+  chain of named units (`marginal_utility_chain`). Among the law's
+  theorems, interchangeability is needed exactly once: to state the law
+  by size of supply (`marginal_utility`). So interchangeability bears
+  on the wording, not on the derivation. Where it fails, the law stated
+  by size says nothing, and the chain form still holds. That is why it
+  is a condition and not a praxeological claim.
+- Rothbard makes interchangeability part of what a supply *is*
+  (p. 23). On his definition, a stock where it fails is not one good
+  but several. Why his definition does not deliver the condition
+  (`plan.Homogeneous`) is under {ref "finding"}[The finding]
+  (`unitsAlike_not_entail_homogeneous`).
+- Indifference between units is needed nowhere. No claim or condition
+  in the library says the man is indifferent between units, and the
+  law is proved without one. Rothbard defines a supply with the words
+  "valued equally" and "regards ... indifferently" (p. 23). He takes
+  them back on the next page: interchangeability "does not mean that
+  the concrete units are actually valued equally" (p. 24). The
+  formalization follows p. 24.
+- Three times Rothbard treats which unit goes as making no difference.
+  Twice he gets the answer from interchangeability (pp. 26–27,
+  p. 320). On p. 458 he refers back to "the basic law of utility". In
+  none of the three does he state a condition on the plan (`plan.Homogeneous`).
+  With six horses: "As a result of the interchangeability of units, it
+  does not matter to him which of the six units he must lose"
+  (pp. 26–27). In the recapitulation of fundamentals: "The definition
+  of a good is that it consists of an interchangeable supply of one or
+  more units. Therefore, every unit will always be valued equally with
+  every other" (p. 320). And a lost unit costs the lowest-ranked use
+  "regardless of which end the unit is supplying at present" (p. 458).
+- That "Therefore" is the step refuted by the two-horse stable under
+  {ref "finding"}[The finding] (`unitsAlike_not_entail_homogeneous`). Units can be alike in what
+  they can do. That does not make a plan blind to which of them it
+  has. Pages 24 and 320 can look opposed. On p. 24 interchangeability
+  "does not mean that the concrete units are actually valued equally".
+  On p. 320 "every unit will always be valued equally with every other"
+  follows a "Therefore". The objection to that "Therefore" holds even
+  if the two pages are consistent. Grant the usual reconciliation.
+  On it, p. 24 is about units taken on one after another. Page 320 is
+  about units in a stock, each valued at the margin. Both readings are
+  still facts about the units or their valuation. The size-based
+  wording needs a fact about the plan over sets of units. In these
+  three passages Rothbard's prose never marks that distinction. The
+  machine would not leave it
+  unmarked.
+- Independence of uses is a condition on the situation
+  (`IndependentUses agent time`, explained under
+  {ref "theorems"}[The theorems]). It can be stated at all only once
+  preference ranges over bundles of ends, not just single ends. It
+  fails where uses are complementary, and there the law says nothing.
+  The law's statement carries the condition. So the statement itself
+  shows where the law is silent.
+
 ## The horses in Lean
 %%%
 tag := "horses-lean"
@@ -766,7 +697,7 @@ its chain form, is not empty. A theorem is not empty when all its
 claims and conditions can hold at once. If they could not, the theorem would be
 true only because nothing ever meets them. Rothbard's own six horses
 meet them all. The man's plan satisfies swap dominance
-(`SwapDominant`, explained under {ref "finding"}[The finding]). And
+(`SwapDominant`, stated under {ref "horses"}[The horses]). And
 the horses meet every condition of the law's chain form, the form
 along a chain of named horses (`marginal_utility_chain`, under
 {ref "theorems"}[The theorems]).
@@ -812,11 +743,7 @@ proved of this frame (`horses_asymmetric`) for another reason. It
 shows that the two claims can hold together here: swap dominance
 (`SwapDominant`) and asymmetry. The rival-plan theorem
 (`no_rival_swap_dominant`, under {ref "theorems"}[The theorems]) takes
-both. It says this. Take a rival plan for the same stable. At one set
-of horses, it differs from his by a single swap. Then the rival does
-not also satisfy swap dominance. The rival is constrained at that one
-set of horses only. No theorem here applies the rival-plan theorem to
-the horses.
+both. No theorem here applies the rival-plan theorem to the horses.
 
 Most theorems here only check that the horses meet one hypothesis or
 another. Two do more. They are conclusions Rothbard reached himself.
