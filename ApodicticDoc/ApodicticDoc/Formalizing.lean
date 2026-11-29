@@ -34,18 +34,29 @@ Two pieces of the library, from that law, recur below. They are set out under {r
 - Swap dominance (`SwapDominant`), the one claim the law needs on
   Rothbard's route. Take any set of his units, and the ends the plan
   would serve with it. Make any single swap: take out any end the plan
-  would serve, and put in any end it leaves out that he believes the
-  good could serve. The claim says he prefers what the plan would
-  serve to what the swap leaves him.
+  would serve, and put in any end the plan leaves out. The end put in
+  must be one he believes the good could serve. The claim says he
+  prefers what the plan would serve to what the swap leaves him.
 
 The findings:
 
-- The swap takes one end out of a bundle and puts another in. Forming
-  "this bundle, minus this end" hides a premise: that two ends can be
-  told apart in the first place (`DecidableEq praxis.End`). Classical
-  logic would grant that for free, by assuming every question has a
-  yes-or-no answer. The proofs refuse classical logic. So the premise
-  had to be stated, and that is how it came to light (see
+- The swap takes one end out of a bundle and puts another in.
+  Reasoning from it hides a premise: that two ends can be told apart
+  (`DecidableEq praxis.End`). That is, for any two ends, whether they
+  are the same end can be decided. Swap dominance ranks bundles. On
+  Rothbard's route, the law's proofs rest on one theorem
+  (`served_over_unserved`). From a swap, given independence of uses
+  (`IndependentUses`), it gets a preference between the two ends
+  swapped. It uses a lemma (`insert_sdiff_self_of_mem`): taking an end
+  out of a bundle and putting it straight back leaves the bundle as it
+  was. That lemma needs the premise. So does the control on Mises's
+  route (`Mises.ladder_holds`), through its own copy of that lemma
+  (`Mises.insert_sdiff_self_of_mem'`). Classical logic
+  would grant the premise for free, by assuming every question has a
+  yes-or-no answer. The proofs refuse classical logic: no theorem outside the
+  small frames uses Lean's classical axiom (`Classical.choice`; see
+  {ref "reading"}[How to read it]). So the premise had to be stated,
+  and that is how it came to light (see
   {ref "manifest"}[The manifest]).
 - The claim that people act splits into three. There is a definition
   (`Action`). It asserts nothing. There is an existence statement, from
@@ -54,37 +65,45 @@ The findings:
   occurs. It says nothing about what anyone prefers. And there is a
   bridge from an act to a preference (`DemonstratedPreference`). It
   says that, at a trade, the man prefers the holding he chose to what
-  refusing would have left him with. Of the three, only the bridge could do deductive
-  work. The law of marginal utility never needs it. Three parts need
-  it: *Exchange*, *The regression theorem* and *Interest*. Rothbard
-  states it of any action. Each time it enters here, it is stated of
-  one trade (see {ref "claims"}[The claims]). *Time preference* needs
-  a second bridge, for acts across dates (`DemonstratedTimePreference`).
+  refusing would have left him with. Of the three, only the bridge
+  says what anyone prefers. Rothbard states it of any action. Here it
+  is stated only of the one trade a theorem is handed (see
+  {ref "claims"}[The claims]). So it does not say that every act
+  demonstrates preference. The law of marginal utility never needs it:
+  the law's theorems take no trade, and are proved without it. Three
+  parts need it: {ref "exchange"}[Exchange],
+  {ref "regression"}[The regression theorem] and
+  {ref "interest"}[Interest]. Where
+  {ref "time-preference"}[Time preference] reads a preference off what
+  a man does, its theorems take an act (`Action`), not a trade. So the
+  bridge for trades does not reach them. They need a second bridge,
+  for acts across dates (`DemonstratedTimePreference`).
   Two theorems there carry it. One draws the preference from an act
   (`consumption_reveals`). The other (`noConsuming_of_demonstrated`)
   shows that this bridge gives a weaker one
   (`NoConsumingWithoutPreference`). Mises's regress, in the same part,
-  needs only that weaker bridge. That is the next finding.
+  is his argument that action is impossible without time preference.
+  It needs only that weaker bridge. That is the next finding.
 - Mises gives two links between consuming and preferring, in one
   section. The first: without a preference for the sooner, "he would
   never consume". Turned round, an act of consuming refutes his having
   no preference. The second says more: consuming "reveals" the
-  preference itself. Stated, as here, of one act at its own date, the
-  two say the same only with excluded middle. That is the assumption
-  that every statement is true or false: the classical logic of the
-  first finding on this page. Here it is the assumption that, at the
-  date of the act, he either prefers the sooner satisfaction or does
-  not. Given that, refuting "no preference" yields the preference. The
-  proofs refuse excluded middle. So the two links are two
-  claims: the first is `NoConsumingWithoutPreference`, the second
-  `DemonstratedTimePreference`. The second gives the first: an act
-  that shows the preference cannot be the act of a man without it. So
-  the first is the weaker. His regress, the argument that action is
-  impossible without time preference, needs only the first. The first
-  claim keeps one act of his "would never consume", at its own date.
-  That form is ours, not his: his "never" is of a whole course of
-  conduct. That the regress needs only the first is argued under
-  {ref "time-preference"}[Time preference].
+  preference itself. Here each is stated of one act at its own date.
+  The first is `NoConsumingWithoutPreference`, the second
+  `DemonstratedTimePreference`. The second gives the first
+  (`noConsuming_of_demonstrated`): an act that shows the preference
+  cannot be the act of a man without it. The first gives the second
+  only with excluded middle (`demonstrated_of_noConsuming_of_decided`).
+  Excluded middle is the assumption that every statement is true or
+  false: the classical logic of the first finding on this page. Here
+  it is the assumption that, at the date of the act, he either prefers
+  the sooner satisfaction or does not. Given that, refuting "no
+  preference" yields the preference. The proofs refuse excluded
+  middle. So the two links stay two claims, and the first is the
+  weaker. His regress needs only the first. That is argued under
+  {ref "time-preference"}[Time preference]. The first claim applies
+  his "would never consume" to one act, at its own date. That form is
+  ours, not his: his "never" is of a whole course of conduct.
 - The ladder is the law of marginal utility built upward: one horse, then a second, then
   a third. Read as a history, it is about what the man served as his
   stock grew (see {ref "ladder-history"}[The ladder as a history]).
@@ -92,30 +111,45 @@ The findings:
   (`ActsInOrder`). That claim is none of the bridges named above
   (`DemonstratedPreference`, `DemonstratedTimePreference`,
   `NoConsumingWithoutPreference`). Each of those runs from an act to
-  his ranking. This one runs from his
-  ranking to his act. It says nothing about what an act shows he
-  prefers. So tying the ranking to what he does here takes a
-  separate claim in each direction.
-- One finding became a rule of method. Take a claim about *every*
-  structure of a given shape: say, every plan the man might have. A
-  plan is only a rule saying which ends each set of units would serve.
-  So from any one plan you can define a neighbour: the same plan,
-  changed by one swap at one set of units. Such a neighbour can break
-  the claim. So a claim of that form is refutable by construction. The
-  rule: never assert one. Make the claim about the one plan the
-  theorem actually receives. Then the construction of a neighbour is
-  harmless. Better: it turns into a result. The theorem
-  `no_rival_swap_dominant`, shown under {ref "theorems"}[The theorems],
-  says that, if preference is asymmetric, the neighbour cannot also
-  satisfy swap dominance (`SwapDominant`). Two plans satisfying it cannot differ by a single
-  swap at some set of units. The theorem takes one more claim:
-  preference is asymmetric (`AsymmetricPreference`, one of
-  {ref "claims"}[The claims]). If he prefers one bundle to another, he
-  does not prefer the second to the first. Rothbard writes as though
+  what he prefers. This one runs the other way: from what he prefers
+  to what he does. It says nothing about what an act shows he prefers.
+  The library keeps what he prefers apart from what he does, and only
+  a claim ties the two. The three bridges and this claim each run one
+  way only. So tying what he prefers to what he does in both
+  directions takes two separate claims, one each way.
+- One finding became a rule of method. Never assert a claim of
+  *every* structure of a given shape, such as every plan the man might
+  have. Make the claim about the one plan the theorem actually
+  receives. The reason is a construction. A plan is only a rule saying
+  which ends each set of units would serve. So from any one plan you
+  can define a neighbour: the same plan, changed by one swap at one set
+  of units. The end swapped in is one he believes the good could
+  serve, as in swap dominance. Suppose swap dominance (`SwapDominant`)
+  were asserted of every plan. Then it would hold of a plan and of its
+  neighbour. Take the set of units where the two differ. His plan's
+  swap dominance says he prefers his plan's ends there to the
+  neighbour's. The neighbour's says the reverse, since swapping back
+  gives his plan's ends. Asymmetry of preference rules out both
+  (`AsymmetricPreference`, one of {ref "claims"}[The claims]). It
+  says: if he prefers one bundle to another, he does not prefer the
+  second to the first. So, given asymmetry, the claim about every plan
+  can be refuted by construction. Asserted of one plan, swap dominance
+  says nothing about the neighbour. So the construction refutes
+  nothing. It gives a result instead: the theorem
+  `no_rival_swap_dominant`, shown under {ref "theorems"}[The theorems].
+  It takes two claims: asymmetry, and swap dominance of the man's
+  plan. A
+  rival here is any plan whose ends, at some one set of units, are the
+  man's plan's ends with one swap made. At every other set of units it
+  may differ from his plan in any way. The theorem says that no such
+  rival also satisfies swap dominance.
+  Rothbard writes as though
   the man's value scale were simply given: "the" marginal unit, "the"
   least urgent want (*MES* pp. 24–27). He never argues that there is
   only one. Here what stands in for that scale is the plan, held to
-  swap dominance. What is proved is narrower:
-  no rival plan that, at some set of units, is one swap from his also
-  satisfies swap dominance. The theorem says nothing of a rival plan
-  that is never a single swap from his, at any set of units.
+  swap dominance. What is proved is less than uniqueness, that is,
+  less than "only one plan satisfies swap dominance". It rules out
+  only the rivals just described. It is silent on every other rival.
+  Say a rival makes two swaps at once at one set of units, and agrees
+  with the man's plan everywhere else. The theorem does not rule that
+  rival out.
