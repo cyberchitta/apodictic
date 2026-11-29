@@ -549,10 +549,10 @@ The test is thin, and here is where:
 - There is one agent, lender and borrower both.
 
 *What a failure would point at.* Suppose a man lends and is repaid
-less. The theorem for a rate not above zero then says one of two
-things. Either his trade did not demonstrate a preference for being
-repaid over keeping the sum, or one of the theorem's assumptions
-failed. These
+less. The theorem for a rate not above zero says that, under its
+assumptions, such a loan demonstrates no preference for being repaid
+over keeping the sum. So if his loan did demonstrate one, not all of
+those assumptions held. The list is where to look. These
 are the ones a case is likely to land on:
 
 - The money would buy less, or something else, at repayment

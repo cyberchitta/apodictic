@@ -39,11 +39,10 @@ the typewriter can do to what he believes the vase can do". No doctrine
 of how goods take their value from ends is assumed.</p><p>But counting a good this way is a choice. It has two consequences:</p><ul><li><p>A good counts for every end he believes it could serve. It does not
   count only for the one it would be put to. The definition
   (<code>ActionFrame.ServedBy</code>) asks only what he believes a good can serve.</p></li><li><p>A holding counts as the set of those ends. So two goods that serve
-  the same end count for it once.</p></li></ul><p>Rothbard's case is single goods with separate uses. For those, counting
-by goods and counting by ends agree. The substitutes condition below
+  the same end count for it once.</p></li></ul><p>The substitutes condition below
 (<code>Trade.KeptServesOtherEnds</code>) says that nothing he keeps is believed to
-serve an end either traded good serves. Each consequence above is a way
-the two counts can part:</p><ul><li><p>A good counts for an end it could serve but would not be put to.
+serve an end either traded good serves. Each consequence above has a
+case where it matters:</p><ul><li><p>A good counts for an end it could serve but would not be put to.
   Then the trade ranks what the goods could do, not what they would
   be put to. No condition answers to this case.</p></li><li><p>A kept good is believed to serve an end a traded good serves too.
   Then the substitutes condition fails, since it says no kept good is
@@ -174,7 +173,7 @@ own scale, by his own beliefs, at the time of his trade.</p></div></div><code cl
     exchange.swap_gets : exchange.second.gives = exchange.first.gets
 
   logical background: [propext, Quot.sound]
-</span></code></span></span><span class="keyword token" data-binding="kw-occ-«command#manifest_»-5827" data-verso-hover="136">#manifest</span><span class="inter-text"> </span><span class="unknown token" data-binding="">MutualBenefit.reverse_valuations</span></span><span class="inter-text">
+</span></code></span></span><span class="keyword token" data-binding="kw-occ-«command#manifest_»-5713" data-verso-hover="136">#manifest</span><span class="inter-text"> </span><span class="unknown token" data-binding="">MutualBenefit.reverse_valuations</span></span><span class="inter-text">
 </span><span class="unknown token" data-binding=""></span></code><pre class="hl lean lean-output information"><span class="verso-message"><span class="text"></span><span class="text"></span><span class="text">manifest of Apodictic.MutualBenefit.reverse_valuations
 
   praxeological claims:
@@ -234,9 +233,11 @@ two conditions for that. They fail in two opposite ways:</p><ul><li><p>A prefere
   (<code>Trade.KeptServesOtherEnds</code>). It fails for substitutes. Take a man
   with two umbrellas who trades one away. He gives up nothing the other
   cannot do. So the trade shows no ranking of the umbrella at all.</p></li></ul><p>Rothbard's case is "unique goods with a supply of one unit" (p. 86).
-That phrase assumes the substitutes condition
-(<code>Trade.KeptServesOtherEnds</code>). It does not touch complements. A unique
-left shoe is still half a pair.</p><p>The first docstring below compares separability with independence of
+That phrase rules out a second unit of the same good. It does not rule
+out a different good that serves the same end, so it falls short of
+the substitutes condition (<code>Trade.KeptServesOtherEnds</code>). Nor does it
+rule out complements. A unique left shoe is still worth little without
+the right one.</p><p>The first docstring below compares separability with independence of
 uses (<code>IndependentUses</code>). That is a condition the law of marginal
 utility carries, explained under <a href="/Marginal-utility/The-conditions/#conditions">The conditions</a>.</p><div class="namedocs" id="Apodictic___Trade___SeparableFromRest"><span class="permalink-widget block"><a href="/Exchange/#Apodictic___Trade___SeparableFromRest" title="Permalink">🔗</a></span><span class="label">def</span><pre class="signature hl lean block"><div class="wide-only"><a href="/Exchange/#Apodictic___Trade___SeparableFromRest" title="Documentation for Apodictic.Trade.SeparableFromRest"><span class="const token" data-binding="const-Apodictic.Trade.SeparableFromRest" data-verso-hover="60">Apodictic.Trade.SeparableFromRest</span></a><span class="inter-text"> </span><span class="unknown token" data-binding="">{</span><span class="var token" data-binding="var-_uniq.299" data-verso-hover="1">praxis</span><span class="inter-text"> </span><span class="unknown token" data-binding="">:</span><span class="inter-text"> </span><a href="/The-vocabulary/#Apodictic___ActionFrame___mk" title="Documentation for Apodictic.ActionFrame"><span class="const token" data-binding="const-Apodictic.ActionFrame" data-verso-hover="2">ActionFrame</span></a><span class="unknown token" data-binding="">}</span><span class="inter-text">
   </span><span class="unknown token" data-binding="">(</span><span class="var token" data-binding="var-_uniq.301" data-verso-hover="57">trade</span><span class="inter-text"> </span><span class="unknown token" data-binding="">:</span><span class="inter-text"> </span><a href="/Exchange/#Apodictic___Trade___mk" title="Documentation for Apodictic.Trade"><span class="const token" data-binding="const-Apodictic.Trade" data-verso-hover="58">Trade</span></a><span class="inter-text"> </span><span class="var token" data-binding="var-_uniq.299" data-verso-hover="1">praxis</span><span class="unknown token" data-binding="">)</span><span class="inter-text"> </span><span class="unknown token" data-binding="">:</span><span class="inter-text"> </span><span class="sort token" data-binding="sort-14430969920833713138" data-verso-hover="11">Prop</span></div><div class="narrow-only"><a href="/Exchange/#Apodictic___Trade___SeparableFromRest" title="Documentation for Apodictic.Trade.SeparableFromRest"><span class="const token" data-binding="const-Apodictic.Trade.SeparableFromRest" data-verso-hover="60">Apodictic.Trade.SeparableFromRest</span></a><span class="inter-text">
@@ -271,7 +272,9 @@ for substitutes. Take an agent with two umbrellas who trades one away.
 The umbrella he keeps serves every end the traded one serves. Two goods
 that serve one end count for it once. So he gives up no end, and he
 demonstrates no ranking of the umbrella at all.
-It is the scope of "unique goods" (<em>MES</em> p. 86) made explicit.</p></div></div><p><strong>What does no work.</strong> Knowledge of the other party is a condition for a
+It asks more than Rothbard's "unique goods with a supply of one unit"
+(<em>MES</em> p. 86). That phrase rules out a second unit of the same good,
+not a different good that serves the same end.</p></div></div><p><strong>What does no work.</strong> Knowledge of the other party is a condition for a
 trade to happen. Every theorem here starts from a trade that did happen.
 So knowledge does no work. It is not among the theorems'
 hypotheses, the claims and conditions a theorem takes. The
@@ -364,7 +367,7 @@ holdings.</p></div></div><code class="hl lean block" data-lean-context="examples
     later : praxis.Time
 
   logical background: [propext, Quot.sound]
-</span></code></span></span><span class="keyword token" data-binding="kw-occ-«command#manifest_»-12495" data-verso-hover="136">#manifest</span><span class="inter-text"> </span><span class="unknown token" data-binding="">MutualBenefit.better_off_judged_later</span></span><span class="inter-text">
+</span></code></span></span><span class="keyword token" data-binding="kw-occ-«command#manifest_»-12526" data-verso-hover="136">#manifest</span><span class="inter-text"> </span><span class="unknown token" data-binding="">MutualBenefit.better_off_judged_later</span></span><span class="inter-text">
 </span><span class="unknown token" data-binding=""></span></code><pre class="hl lean lean-output information"><span class="verso-message"><span class="text"></span><span class="text"></span><span class="text">manifest of Apodictic.MutualBenefit.better_off_judged_later
 
   praxeological claims:

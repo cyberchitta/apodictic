@@ -8,13 +8,13 @@ open Apodictic
 set_option pp.rawOnError true
 set_option verso.code.warnLineLength 0
 
-#doc (Manual) "Claims no theorem uses" =>
+#doc (Manual) "That people act" =>
 %%%
 tag := "unused-claims"
 %%%
 
 
-Terms such as library, claim and frame are explained under
+Terms such as library, claim, condition and frame are explained under
 {ref "reading"}[How to read it].
 
 One statement at the centre of the doctrine is carried by no theorem
@@ -84,5 +84,12 @@ and asserts it nowhere. No claim in `Praxeology.lean` states it, so it
 is not one of the claims under {ref "claims"}[The claims] either. One
 theorem takes it as a named hypothesis and refutes the second horn
 with it (`Mises.recurs_refutes_second_horn`).
+
+The statement that two distinct actions occur is neither a claim nor
+a condition. It is taken as a named hypothesis, as claims and
+conditions are. But it is not offered as a fact about one case, as a
+condition is: it is what Mises's step needs. It is a candidate for the
+claims, named so that it can be audited. Whether the tradition
+licenses it is left open here.
 
 {docstring Apodictic.Action}

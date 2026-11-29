@@ -416,9 +416,9 @@ on preference: preference for one alternative over others." p. 85, of
 exchange: "both people make it because they expect that it will
 benefit them; otherwise they would not have agreed to the exchange."
 p. 260: "We deduce the existence of a specific value scale on the
-basis of the real act". The doctrine is named "demonstrated
-preference" at p. 882, n. 8, citing Rothbard, *Toward a Reconstruction
-of Utility and Welfare Economics* (1956), pp. 224 ff.
+basis of the real act". *MES* p. 882, n. 8 reports that Rothbard
+named the doctrine "demonstrated preference" elsewhere: in "Toward a
+Reconstruction of Utility and Welfare Economics" (1956), pp. 224 ff.
 
 Status: explicit-in-tradition as doctrine; our-reconstruction as a
 claim. For Rothbard the scale is DEDUCED from the act (p. 260). So the
@@ -464,8 +464,8 @@ categorial requisite of human action."
 Status: explicit-in-tradition as doctrine; our-reconstruction as a
 claim. Rothbard fixes "the same satisfaction" by the satisfaction it
 gives. Ice in summer and ice in winter "are not the same, but
-different goods" (*MES* pp. 15–16, n. 15). Read that way, the sentence
-cannot fail: whatever is preferred later was a different good. Mises
+different goods" (*MES* pp. 15–16, n. 15). Read that way, the sentence's
+negative half, that the later is not preferred to the sooner, cannot fail: whatever is preferred later was a different good. Mises
 sets ice aside on another ground, as "the case of perishable goods".
 Winter ice is "a good that loses its specific usefulness even if not
 consumed". Summer ice is "another good which requires a different
@@ -473,7 +473,7 @@ process of production" (*Human Action*, ch. XVIII, §2). Neither is a
 fact about the ranking. Here
 `SameSatisfaction` is supplied apart from `Prefers`. So the claim
 constrains the ranking. An agent who prefers the same satisfaction
-later refutes it. The reading on which it cannot fail is built as the
+later refutes it. Rothbard's reading is built as the
 rejected encoding (`Apodictic.TimePreference.valuation_reading_is_free`).
 Carried by `Apodictic.TimePreference.less_durable_preferred` and by
 the interest theorems in `Apodictic.PureInterest`.

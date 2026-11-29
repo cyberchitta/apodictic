@@ -460,9 +460,11 @@ thin, and it is worth saying where:
 
 *What a failure would point at.* Suppose a good is a medium. And no
 earlier acquisition of it for an end other than passing it on is to
-be found. The positive form concludes such an acquisition. So one of
-its other hypotheses failed. The second claim (`TwoPartialDemands`)
-is taken up after the list. The others give one of these:
+be found. The positive form concludes such an acquisition from the good's being
+a medium. So not all
+of its other hypotheses held. The list is where to look. The second
+claim (`TwoPartialDemands`) is taken up after the list. A failure of
+one of the others would show up as one of these:
 
 - The record began inside a monetary economy, with the good already a
   medium on its first day (`History.BeginsBeforeMedium`).

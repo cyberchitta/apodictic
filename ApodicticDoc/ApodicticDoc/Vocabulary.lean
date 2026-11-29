@@ -51,8 +51,9 @@ agent would do with more or fewer of them.
 The plan below, and an allocation further down, are each set against
 an action (`Action`). An action is one agent, at one time, using means
 he believes will bring about one chosen end. By acting he gives up at
-least one other end. Its definition is shown under *Claims no theorem
-uses*. It is a definition, not a claim: it asserts nothing.
+least one other end. Its definition is shown under
+{ref "unused-claims"}[That people act]. It is a definition, not a
+claim: it asserts nothing.
 
 {docstring Apodictic.Stock}
 

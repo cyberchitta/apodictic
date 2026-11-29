@@ -108,7 +108,9 @@ for substitutes. Take an agent with two umbrellas who trades one away.
 The umbrella he keeps serves every end the traded one serves. Two goods
 that serve one end count for it once. So he gives up no end, and he
 demonstrates no ranking of the umbrella at all.
-It is the scope of "unique goods" (*MES* p. 86) made explicit. -/
+It asks more than Rothbard's "unique goods with a supply of one unit"
+(*MES* p. 86). That phrase rules out a second unit of the same good,
+not a different good that serves the same end. -/
 def Trade.KeptServesOtherEnds {praxis : ActionFrame} (trade : Trade praxis) :
     Prop :=
   Disjoint (praxis.ServedBy trade.agent trade.time {trade.gives})

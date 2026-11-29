@@ -87,7 +87,7 @@ the formalizing itself turned up, across the parts.
 Two parts of reference come after. {ref "vocabulary"}[The vocabulary]
 gives the definitions that the theorems and the claims are written
 in.
-{ref "unused-claims"}[Claims no theorem uses] sets out the one
+{ref "unused-claims"}[That people act] sets out the one
 statement at the centre of the doctrine that no theorem here carries:
 that there is any action at all. The doctrine that people act splits
 into three there. Theorems in three parts do carry another of the

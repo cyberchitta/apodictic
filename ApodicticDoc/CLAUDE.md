@@ -11,7 +11,7 @@ the placeholders of the skill's briefs.
   `ApodicticDoc/ApodicticDoc/`. There is one chapter per theorem
   target, with *How to read it*, *The claims*, *The manifest* and
   *Findings about the formalizing* before them and *The vocabulary* and
-  *Claims no theorem uses* after.
+  *That people act* after.
 - A part is a page. Every chapter but one is a single part: its whole
   file. *Marginal utility* (`MarginalUtility.lean`) has an opening page
   and five parts under it; there a part runs from its `# ` heading to

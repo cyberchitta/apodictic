@@ -81,11 +81,10 @@ But counting a good this way is a choice. It has two consequences:
 - A holding counts as the set of those ends. So two goods that serve
   the same end count for it once.
 
-Rothbard's case is single goods with separate uses. For those, counting
-by goods and counting by ends agree. The substitutes condition below
+The substitutes condition below
 (`Trade.KeptServesOtherEnds`) says that nothing he keeps is believed to
-serve an end either traded good serves. Each consequence above is a way
-the two counts can part:
+serve an end either traded good serves. Each consequence above has a
+case where it matters:
 
 - A good counts for an end it could serve but would not be put to.
   Then the trade ranks what the goods could do, not what they would
@@ -192,9 +191,11 @@ two conditions for that. They fail in two opposite ways:
   cannot do. So the trade shows no ranking of the umbrella at all.
 
 Rothbard's case is "unique goods with a supply of one unit" (p. 86).
-That phrase assumes the substitutes condition
-(`Trade.KeptServesOtherEnds`). It does not touch complements. A unique
-left shoe is still half a pair.
+That phrase rules out a second unit of the same good. It does not rule
+out a different good that serves the same end, so it falls short of
+the substitutes condition (`Trade.KeptServesOtherEnds`). Nor does it
+rule out complements. A unique left shoe is still worth little without
+the right one.
 
 The first docstring below compares separability with independence of
 uses (`IndependentUses`). That is a condition the law of marginal

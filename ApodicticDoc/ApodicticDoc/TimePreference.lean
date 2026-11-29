@@ -494,7 +494,8 @@ label on a pair of dates. It is never a step in an argument. Lean was
 expected to force an order on time here. It did not.
 
 *What a failure would point at.* Say a man does not prefer the
-sooner of two dated ends to the later. Then one of these failed:
+sooner of two dated ends to the later. Then not all of these held.
+The list is where to look:
 
 - The two dated ends were the same satisfaction for him
   (`SameSatisfaction`). It fails where the good perishes. It fails
@@ -505,10 +506,13 @@ sooner of two dated ends to the later. Then one of these failed:
 - The sooner one was not already past (`notPast`).
 - The claim itself (`TimePreference`).
 
-Say he does not prefer the less durable good. Then one of the same
-failed. Or the sooner service clashed with the rest of the stream
-(`LiftsOverRest`). Say the regress's conclusion fails: on the first
-day he had no preference for the sooner. Then one of these failed:
+Say he does not prefer the less durable good. Then not all of these
+held: the items above and one more. The one more is that preferring
+the sooner service carried up to preferring the stream it belongs to
+(`LiftsOverRest`).
+
+Say the regress's conclusion fails: on the first day he had no preference for the sooner. Then not
+all of these held. The list is where to look:
 
 - He consumed on the day in question (`ConsumesAt`).
 - The offer was the same from day to day (`SameAlternative`).

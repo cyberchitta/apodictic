@@ -15,4 +15,4 @@ pages/Regression-theorem.html
 pages/Interest.html
 pages/Price-controls.html
 pages/The-vocabulary.html
-pages/Claims-no-theorem-uses.html
+pages/That-people-act.html
