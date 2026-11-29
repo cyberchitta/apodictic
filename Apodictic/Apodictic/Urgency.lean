@@ -149,7 +149,6 @@ theorem no_rival_swap_dominant {praxis : ActionFrame} [DecidableEq praxis.End]
     (subStock : Finset praxis.Means) (onHand : subStock ⊆ stock.units)
     (served unserved : praxis.End)
     (hserved : served ∈ plan.wouldServe subStock)
-    (hservedPossible : served ∈ stock.serves)
     (hunservedPossible : unserved ∈ stock.serves)
     (hunserved : unserved ∉ plan.wouldServe subStock)
     (hswap : (↑(rival.wouldServe subStock) : Set praxis.End)
@@ -173,7 +172,8 @@ theorem no_rival_swap_dominant {praxis : ActionFrame} [DecidableEq praxis.End]
     · exact hne h
     · exact h.2 rfl
   have hrivalBeats := rivalDominance.swap subStock onHand unserved
-    hunservedInRival served hservedPossible hservedNotInRival
+    hunservedInRival served (plan.servesOnlyWhatItCan subStock served hserved)
+    hservedNotInRival
   have hback : insert served
       ((↑(rival.wouldServe subStock) : Set praxis.End) \ {unserved})
       = (↑(plan.wouldServe subStock) : Set praxis.End) := by
