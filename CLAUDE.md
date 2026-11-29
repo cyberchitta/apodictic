@@ -170,7 +170,13 @@ Two lake packages in this repo:
   (wired per SG `wire-consumer`; ch-ai-tanya is the analog) that
   renders `site/verso/` into one page per Verso part. `bun run serve`
   to view; `.github/workflows/pages.yml` deploys to GitHub Pages
-  without a Lean toolchain.
+  without a Lean toolchain. Versions (human decision 2026-11-29): a
+  new chapter is a minor bump, a rewrite of the document's prose a
+  patch bump, each its own `chore:` commit before the push
+  (`site/package.json`, and an entry in `site/_data/site.json`'s
+  `updates`). That list keeps every minor version and only the latest
+  patch, which stays last: Supramental Gold shows the last entry's
+  version and date.
 
 Invariant: if Verso lags a Lean toolchain bump, the document waits;
 never downgrade the library's toolchain to accommodate the document.
