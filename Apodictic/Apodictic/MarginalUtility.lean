@@ -60,9 +60,11 @@ for a mechanical reason. Subtracting one `Finset` from another requires
 being able to decide when two ends are the same end. An arbitrary
 frame does not give us that. Lean's classical axiom
 (`Classical.choice`) would supply the test. No theorem outside
-`Consistency.lean`, the file of small frames, uses that axiom. Using it here would add it to the
-logical background of every theorem stated with this definition, for
-no praxeological reason at all.
+`Consistency.lean`, the file of small frames, uses that axiom. That
+matters because a classical case split can stand in for a premise
+about action without naming it. Using the axiom here would add it to
+the logical background of every theorem stated with this definition,
+for no praxeological reason at all.
 
 It is a definition, not a claim. Rothbard introduces it as a
 definition ("is called", "is known as"). What licenses calling this
@@ -101,9 +103,10 @@ used: that the end is served at `medium`. That it is not served at `small` is no
 proof records this by naming that half `_notNeeded`. That name is
 inside the proof, not in the statement.
 
-The linter (`#lint only unusedArguments`) catches neither. The
-underscore silences it on `_firstStep`. And it judges each hypothesis
-whole, so it cannot see that half of one goes unused. -/
+The linter (`#lint only unusedArguments`) reports neither. It skips
+`_firstStep`, because the underscore marks that hypothesis as unused
+on purpose. And it judges each hypothesis whole, so it cannot see that
+half of one goes unused. -/
 theorem marginal_utility_chain
     {praxis : ActionFrame} [DecidableEq praxis.End]
     {agent : praxis.Agent} {time : praxis.Time}

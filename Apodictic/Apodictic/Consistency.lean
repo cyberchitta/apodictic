@@ -280,8 +280,9 @@ sets of five are two different inputs, and they could give different
 ends. That any two sets of the same size give the same ends is a
 separate named condition (`Homogeneous`), and it can fail
 (`unitsAlike_not_entail_homogeneous`). A plan that took only a number
-would build Rothbard's point in, so that it could not fail. Rothbard's
-point has to be statable before it can be true. -/
+would build Rothbard's point in, so that it could not fail. Then
+proving it of his horses would show nothing. Proving it shows
+something only if it could have been false. -/
 theorem which_horse_does_not_matter :
     (horsePlan 6).wouldServe ((Finset.range 6).erase manOWar)
       = (horsePlan 6).wouldServe ((Finset.range 6).erase seabiscuit) := by

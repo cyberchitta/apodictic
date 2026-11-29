@@ -99,7 +99,7 @@ fulfilled by the stock is known as … marginal utility" (p. 27). Utility, he ad
 is "expressible only in terms of higher or lower order in the
 preferences of men" (p. 28).
 
-He works one case through: a man who owns six horses. This document
+He works one case through: a man who owns six horses. This page
 follows that case throughout. The library comes back to the same six
 horses once the theorems are stated. The point is that you can hold
 his paragraph beside the formal statement. Then you can judge for
@@ -151,7 +151,8 @@ now, because the argument's shape turns on the second.
   have, which wants he would serve with them.
 - The *preference* (`Prefers`): his ranking of one bundle of wants
   above another. Here a want and an end are the same thing (`End`). A
-  bundle is a set of them. Nothing more is assumed of the ranking. It is not assumed transitive: A over B and B over C
+  bundle is a set of them. The vocabulary assumes nothing more of the
+  ranking. It is not assumed transitive: A over B and B over C
   need not put A over C. It is not assumed complete: two bundles need
   not be ranked either way. No numbers are attached.
 
@@ -162,12 +163,17 @@ that, by his lights, a horse could serve but the plan would leave
 unserved. Then he prefers what
 the plan would serve to what the swap leaves him.
 
-Ranking bundles, not single wants, is what lets the step from bundles
-to single wants be a named condition (`IndependentUses`, under
-{ref "theorems"}[The theorems]).
+The ranking is of bundles, not single wants. The law ranks single
+wants. Getting from bundles to single wants takes one more premise.
+Ranking bundles is what lets the library state it as a named
+condition (`IndependentUses`, under {ref "theorems"}[The theorems]),
+instead of building it into the ranking.
 
-A property of the ranking is added only when some theorem forces it.
-On this route the law forces neither transitivity nor completeness
+A property of the ranking is added only where some theorem needs it,
+as a named premise of that theorem. Asymmetry is one, and it is a
+claim: the rival-plan theorem takes it, and the law does not
+(`AsymmetricPreference`, under
+{ref "theorems"}[The theorems]). On this route the law needs neither transitivity nor completeness
 (see {ref "other-findings"}[The other findings]).
 
 The full definitions are under {ref "vocabulary"}[The vocabulary]. The
@@ -228,7 +234,7 @@ axiom of action" (p. 33). So one would expect it to need only claims
 about what people do. On both routes the authors wrote, it needs
 exactly one praxeological claim. That claim is not about action. It is
 about a plan: what the man would do with every part of his stock,
-settled in advance. It is not about anything he does. Each route has
+settled in advance. It is not about any act he performs. Each route has
 its own such claim:
 
 - On Rothbard's route the claim is `SwapDominant`.
@@ -251,10 +257,11 @@ p. 24):
 - The wants he serves are "the most urgent of the not yet satisfied
   wants".
 
-Only the second does any work here. The claim (`SwapDominant`) keeps
-it and drops the first. It states it in the subjunctive: over the wants
-he *would* serve. So does Rothbard's own argument. It holds six horses
-up against five. It asks which want "the larger stock would have
+Only the second does any work here: on this route the library's
+derivation of the law uses no act (`Action`). The claim (`SwapDominant`) keeps the
+second premise and drops the first. The claim is in the subjunctive:
+it speaks of the wants he *would* serve. So is Rothbard's own
+argument. That argument holds six horses up against five. It asks which want "the larger stock would have
 satisfied" (p. 25). No single real act can answer that.
 
 *The subjunctive alone is not the trouble.* The plan has a trouble,
@@ -294,11 +301,18 @@ Rothbard restricts value scales in two phrases (p. 33):
 His man needs no scale in advance. The scale shows up choice by
 concrete choice, as each choice is made. The plan is different. It is
 a single standing object. It answers for every set of horses at once,
-before any of the choosing. That is precisely the scale in advance
+before any of the choosing. The plan alone ranks nothing. It lists,
+for each set of horses, the wants he would serve. The claim
+(`SwapDominant`) is what ranks them. For each set, what the plan would
+serve is preferred to what any one swap would leave. A swap trades one
+want the plan serves for one it passes over that a horse could serve,
+by his lights. So plan and claim together rank, for every set of
+horses at once, before any choice is made. This document reads that
+as a value scale in the sense of p. 33. That is precisely the scale in advance
 that Rothbard says is not needed. More than that, he says scales "do
 not exist in a void apart from the concrete choices of action". The
-plan is a scale of the kind he denies. It stands apart from the
-choices. So the complaint is not that we
+plan and claim together are a scale of the kind he denies. They stand
+apart from the choices. So the complaint is not that we
 asked what he would do with five horses. It is that we gave him a
 settled answer for every set at once. No act of his settles it.
 
@@ -313,11 +327,15 @@ Read the clause slowly, because everything turns on it. Before a man
 makes his choices, Rothbard will say only one thing about them with
 certainty: they
 will obey the law of marginal utility. The plan, too, says in advance
-what the man would choose. So saying this is what lets him hand the
-man a standing plan, one that answers for every smaller set of horses
-as well as for the stock in hand. But the law gets proved from that
-very plan.
-The warrant for the premise is the conclusion.
+what the man would choose. His page refuses scales apart from the
+concrete choices. Of his choices in advance, it says with certainty
+only that they will follow the law. So on that page the
+exemption is the only room left for a standing plan, one that answers
+for every smaller set of horses as well as for the stock in hand. That
+step is this document's. Rothbard does not say the exemption licenses
+a plan. But if it is the plan's warrant, the warrant is circular. The
+law gets proved from that very plan.
+Then the warrant for the premise is the conclusion.
 
 *What the machine enforces.* The circle is in the warrant, not in the
 proof. Nothing in the Lean is circular. The derivation goes one way,
@@ -330,7 +348,8 @@ looks. It enforces three things about the assumption:
 
 - It is stated.
 - It is stated in full.
-- It is spent in the open, where a reader can see what it cost.
+- It is used in the open, in the signature of every theorem that
+  rests on it.
 
 It cannot ask whether Rothbard was entitled to assume it. No machine
 check can. That question took a reader. The reader held the stated claim in one
@@ -347,7 +366,8 @@ That thing belongs to a question usually discussed apart from this
 one: the question of units. The law is expected to founder on them:
 
 - To state the law by the size of a supply, you seem to need units the
-  agent values equally.
+  agent values equally. To value two units equally is to be
+  indifferent between them.
 - Rothbard denies that anyone ever demonstrates indifference by
   acting.
 
@@ -360,9 +380,10 @@ the law survives without it. The library states the law in two forms
   (`marginal_utility_chain`).
 
 The chain form needs no interchangeability of units, because it names
-which units are involved. What the size-based wording needs is weaker
-than indifference. The plan must not care *which* units the man has,
-only how many (`plan.Homogeneous`). With the six horses, any five would be put to
+which units are involved. What the size-based wording needs is not
+indifference. It is a fact about the plan: the plan must not care
+*which* units the man has, only how many (`plan.Homogeneous`). It says
+nothing about how he values one unit against another. With the six horses, any five would be put to
 the same uses. But that is one more thing the standing plan must
 already have settled. Rothbard does not deduce from the axiom of
 action that the plan cares only how many. He grounds it in his
@@ -405,8 +426,8 @@ an audit like this is for.
 None of this makes the law wrong. The machine checked the reasoning.
 The conclusion follows. The proof uses only what the statement lists.
 One question is left, and it is a narrow one. May praxeology help
-itself to that standing plan? Rothbard's own warrant for it is
-circular, as shown above. Whether praxeology has another warrant,
+itself to that standing plan? The only warrant his page leaves room
+for is circular, as shown above. Whether praxeology has another warrant,
 this page does not settle.
 
 *The other routes.* Rothbard's is not the only derivation.
@@ -417,13 +438,13 @@ this page does not settle.
   under {ref "mises-route"}[Mises's route].
 - A third way reads the ladder as a history. The ladder is the law
   built upward: one horse, then a second, then a third. As a history it
-  is about what the man served as his stock grew. It spends a claim
+  is about what the man served as his stock grew. It uses a claim
   about what he actually does (`ActsInOrder`), and no plan at all. It
   proves the ladder only on the scale he ranked by before the stock
-  grew. It pays for doing without a plan in a different coin. The
-  first two routes rest on a plan their authors refuse. This one needs
-  two conditions. Any two wants the good can serve were ranked at the
-  earlier moment, one way or the other
+  grew. The first two routes rest on a plan their authors refuse. This
+  one needs no plan, and needs two conditions instead. Any two wants
+  the good was believed able to serve were ranked at
+  the earlier moment, one way or the other
   (`earlier.ComparableServiceable`). And he learned no new use for the
   good between the two moments (`earlier.NoNewUses later`). Neither
   author addresses the second. The part called {ref "ladder-history"}[The ladder as a history] sets it
@@ -463,16 +484,17 @@ in order of importance (pp. 25–26). With six horses the man serves ends
 1–6. Ends 7–10 remain unsatisfied. Take
 the bundle he serves, `{1,2,3,4,5,6}`. The claim (`SwapDominant`) says
 the following. Swap any served end for any unserved end a horse could have
-served. Then he prefers what he would have had to what the swap leaves
-him. So `{1,2,3,4,5,6}` beats `{1,2,3,4,5,7}`. It also beats
+served, by his lights. Then he prefers what he would have had to what
+the swap leaves him. So `{1,2,3,4,5,6}` beats `{1,2,3,4,5,7}`. It also beats
 `{1,2,3,4,5,8}`. And it beats `{2,3,4,5,6,7}` if end 1 is the one
 swapped out. Any single swap loses.
 
 That claim is about bundles. The law is about single ends. Rothbard's
 case ranks pleasure riding below leading a wagon, "the more important
-duty (to him)" (p. 27). Pleasure riding is end 6. Rothbard gives
-leading a wagon no number. The point is that the law ranks one end
-against another, not one bundle against another. To pass from bundles
+duty (to him)" (p. 27). Pleasure riding is end 6. Leading a wagon has
+no number in his text, and needs none: it is enough that it ranks
+above end 6. The law ranks one end against another like that, not one
+bundle against another. To pass from bundles
 to ends takes one more condition. Take two bundles that differ in
 exactly one place. A preference between them is then a preference
 between the two ends where they differ. That condition is independence
@@ -481,8 +503,8 @@ Rothbard's. He ranks ends against each other directly. He reads their
 ranking off his value scale (Figure 3, pp. 25–26). He takes that
 ranking as given. The passages quoted under
 {ref "horses"}[The horses] never compare bundles at all. We need the
-condition because we make a claim about bundles where he makes one
-fused claim. The condition fails where uses are complementary: where
+condition because our claim ranks bundles, and his ranking ranks ends
+directly. The condition fails where uses are complementary: where
 one end is worth having only alongside another. Each step of the
 derivation below carries the condition as a hypothesis. So where it fails, the law is
 silent. It says nothing there, rather than something false.
@@ -519,15 +541,21 @@ Rothbard's own definition of the marginal utility of a supply.
 {docstring Apodictic.marginalEnds}
 
 Along a chain of named horses, take three sets of them: `small`
-inside `medium` inside `large`, each one horse more than the last. So
-there are two one-horse steps: `small` to `medium`, then `medium` to
+inside `medium` inside `large`, each one horse more than the last.
+With his six horses, `small` has four, `medium` five and `large` six.
+So there are two one-horse steps: `small` to `medium`, then `medium` to
 `large`. Apply urgency at the second of them. What the sixth horse
 adds is less urgent than what the fifth added. That is because what
 the fifth added is still being served when he has five, and what the
 sixth adds is not. That the first of the two is a one-horse step
 (`stock.OneMore small medium`) is not used. Interchangeability
 of units (`plan.Homogeneous`) is not needed either, because the chain names
-which horses.
+which horses. Besides swap dominance, independence of uses and the
+two one-horse steps, the chain form takes one more premise: that wants can be told apart
+(`DecidableEq praxis.End`, under
+{ref "horses-lean"}[The horses in Lean]). It is not about action.
+Urgency, which the chain form applies, needs it to form a bundle with
+one want taken out, without Lean's classical axiom.
 
 {docstring Apodictic.marginal_utility_chain}
 
@@ -621,7 +649,7 @@ The findings fall into two groups.
   more still. Rothbard's statement claims less than his premise
   delivers.
 
-*What the law does not need.* Rothbard's text supplies most of it.
+*What the law does not need.*
 
 - On Rothbard's route the law needs neither transitivity of preference
   nor completeness (both are explained under
@@ -741,7 +769,8 @@ first. It is the strict reading of preference, and preference is
 meant as strict throughout. The chain form does not take it. It is
 proved of this frame (`horses_asymmetric`) for another reason. It
 shows that the two claims can hold together here: swap dominance
-(`SwapDominant`) and asymmetry. The rival-plan theorem
+(`SwapDominant`) and asymmetry. They do not contradict each other on
+these horses. The rival-plan theorem
 (`no_rival_swap_dominant`, under {ref "theorems"}[The theorems]) takes
 both. No theorem here applies the rival-plan theorem to the horses.
 
@@ -773,8 +802,9 @@ only the chain form not empty.
 
 One step above was taken on trust: that the man's plan satisfies swap
 dominance. Here is its proof. `horses_swapDominant` proves
-`SwapDominant (horsePlan k)`, where `horsePlan k` is the man's plan
-for a stable of `k` horses. That is exactly the hypothesis
+`SwapDominant (horsePlan k)`. Here `k` is any number of horses, six
+in his case, and `horsePlan k` is the man's plan for a stable of `k`
+horses. That is exactly the hypothesis
 `marginal_utility_chain` takes (`dominance`), and
 `horses_law_applies` hands it over as it stands. So nothing was
 copied across by hand. A hand copy would be a second statement of swap
@@ -789,8 +819,9 @@ The model departs from Rothbard in two places. Both are said out loud
 rather than papered over.
 
 - *No ceiling on the scale.* His ten ends are "for simplicity", to fit
-  a diagram. A ceiling would drag an extra condition through every
-  theorem, and it would gain nothing: without one, his six horses
+  a diagram. A ceiling would be one more condition, carried by every
+  theorem about the horses: that there are only ten wants. It would
+  gain nothing: without one, his six horses
   still serve the first six ends, as in his case. So here the horses
   can serve any rank.
 - *Which earlier horse is Man o' War is arbitrary.* Rothbard calls
@@ -1130,8 +1161,8 @@ one question. May praxeology help itself to a standing plan? A
 standing plan is settled in advance. It answers for every set of the
 man's units at once, and no act of his settles it. Rothbard's rule is
 that "value scales do not exist in a void apart from the concrete
-choices of action" (p. 33). The plan is a scale of the kind that rule
-denies. That is the case made under *The finding*.
+choices of action" (p. 33). The plan with its claim (`SwapDominant`)
+is a scale of the kind that rule denies. That is the case made under *The finding*.
 
 Mises's route does not escape that question. It meets it in another
 form. His premise is as counterfactual as Rothbard's. It says what the
@@ -1145,9 +1176,11 @@ The two authors meet it differently:
 - Rothbard exempts the law by name, on the page that states his rule.
   No one can predict with certainty the course of a man's choices, he
   says, "except that they will follow the law of marginal utility,
-  which was deduced from the axiom of action". That clause is what
-  lets him hand the man a standing plan. The law is then proved from
-  that plan. So his warrant is circular (see *The finding*).
+  which was deduced from the axiom of action". That clause is the only
+  room his page leaves for a standing plan. That step is this
+  document's: he does not say the clause licenses one. The law is then
+  proved from that plan. So the only warrant his page leaves room for
+  is circular (see *The finding*).
 - Mises prefaces his definition with a remark: "We do not transcend
   the sphere of praxeological reasoning in establishing the following
   definition". The definition is the marginal employment, quoted near
@@ -1638,7 +1671,7 @@ stands apart from the concrete choices. Both rules deny such a scale.
 The case is made for Rothbard under *The finding*, and for Mises under
 *Mises's route*.
 
-*What each then helps himself to.* Rothbard sees the difficulty. The
+*Where each meets the difficulty.* Rothbard sees the difficulty. The
 law says something about the man's choices before they are made. So
 does the plan. On p. 33, the page that states his rule, he says no one
 can predict with certainty the course of a man's choices, "except that
@@ -1647,11 +1680,16 @@ the axiom of action". That subordinate clause exempts the law from the
 rule, by name. He attaches no argument. The circle runs like this:
 
 - The clause says in advance what his choices will obey. The plan, too,
-  says in advance what he would choose. So the clause is what lets him
-  hand the man a standing plan: one settled in advance, for every
-  sub-stock at once.
+  says in advance what he would choose. His page refuses scales apart
+  from the concrete choices. Of his choices in advance, it says with
+  certainty only that they will follow the law. So
+  the clause is the only room the page leaves for a standing plan: one
+  settled in advance, for every sub-stock at once.
+- That step is this document's. Rothbard does not say the clause
+  licenses a plan.
 - The law is then proved from that plan.
-- So the warrant for the premise is the law it is used to prove.
+- So if the clause is the plan's warrant, the warrant for the premise
+  is the law it is used to prove.
 
 Mises meets the difficulty differently. He sets down his definition of
 the marginal employment (`Mises.marginalEmployment`). It is the
@@ -1668,8 +1706,8 @@ case n–1 units." The reason takes the n–1 case as an assumption. It
 does not say what act would show the choice he would make there. And
 it is given for the definition, not for the premise.
 
-Rothbard reasons in a circle: his warrant for the premise is the law
-itself. Mises assumes the counterfactual case, and gives his premise
+The only warrant Rothbard's page leaves room for is the law itself,
+and that is a circle. Mises assumes the counterfactual case, and gives his premise
 no warrant.
 
 *The weaker premise does not help.* Mises's premise
@@ -1713,11 +1751,11 @@ These are the two defects the audit turned up in Rothbard:
   to a plan that cares only how many units the man has. It is set out
   under {ref "other-findings"}[The other findings].
 
-The two have a common form. Each time, what is offered as a warrant
-does not reach what it is offered for:
+The two have a common form. Each time, the warrant does not reach
+what it would have to warrant:
 
-- The exemption is offered as the warrant for the standing plan. What
-  it names is only the law.
+- For the standing plan, the only warrant his page leaves room for is
+  the exemption. What it names is only the law.
 - Rothbard's definition of a supply is offered as the warrant for a
   plan that does not care which units the man has, only how many
   (`plan.Homogeneous`). What it reaches is a fact about the units

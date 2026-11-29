@@ -11,7 +11,7 @@ Lean, in five sections:</p><ul><li><p><a href="/Marginal-utility/Rothbard-route/
   the smaller the supply, the higher the marginal utility.</p></blockquote><p>He says what the marginal utility is: "This least important end
 fulfilled by the stock is known as … marginal utility" (p. 27). Utility, he adds,
 is "expressible only in terms of higher or lower order in the
-preferences of men" (p. 28).</p><p>He works one case through: a man who owns six horses. This document
+preferences of men" (p. 28).</p><p>He works one case through: a man who owns six horses. This page
 follows that case throughout. The library comes back to the same six
 horses once the theorems are stated. The point is that you can hold
 his paragraph beside the formal statement. Then you can judge for
@@ -41,17 +41,23 @@ now, because the argument's shape turns on the second.</p><ul><li><p>The <strong
   serve at all.</p></li><li><p>The <strong>plan</strong> (<code>AllocationPlan</code>): for any set of horses he might
   have, which wants he would serve with them.</p></li><li><p>The <strong>preference</strong> (<code>Prefers</code>): his ranking of one bundle of wants
   above another. Here a want and an end are the same thing (<code>End</code>). A
-  bundle is a set of them. Nothing more is assumed of the ranking. It is not assumed transitive: A over B and B over C
+  bundle is a set of them. The vocabulary assumes nothing more of the
+  ranking. It is not assumed transitive: A over B and B over C
   need not put A over C. It is not assumed complete: two bundles need
   not be ranked either way. No numbers are attached.</p></li></ul><p>On this route the law needs one claim: swap
 dominance (<code>SwapDominant</code>). It ties the plan to the ranking. Take any
 set of his horses. Swap any want the plan would serve for any want
 that, by his lights, a horse could serve but the plan would leave
 unserved. Then he prefers what
-the plan would serve to what the swap leaves him.</p><p>Ranking bundles, not single wants, is what lets the step from bundles
-to single wants be a named condition (<code>IndependentUses</code>, under
-<a href="/Marginal-utility/Rothbard-route/#theorems">The theorems</a>).</p><p>A property of the ranking is added only when some theorem forces it.
-On this route the law forces neither transitivity nor completeness
+the plan would serve to what the swap leaves him.</p><p>The ranking is of bundles, not single wants. The law ranks single
+wants. Getting from bundles to single wants takes one more premise.
+Ranking bundles is what lets the library state it as a named
+condition (<code>IndependentUses</code>, under <a href="/Marginal-utility/Rothbard-route/#theorems">The theorems</a>),
+instead of building it into the ranking.</p><p>A property of the ranking is added only where some theorem needs it,
+as a named premise of that theorem. Asymmetry is one, and it is a
+claim: the rival-plan theorem takes it, and the law does not
+(<code>AsymmetricPreference</code>, under
+<a href="/Marginal-utility/Rothbard-route/#theorems">The theorems</a>). On this route the law needs neither transitivity nor completeness
 (see <a href="/Marginal-utility/Rothbard-route/#other-findings">The other findings</a>).</p><p>The full definitions are under <a href="/The-vocabulary/#vocabulary">The vocabulary</a>. The
 parts between here and that one can be read without them.</p><p>The plan is where the trouble starts. It is settled in advance: it
 answers for every set of horses at once, and no act of his settles it.
@@ -83,7 +89,7 @@ axiom of action" (p. 33). So one would expect it to need only claims
 about what people do. On both routes the authors wrote, it needs
 exactly one praxeological claim. That claim is not about action. It is
 about a plan: what the man would do with every part of his stock,
-settled in advance. It is not about anything he does. Each route has
+settled in advance. It is not about any act he performs. Each route has
 its own such claim:</p><ul><li><p>On Rothbard's route the claim is <code>SwapDominant</code>.</p></li><li><p>On Mises's route it is <code>ServedInOrder</code>.</p></li></ul><p>A third reading trades it for a claim about action (<code>ActsInOrder</code>).
 That reading is taken up under <strong>The other routes</strong>, below.</p><p>Go back to Rothbard's man with six horses (see
 <a href="/Marginal-utility/Rothbard-route/#horses">The horses</a>). On Rothbard's route the claim
@@ -92,10 +98,11 @@ horses he might have, which wants would he serve? The answer is a
 plan. It is not a choice he makes. The claim ties the plan to his
 ranking, as stated under <a href="/Marginal-utility/Rothbard-route/#horses">The horses</a>.</p><p>Rothbard's own premise packs two claims into one sentence (<strong>MES</strong>
 p. 24):</p><ul><li><p>A man acts with the means he has.</p></li><li><p>The wants he serves are "the most urgent of the not yet satisfied
-  wants".</p></li></ul><p>Only the second does any work here. The claim (<code>SwapDominant</code>) keeps
-it and drops the first. It states it in the subjunctive: over the wants
-he <strong>would</strong> serve. So does Rothbard's own argument. It holds six horses
-up against five. It asks which want "the larger stock would have
+  wants".</p></li></ul><p>Only the second does any work here: on this route the library's
+derivation of the law uses no act (<code>Action</code>). The claim (<code>SwapDominant</code>) keeps the
+second premise and drops the first. The claim is in the subjunctive:
+it speaks of the wants he <strong>would</strong> serve. So is Rothbard's own
+argument. That argument holds six horses up against five. It asks which want "the larger stock would have
 satisfied" (p. 25). No single real act can answer that.</p><p><strong>The subjunctive alone is not the trouble.</strong> The plan has a trouble,
 and the next paragraphs locate it. One might complain that
 the claim speaks of stocks the man does not hold. That is the obvious
@@ -120,11 +127,18 @@ Rothbard restricts value scales in two phrases (p. 33):</p><ul><li><p>"value sca
   of action"</p></li><li><p>"there is no need for him to formulate hypothetical value scales"</p></li></ul><p>His man needs no scale in advance. The scale shows up choice by
 concrete choice, as each choice is made. The plan is different. It is
 a single standing object. It answers for every set of horses at once,
-before any of the choosing. That is precisely the scale in advance
+before any of the choosing. The plan alone ranks nothing. It lists,
+for each set of horses, the wants he would serve. The claim
+(<code>SwapDominant</code>) is what ranks them. For each set, what the plan would
+serve is preferred to what any one swap would leave. A swap trades one
+want the plan serves for one it passes over that a horse could serve,
+by his lights. So plan and claim together rank, for every set of
+horses at once, before any choice is made. This document reads that
+as a value scale in the sense of p. 33. That is precisely the scale in advance
 that Rothbard says is not needed. More than that, he says scales "do
 not exist in a void apart from the concrete choices of action". The
-plan is a scale of the kind he denies. It stands apart from the
-choices. So the complaint is not that we
+plan and claim together are a scale of the kind he denies. They stand
+apart from the choices. So the complaint is not that we
 asked what he would do with five horses. It is that we gave him a
 settled answer for every set at once. No act of his settles it.</p><p><strong>The exemption.</strong> The law itself says something about the man's
 choices before they are made. Rothbard saw a difficulty here. He
@@ -135,16 +149,21 @@ marginal utility, which was deduced from the axiom of action".</p><p>Read the cl
 makes his choices, Rothbard will say only one thing about them with
 certainty: they
 will obey the law of marginal utility. The plan, too, says in advance
-what the man would choose. So saying this is what lets him hand the
-man a standing plan, one that answers for every smaller set of horses
-as well as for the stock in hand. But the law gets proved from that
-very plan.
-The warrant for the premise is the conclusion.</p><p><strong>What the machine enforces.</strong> The circle is in the warrant, not in the
+what the man would choose. His page refuses scales apart from the
+concrete choices. Of his choices in advance, it says with certainty
+only that they will follow the law. So on that page the
+exemption is the only room left for a standing plan, one that answers
+for every smaller set of horses as well as for the stock in hand. That
+step is this document's. Rothbard does not say the exemption licenses
+a plan. But if it is the plan's warrant, the warrant is circular. The
+law gets proved from that very plan.
+Then the warrant for the premise is the conclusion.</p><p><strong>What the machine enforces.</strong> The circle is in the warrant, not in the
 proof. Nothing in the Lean is circular. The derivation goes one way,
 from the claim to the law. The claim is never
 proved anywhere. It is handed in. The build passes. It would pass
 however the claim had been arrived at.</p><p>What a proof assistant enforces is narrower and stranger than it first
-looks. It enforces three things about the assumption:</p><ul><li><p>It is stated.</p></li><li><p>It is stated in full.</p></li><li><p>It is spent in the open, where a reader can see what it cost.</p></li></ul><p>It cannot ask whether Rothbard was entitled to assume it. No machine
+looks. It enforces three things about the assumption:</p><ul><li><p>It is stated.</p></li><li><p>It is stated in full.</p></li><li><p>It is used in the open, in the signature of every theorem that
+  rests on it.</p></li></ul><p>It cannot ask whether Rothbard was entitled to assume it. No machine
 check can. That question took a reader. The reader held the stated claim in one
 hand and Rothbard's own rule about value scales in the other. And the
 question could be asked at all only because the encoding refused to
@@ -153,14 +172,16 @@ the exemption. The claim is Rothbard's in doctrine. Its one-swap form
 is this document's encoding, not Rothbard's.</p><p><strong>The second demand: units.</strong> The same plan has to carry a second thing.
 That thing belongs to a question usually discussed apart from this
 one: the question of units. The law is expected to founder on them:</p><ul><li><p>To state the law by the size of a supply, you seem to need units the
-  agent values equally.</p></li><li><p>Rothbard denies that anyone ever demonstrates indifference by
+  agent values equally. To value two units equally is to be
+  indifferent between them.</p></li><li><p>Rothbard denies that anyone ever demonstrates indifference by
   acting.</p></li></ul><p>Here the law does not founder. Indifference is assumed nowhere, and
 the law survives without it. The library states the law in two forms
 (see <a href="/Marginal-utility/Rothbard-route/#theorems">The theorems</a>):</p><ul><li><p>By the size of a supply, as Rothbard words it (<code>marginal_utility</code>).</p></li><li><p>Along a chain of named units, one added at a time
   (<code>marginal_utility_chain</code>).</p></li></ul><p>The chain form needs no interchangeability of units, because it names
-which units are involved. What the size-based wording needs is weaker
-than indifference. The plan must not care <strong>which</strong> units the man has,
-only how many (<code>plan.Homogeneous</code>). With the six horses, any five would be put to
+which units are involved. What the size-based wording needs is not
+indifference. It is a fact about the plan: the plan must not care
+<strong>which</strong> units the man has, only how many (<code>plan.Homogeneous</code>). It says
+nothing about how he values one unit against another. With the six horses, any five would be put to
 the same uses. But that is one more thing the standing plan must
 already have settled. Rothbard does not deduce from the axiom of
 action that the plan cares only how many. He grounds it in his
@@ -190,20 +211,20 @@ condition the law's wording needs.</p><p><strong>Two demands.</strong> The encod
 an audit like this is for.</p><p>None of this makes the law wrong. The machine checked the reasoning.
 The conclusion follows. The proof uses only what the statement lists.
 One question is left, and it is a narrow one. May praxeology help
-itself to that standing plan? Rothbard's own warrant for it is
-circular, as shown above. Whether praxeology has another warrant,
+itself to that standing plan? The only warrant his page leaves room
+for is circular, as shown above. Whether praxeology has another warrant,
 this page does not settle.</p><p><strong>The other routes.</strong> Rothbard's is not the only derivation.</p><ul><li><p>Mises reaches the same law by a different argument. Rebuilt the same
   way, it turns out to rest on a claim of the same kind
   (<code>ServedInOrder</code>). Mises does not warrant it either. It is set out
   under <a href="/Marginal-utility/Mises-route/#mises-route">Mises's route</a>.</p></li><li><p>A third way reads the ladder as a history. The ladder is the law
   built upward: one horse, then a second, then a third. As a history it
-  is about what the man served as his stock grew. It spends a claim
+  is about what the man served as his stock grew. It uses a claim
   about what he actually does (<code>ActsInOrder</code>), and no plan at all. It
   proves the ladder only on the scale he ranked by before the stock
-  grew. It pays for doing without a plan in a different coin. The
-  first two routes rest on a plan their authors refuse. This one needs
-  two conditions. Any two wants the good can serve were ranked at the
-  earlier moment, one way or the other
+  grew. The first two routes rest on a plan their authors refuse. This
+  one needs no plan, and needs two conditions instead. Any two wants
+  the good was believed able to serve were ranked at
+  the earlier moment, one way or the other
   (<code>earlier.ComparableServiceable</code>). And he learned no new use for the
   good between the two moments (<code>earlier.NoNewUses later</code>). Neither
   author addresses the second. The part called <a href="/Marginal-utility/The-ladder-as-a-history/#ladder-history">The ladder as a history</a> sets it
@@ -227,14 +248,15 @@ in order of importance (pp. 25–26). With six horses the man serves ends
 1–6. Ends 7–10 remain unsatisfied. Take
 the bundle he serves, <code>{1,2,3,4,5,6}</code>. The claim (<code>SwapDominant</code>) says
 the following. Swap any served end for any unserved end a horse could have
-served. Then he prefers what he would have had to what the swap leaves
-him. So <code>{1,2,3,4,5,6}</code> beats <code>{1,2,3,4,5,7}</code>. It also beats
+served, by his lights. Then he prefers what he would have had to what
+the swap leaves him. So <code>{1,2,3,4,5,6}</code> beats <code>{1,2,3,4,5,7}</code>. It also beats
 <code>{1,2,3,4,5,8}</code>. And it beats <code>{2,3,4,5,6,7}</code> if end 1 is the one
 swapped out. Any single swap loses.</p><p>That claim is about bundles. The law is about single ends. Rothbard's
 case ranks pleasure riding below leading a wagon, "the more important
-duty (to him)" (p. 27). Pleasure riding is end 6. Rothbard gives
-leading a wagon no number. The point is that the law ranks one end
-against another, not one bundle against another. To pass from bundles
+duty (to him)" (p. 27). Pleasure riding is end 6. Leading a wagon has
+no number in his text, and needs none: it is enough that it ranks
+above end 6. The law ranks one end against another like that, not one
+bundle against another. To pass from bundles
 to ends takes one more condition. Take two bundles that differ in
 exactly one place. A preference between them is then a preference
 between the two ends where they differ. That condition is independence
@@ -243,8 +265,8 @@ Rothbard's. He ranks ends against each other directly. He reads their
 ranking off his value scale (Figure 3, pp. 25–26). He takes that
 ranking as given. The passages quoted under
 <a href="/Marginal-utility/Rothbard-route/#horses">The horses</a> never compare bundles at all. We need the
-condition because we make a claim about bundles where he makes one
-fused claim. The condition fails where uses are complementary: where
+condition because our claim ranks bundles, and his ranking ranks ends
+directly. The condition fails where uses are complementary: where
 one end is worth having only alongside another. Each step of the
 derivation below carries the condition as a hypothesis. So where it fails, the law is
 silent. It says nothing there, rather than something false.</p><p>Add that condition, and the conclusion is served over unserved
@@ -339,7 +361,8 @@ The loss falls on the least urgent want.</p><p>It is one application of <code cl
 <code class="hl lean inline" data-lean-context="docstring-examples"><span class="var token" data-binding="var-_uniq.438" data-verso-hover="14">fewer</span></code>. An abandoned end is one the plan would serve at <code class="hl lean inline" data-lean-context="docstring-examples"><span class="var token" data-binding="var-_uniq.439" data-verso-hover="14">more</span></code> and
 not at <code class="hl lean inline" data-lean-context="docstring-examples"><span class="var token" data-binding="var-_uniq.438" data-verso-hover="14">fewer</span></code>. So it is an end the good can serve, since the plan only ever puts a
 unit to an end the good is believed able to serve. That is a field of
-the plan itself (<code class="hl lean inline" data-lean-context="docstring-examples"><span class="var token" data-binding="var-_uniq.435" data-verso-hover="9">plan</span><span class="built-in delim token" data-binding="">.</span><a href="/The-vocabulary/#Apodictic___AllocationPlan___mk" title="Documentation for Apodictic.AllocationPlan.servesOnlyWhatItCan"><span class="const token" data-binding="const-Apodictic.AllocationPlan.servesOnlyWhatItCan" data-verso-hover="146">servesOnlyWhatItCan</span></a></code>), not a hypothesis. And
+the plan itself (<code class="hl lean inline" data-lean-context="docstring-examples"><span class="var token" data-binding="var-_uniq.435" data-verso-hover="9">plan</span><span class="built-in delim token" data-binding="">.</span><a href="/The-vocabulary/#Apodictic___AllocationPlan___mk" title="Documentation for Apodictic.AllocationPlan.servesOnlyWhatItCan"><span class="const token" data-binding="const-Apodictic.AllocationPlan.servesOnlyWhatItCan" data-verso-hover="146">servesOnlyWhatItCan</span></a></code>), not a hypothesis: it
+is part of what a plan is, so every plan has it. And
 the plan leaves it unserved at <code class="hl lean inline" data-lean-context="docstring-examples"><span class="var token" data-binding="var-_uniq.438" data-verso-hover="14">fewer</span></code>.
 From <code class="hl lean inline" data-lean-context="docstring-examples"><span class="var token" data-binding="var-_uniq.434" data-verso-hover="7">stock</span><span class="built-in delim token" data-binding="">.</span><a href="/Marginal-utility/The-conditions/#Apodictic___Stock___OneMore" title="Documentation for Apodictic.Stock.OneMore"><span class="const token" data-binding="const-Apodictic.Stock.OneMore" data-verso-hover="145">OneMore</span></a><span class="inter-text"> </span><span class="var token" data-binding="var-_uniq.438" data-verso-hover="14">fewer</span><span class="inter-text"> </span><span class="var token" data-binding="var-_uniq.439" data-verso-hover="14">more</span></code> the proof uses only that <code class="hl lean inline" data-lean-context="docstring-examples"><span class="var token" data-binding="var-_uniq.438" data-verso-hover="14">fewer</span></code> is
 on hand: it lies inside <code class="hl lean inline" data-lean-context="docstring-examples"><span class="var token" data-binding="var-_uniq.439" data-verso-hover="14">more</span></code>, which lies inside the stock. That
@@ -369,24 +392,32 @@ for a mechanical reason. Subtracting one <code class="hl lean inline" data-lean-
 being able to decide when two ends are the same end. An arbitrary
 frame does not give us that. Lean's classical axiom
 (<code class="hl lean inline" data-lean-context="docstring-examples"><span class="const token" data-binding="const-Classical.choice" data-verso-hover="148">Classical.choice</span></code>) would supply the test. No theorem outside
-<code class="hl lean inline" data-lean-context="docstring-examples"><span class="unknown token" data-binding="">Consistency.lean</span></code>, the file of small frames, uses that axiom. Using it here would add it to the
-logical background of every theorem stated with this definition, for
-no praxeological reason at all.</p><p>It is a definition, not a claim. Rothbard introduces it as a
+<code class="hl lean inline" data-lean-context="docstring-examples"><span class="unknown token" data-binding="">Consistency.lean</span></code>, the file of small frames, uses that axiom. That
+matters because a classical case split can stand in for a premise
+about action without naming it. Using the axiom here would add it to
+the logical background of every theorem stated with this definition,
+for no praxeological reason at all.</p><p>It is a definition, not a claim. Rothbard introduces it as a
 definition ("is called", "is known as"). What licenses calling this
 the utility of the <em>unit</em> is imputation of value from ends back to
 means: "actors value means strictly in accordance with their valuation
 of the ends that they believe the means can serve" (p. 19).</p><p>It is indexed by the step rather than by a size. The reason is that
 which ends a unit adds can depend on which units are already on hand,
 unless interchangeability of units (<code class="hl lean inline" data-lean-context="docstring-examples"><span class="var token" data-binding="var-_uniq.609" data-verso-hover="9">plan</span><span class="built-in delim token" data-binding="">.</span><a href="/Marginal-utility/The-conditions/#Apodictic___AllocationPlan___Homogeneous" title="Documentation for Apodictic.AllocationPlan.Homogeneous"><span class="const token" data-binding="const-Apodictic.AllocationPlan.Homogeneous" data-verso-hover="129">Homogeneous</span></a></code>) holds.</p></div></div><p>Along a chain of named horses, take three sets of them: <code>small</code>
-inside <code>medium</code> inside <code>large</code>, each one horse more than the last. So
-there are two one-horse steps: <code>small</code> to <code>medium</code>, then <code>medium</code> to
+inside <code>medium</code> inside <code>large</code>, each one horse more than the last.
+With his six horses, <code>small</code> has four, <code>medium</code> five and <code>large</code> six.
+So there are two one-horse steps: <code>small</code> to <code>medium</code>, then <code>medium</code> to
 <code>large</code>. Apply urgency at the second of them. What the sixth horse
 adds is less urgent than what the fifth added. That is because what
 the fifth added is still being served when he has five, and what the
 sixth adds is not. That the first of the two is a one-horse step
 (<code>stock.OneMore small medium</code>) is not used. Interchangeability
 of units (<code>plan.Homogeneous</code>) is not needed either, because the chain names
-which horses.</p><div class="namedocs" id="Apodictic___marginal_utility_chain"><span class="permalink-widget block"><a href="/Marginal-utility/Rothbard-route/#Apodictic___marginal_utility_chain" title="Permalink">🔗</a></span><span class="label">theorem</span><pre class="signature hl lean block"><div class="wide-only"><a href="/Marginal-utility/Rothbard-route/#Apodictic___marginal_utility_chain" title="Documentation for Apodictic.marginal_utility_chain"><span class="const token" data-binding="const-Apodictic.marginal_utility_chain" data-verso-hover="149">Apodictic.marginal_utility_chain</span></a><span class="inter-text"> </span><span class="unknown token" data-binding="">{</span><span class="var token" data-binding="var-_uniq.799" data-verso-hover="1">praxis</span><span class="inter-text"> </span><span class="unknown token" data-binding="">:</span><span class="inter-text"> </span><a href="/The-vocabulary/#Apodictic___ActionFrame___mk" title="Documentation for Apodictic.ActionFrame"><span class="const token" data-binding="const-Apodictic.ActionFrame" data-verso-hover="2">ActionFrame</span></a><span class="unknown token" data-binding="">}</span><span class="inter-text">
+which horses. Besides swap dominance, independence of uses and the
+two one-horse steps, the chain form takes one more premise: that wants can be told apart
+(<code>DecidableEq praxis.End</code>, under
+<a href="/Marginal-utility/Rothbard-route/#horses-lean">The horses in Lean</a>). It is not about action.
+Urgency, which the chain form applies, needs it to form a bundle with
+one want taken out, without Lean's classical axiom.</p><div class="namedocs" id="Apodictic___marginal_utility_chain"><span class="permalink-widget block"><a href="/Marginal-utility/Rothbard-route/#Apodictic___marginal_utility_chain" title="Permalink">🔗</a></span><span class="label">theorem</span><pre class="signature hl lean block"><div class="wide-only"><a href="/Marginal-utility/Rothbard-route/#Apodictic___marginal_utility_chain" title="Documentation for Apodictic.marginal_utility_chain"><span class="const token" data-binding="const-Apodictic.marginal_utility_chain" data-verso-hover="149">Apodictic.marginal_utility_chain</span></a><span class="inter-text"> </span><span class="unknown token" data-binding="">{</span><span class="var token" data-binding="var-_uniq.799" data-verso-hover="1">praxis</span><span class="inter-text"> </span><span class="unknown token" data-binding="">:</span><span class="inter-text"> </span><a href="/The-vocabulary/#Apodictic___ActionFrame___mk" title="Documentation for Apodictic.ActionFrame"><span class="const token" data-binding="const-Apodictic.ActionFrame" data-verso-hover="2">ActionFrame</span></a><span class="unknown token" data-binding="">}</span><span class="inter-text">
   </span><span class="unknown token" data-binding="">[</span><span class="const token" data-binding="const-DecidableEq" data-verso-hover="138">DecidableEq</span><span class="inter-text"> </span><span class="var token" data-binding="var-_uniq.799" data-verso-hover="1">praxis</span><span class="unknown token" data-binding="">.</span><a href="/The-vocabulary/#Apodictic___ActionFrame___mk" title="Documentation for Apodictic.ActionFrame.End"><span class="const token" data-binding="const-Apodictic.ActionFrame.End" data-verso-hover="47">End</span></a><span class="unknown token" data-binding="">]</span><span class="inter-text"> </span><span class="unknown token" data-binding="">{</span><span class="var token" data-binding="var-_uniq.803" data-verso-hover="3">agent</span><span class="inter-text"> </span><span class="unknown token" data-binding="">:</span><span class="inter-text"> </span><span class="var token" data-binding="var-_uniq.799" data-verso-hover="1">praxis</span><span class="unknown token" data-binding="">.</span><a href="/The-vocabulary/#Apodictic___ActionFrame___mk" title="Documentation for Apodictic.ActionFrame.Agent"><span class="const token" data-binding="const-Apodictic.ActionFrame.Agent" data-verso-hover="4">Agent</span></a><span class="unknown token" data-binding="">}</span><span class="inter-text"> </span><span class="unknown token" data-binding="">{</span><span class="var token" data-binding="var-_uniq.804" data-verso-hover="5">time</span><span class="inter-text"> </span><span class="unknown token" data-binding="">:</span><span class="inter-text"> </span><span class="var token" data-binding="var-_uniq.799" data-verso-hover="1">praxis</span><span class="unknown token" data-binding="">.</span><a href="/The-vocabulary/#Apodictic___ActionFrame___mk" title="Documentation for Apodictic.ActionFrame.Time"><span class="const token" data-binding="const-Apodictic.ActionFrame.Time" data-verso-hover="6">Time</span></a><span class="unknown token" data-binding="">}</span><span class="inter-text">
   </span><span class="unknown token" data-binding="">{</span><span class="var token" data-binding="var-_uniq.808" data-verso-hover="7">stock</span><span class="inter-text"> </span><span class="unknown token" data-binding="">:</span><span class="inter-text"> </span><a href="/The-vocabulary/#Apodictic___Stock___mk" title="Documentation for Apodictic.Stock"><span class="const token" data-binding="const-Apodictic.Stock" data-verso-hover="8">Stock</span></a><span class="inter-text"> </span><span class="var token" data-binding="var-_uniq.799" data-verso-hover="1">praxis</span><span class="inter-text"> </span><span class="var token" data-binding="var-_uniq.803" data-verso-hover="3">agent</span><span class="inter-text"> </span><span class="var token" data-binding="var-_uniq.804" data-verso-hover="5">time</span><span class="unknown token" data-binding="">}</span><span class="inter-text"> </span><span class="unknown token" data-binding="">(</span><span class="var token" data-binding="var-_uniq.813" data-verso-hover="9">plan</span><span class="inter-text"> </span><span class="unknown token" data-binding="">:</span><span class="inter-text"> </span><a href="/The-vocabulary/#Apodictic___AllocationPlan___mk" title="Documentation for Apodictic.AllocationPlan"><span class="const token" data-binding="const-Apodictic.AllocationPlan" data-verso-hover="10">AllocationPlan</span></a><span class="inter-text"> </span><span class="var token" data-binding="var-_uniq.808" data-verso-hover="7">stock</span><span class="unknown token" data-binding="">)</span><span class="inter-text">
   </span><span class="unknown token" data-binding="">(</span><span class="var token" data-binding="var-_uniq.819" data-verso-hover="139">dominance</span><span class="inter-text"> </span><span class="unknown token" data-binding="">:</span><span class="inter-text"> </span><a href="/The-claims/#Apodictic___SwapDominant___mk" title="Documentation for Apodictic.SwapDominant"><span class="const token" data-binding="const-Apodictic.SwapDominant" data-verso-hover="0">SwapDominant</span></a><span class="inter-text"> </span><span class="var token" data-binding="var-_uniq.813" data-verso-hover="9">plan</span><span class="unknown token" data-binding="">)</span><span class="inter-text">
@@ -435,9 +466,10 @@ marginal at the first step, that is, among the ends that step adds
 (<code class="hl lean inline" data-lean-context="docstring-examples"><a href="/Marginal-utility/Rothbard-route/#Apodictic___marginalEnds" title="Documentation for Apodictic.marginalEnds"><span class="const token" data-binding="const-Apodictic.marginalEnds" data-verso-hover="147">marginalEnds</span></a><span class="inter-text"> </span><span class="var token" data-binding="var-_uniq.752" data-verso-hover="9">plan</span><span class="inter-text"> </span><span class="var token" data-binding="var-_uniq.755" data-verso-hover="14">small</span><span class="inter-text"> </span><span class="var token" data-binding="var-_uniq.756" data-verso-hover="14">medium</span></code>). That has two halves. Only one is
 used: that the end is served at <code class="hl lean inline" data-lean-context="docstring-examples"><span class="var token" data-binding="var-_uniq.756" data-verso-hover="14">medium</span></code>. That it is not served at <code class="hl lean inline" data-lean-context="docstring-examples"><span class="var token" data-binding="var-_uniq.755" data-verso-hover="14">small</span></code> is not used. The
 proof records this by naming that half <code class="hl lean inline" data-lean-context="docstring-examples"><span class="unknown token" data-binding="">_notNeeded</span></code>. That name is
-inside the proof, not in the statement.</p><p>The linter (<code class="hl lean inline" data-lean-context="docstring-examples"><span class="keyword token" data-binding="">#lint</span><span class="inter-text"> </span><span class="unknown token" data-binding="">only</span><span class="inter-text"> </span><span class="unknown token" data-binding="">unusedArguments</span></code>) catches neither. The
-underscore silences it on <code class="hl lean inline" data-lean-context="docstring-examples"><span class="var token" data-binding="var-_uniq.791" data-verso-hover="150">_firstStep</span></code>. And it judges each hypothesis
-whole, so it cannot see that half of one goes unused.</p></div></div><p>Said by the size of the supply, the law compares what a fifth horse
+inside the proof, not in the statement.</p><p>The linter (<code class="hl lean inline" data-lean-context="docstring-examples"><span class="keyword token" data-binding="">#lint</span><span class="inter-text"> </span><span class="unknown token" data-binding="">only</span><span class="inter-text"> </span><span class="unknown token" data-binding="">unusedArguments</span></code>) reports neither. It skips
+<code class="hl lean inline" data-lean-context="docstring-examples"><span class="var token" data-binding="var-_uniq.791" data-verso-hover="150">_firstStep</span></code>, because the underscore marks that hypothesis as unused
+on purpose. And it judges each hypothesis whole, so it cannot see that
+half of one goes unused.</p></div></div><p>Said by the size of the supply, the law compares what a fifth horse
 adds with what a sixth adds. The two one-horse steps need not share a
 horse. The fifth runs from <code>belowSmaller</code> to <code>smaller</code>, a set of five.
 The sixth runs from <code>belowLarger</code>, a set of five that need not be
@@ -612,7 +644,7 @@ is quoted, and the plan (<code>AllocationPlan</code>) and swap dominance
   against every end the next unit would add. Served over unserved
   (<code>served_over_unserved</code>, under <a href="/Marginal-utility/Rothbard-route/#theorems">The theorems</a>) gives
   more still. Rothbard's statement claims less than his premise
-  delivers.</p></li></ul><p><strong>What the law does not need.</strong> Rothbard's text supplies most of it.</p><ul><li><p>On Rothbard's route the law needs neither transitivity of preference
+  delivers.</p></li></ul><p><strong>What the law does not need.</strong></p><ul><li><p>On Rothbard's route the law needs neither transitivity of preference
   nor completeness (both are explained under
   <a href="/Marginal-utility/Rothbard-route/#horses">The horses</a>). Rothbard assumes a single ranked value
   scale (Figure 3, pp. 25–26). The law does not need one. The ordering
@@ -705,7 +737,8 @@ first. It is the strict reading of preference, and preference is
 meant as strict throughout. The chain form does not take it. It is
 proved of this frame (<code>horses_asymmetric</code>) for another reason. It
 shows that the two claims can hold together here: swap dominance
-(<code>SwapDominant</code>) and asymmetry. The rival-plan theorem
+(<code>SwapDominant</code>) and asymmetry. They do not contradict each other on
+these horses. The rival-plan theorem
 (<code>no_rival_swap_dominant</code>, under <a href="/Marginal-utility/Rothbard-route/#theorems">The theorems</a>) takes
 both. No theorem here applies the rival-plan theorem to the horses.</p><p>Most theorems here only check that the horses meet one hypothesis or
 another. Two do more. They are conclusions Rothbard reached himself.
@@ -743,8 +776,9 @@ sets of five are two different inputs, and they could give different
 ends. That any two sets of the same size give the same ends is a
 separate named condition (<code class="hl lean inline" data-lean-context="docstring-examples"><span class="unknown token" data-binding="">Homogeneous</span></code>), and it can fail
 (<code class="hl lean inline" data-lean-context="docstring-examples"><span class="unknown token" data-binding="">unitsAlike_not_entail_homogeneous</span></code>). A plan that took only a number
-would build Rothbard's point in, so that it could not fail. Rothbard's
-point has to be statable before it can be true.</p></div></div><p>And the last step is the point:</p><div class="namedocs" id="Apodictic___Model___horses_law_applies"><span class="permalink-widget block"><a href="/Marginal-utility/Rothbard-route/#Apodictic___Model___horses_law_applies" title="Permalink">🔗</a></span><span class="label">theorem</span><pre class="signature hl lean block"><div class="wide-only"><a href="/Marginal-utility/Rothbard-route/#Apodictic___Model___horses_law_applies" title="Documentation for Apodictic.Model.horses_law_applies"><span class="const token" data-binding="const-Apodictic.Model.horses_law_applies" data-verso-hover="178">Apodictic.Model.horses_law_applies</span></a><span class="inter-text"> </span><span class="unknown token" data-binding="">(</span><span class="var token" data-binding="var-_uniq.1564" data-verso-hover="109">k</span><span class="inter-text"> </span><span class="var token" data-binding="var-_uniq.1565" data-verso-hover="109">n</span><span class="inter-text"> </span><span class="unknown token" data-binding="">:</span><span class="inter-text"> </span><span class="const token" data-binding="const-Nat" data-verso-hover="110">ℕ</span><span class="unknown token" data-binding="">)</span><span class="inter-text"> </span><span class="unknown token" data-binding="">(</span><span class="var token" data-binding="var-_uniq.1568" data-verso-hover="179">h</span><span class="inter-text"> </span><span class="unknown token" data-binding="">:</span><span class="inter-text"> </span><span class="var token" data-binding="var-_uniq.1565" data-verso-hover="109">n</span><span class="inter-text"> </span><span class="const token" data-binding="const-LT.lt" data-verso-hover="180">&lt;</span><span class="inter-text"> </span><span class="var token" data-binding="var-_uniq.1564" data-verso-hover="109">k</span><span class="unknown token" data-binding="">)</span><span class="inter-text">
+would build Rothbard's point in, so that it could not fail. Then
+proving it of his horses would show nothing. Proving it shows
+something only if it could have been false.</p></div></div><p>And the last step is the point:</p><div class="namedocs" id="Apodictic___Model___horses_law_applies"><span class="permalink-widget block"><a href="/Marginal-utility/Rothbard-route/#Apodictic___Model___horses_law_applies" title="Permalink">🔗</a></span><span class="label">theorem</span><pre class="signature hl lean block"><div class="wide-only"><a href="/Marginal-utility/Rothbard-route/#Apodictic___Model___horses_law_applies" title="Documentation for Apodictic.Model.horses_law_applies"><span class="const token" data-binding="const-Apodictic.Model.horses_law_applies" data-verso-hover="178">Apodictic.Model.horses_law_applies</span></a><span class="inter-text"> </span><span class="unknown token" data-binding="">(</span><span class="var token" data-binding="var-_uniq.1564" data-verso-hover="109">k</span><span class="inter-text"> </span><span class="var token" data-binding="var-_uniq.1565" data-verso-hover="109">n</span><span class="inter-text"> </span><span class="unknown token" data-binding="">:</span><span class="inter-text"> </span><span class="const token" data-binding="const-Nat" data-verso-hover="110">ℕ</span><span class="unknown token" data-binding="">)</span><span class="inter-text"> </span><span class="unknown token" data-binding="">(</span><span class="var token" data-binding="var-_uniq.1568" data-verso-hover="179">h</span><span class="inter-text"> </span><span class="unknown token" data-binding="">:</span><span class="inter-text"> </span><span class="var token" data-binding="var-_uniq.1565" data-verso-hover="109">n</span><span class="inter-text"> </span><span class="const token" data-binding="const-LT.lt" data-verso-hover="180">&lt;</span><span class="inter-text"> </span><span class="var token" data-binding="var-_uniq.1564" data-verso-hover="109">k</span><span class="unknown token" data-binding="">)</span><span class="inter-text">
   </span><span class="unknown token" data-binding="">(</span><span class="var token" data-binding="var-_uniq.1570" data-verso-hover="181">h'</span><span class="inter-text"> </span><span class="unknown token" data-binding="">:</span><span class="inter-text"> </span><span class="var token" data-binding="var-_uniq.1565" data-verso-hover="109">n</span><span class="inter-text"> </span><span class="const token" data-binding="const-HAdd.hAdd" data-verso-hover="112">+</span><span class="inter-text"> </span><span class="unknown token" data-binding="">1</span><span class="inter-text"> </span><span class="const token" data-binding="const-LT.lt" data-verso-hover="180">&lt;</span><span class="inter-text"> </span><span class="var token" data-binding="var-_uniq.1564" data-verso-hover="109">k</span><span class="unknown token" data-binding="">)</span><span class="inter-text"> </span><span class="unknown token" data-binding="">(</span><span class="var token" data-binding="var-_uniq.1571" data-verso-hover="182">addedFirst</span><span class="inter-text"> </span><span class="unknown token" data-binding="">:</span><span class="inter-text"> </span><span class="const token" data-binding="const-Apodictic.Model.Horses" data-verso-hover="183">Model.Horses</span><span class="unknown token" data-binding="">.</span><a href="/The-vocabulary/#Apodictic___ActionFrame___mk" title="Documentation for Apodictic.ActionFrame.End"><span class="const token" data-binding="const-Apodictic.ActionFrame.End" data-verso-hover="47">End</span></a><span class="unknown token" data-binding="">)</span><span class="inter-text"> </span><span class="unknown token" data-binding="">:</span><span class="inter-text">
   </span><span class="var token" data-binding="var-_uniq.1571" data-verso-hover="182">addedFirst</span><span class="inter-text"> </span><span class="const token" data-binding="const-Membership.mem" data-verso-hover="36">∈</span><span class="inter-text">
       </span><a href="/Marginal-utility/Rothbard-route/#Apodictic___marginalEnds" title="Documentation for Apodictic.marginalEnds"><span class="const token" data-binding="const-Apodictic.marginalEnds" data-verso-hover="147">marginalEnds</span></a><span class="inter-text"> </span><span class="unknown token" data-binding="">(</span><span class="const token" data-binding="const-Apodictic.Model.horsePlan" data-verso-hover="172">Model.horsePlan</span><span class="inter-text"> </span><span class="var token" data-binding="var-_uniq.1564" data-verso-hover="109">k</span><span class="unknown token" data-binding="">)</span><span class="inter-text"> </span><span class="unknown token" data-binding="">(</span><span class="const token" data-binding="const-Finset.range" data-verso-hover="173">Finset.range</span><span class="inter-text"> </span><span class="var token" data-binding="var-_uniq.1565" data-verso-hover="109">n</span><span class="unknown token" data-binding="">)</span><span class="inter-text">
@@ -786,8 +820,9 @@ set, never on which.</p></div></div><p>But no theorem here applies the size-base
 take one more theorem, and it has not been built. So this page shows
 only the chain form not empty.</p><p>One step above was taken on trust: that the man's plan satisfies swap
 dominance. Here is its proof. <code>horses_swapDominant</code> proves
-<code>SwapDominant (horsePlan k)</code>, where <code>horsePlan k</code> is the man's plan
-for a stable of <code>k</code> horses. That is exactly the hypothesis
+<code>SwapDominant (horsePlan k)</code>. Here <code>k</code> is any number of horses, six
+in his case, and <code>horsePlan k</code> is the man's plan for a stable of <code>k</code>
+horses. That is exactly the hypothesis
 <code>marginal_utility_chain</code> takes (<code>dominance</code>), and
 <code>horses_law_applies</code> hands it over as it stands. So nothing was
 copied across by hand. A hand copy would be a second statement of swap
@@ -803,8 +838,9 @@ beats any one-swap alternative. That is because a want a horse can
 serve, but the plan would leave out, is less urgent than every want the
 plan would serve. It has a larger rank number.</p></div></div><p>The model departs from Rothbard in two places. Both are said out loud
 rather than papered over.</p><ul><li><p><strong>No ceiling on the scale.</strong> His ten ends are "for simplicity", to fit
-  a diagram. A ceiling would drag an extra condition through every
-  theorem, and it would gain nothing: without one, his six horses
+  a diagram. A ceiling would be one more condition, carried by every
+  theorem about the horses: that there are only ten wants. It would
+  gain nothing: without one, his six horses
   still serve the first six ends, as in his case. So here the horses
   can serve any rank.</p></li><li><p><strong>Which earlier horse is Man o' War is arbitrary.</strong> Rothbard calls
   Seabiscuit "the sixth horse that he had previously acquired". He

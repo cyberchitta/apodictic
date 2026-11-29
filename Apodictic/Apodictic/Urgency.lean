@@ -106,7 +106,8 @@ It is one application of `served_over_unserved`, at the sub-stock
 `fewer`. An abandoned end is one the plan would serve at `more` and
 not at `fewer`. So it is an end the good can serve, since the plan only ever puts a
 unit to an end the good is believed able to serve. That is a field of
-the plan itself (`plan.servesOnlyWhatItCan`), not a hypothesis. And
+the plan itself (`plan.servesOnlyWhatItCan`), not a hypothesis: it
+is part of what a plan is, so every plan has it. And
 the plan leaves it unserved at `fewer`.
 From `stock.OneMore fewer more` the proof uses only that `fewer` is
 on hand: it lies inside `more`, which lies inside the stock. That
