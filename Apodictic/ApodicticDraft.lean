@@ -10,6 +10,8 @@ import ApodicticDraft.ChristmasClubToy
 import ApodicticDraft.ValuedAlike
 import ApodicticDraft.RankedAlikeScoped
 import ApodicticDraft.ClearedPaired
+import ApodicticDraft.Decree
+import ApodicticDraft.Wage
 
 /-!
 # ApodicticDraft
@@ -62,4 +64,11 @@ Current content:
   (`ApodicticDraft.ClearedPaired`), against the library's equal counts:
   the pairing gives the counts, the counts and homogeneous units give
   the pairing, and a toy with equal counts and no pairing. No claim.
+- Price controls past the schedules (`ApodicticDraft.Decree`): the
+  decree and the realised state, who goes without under a ceiling and
+  what is unsold under a floor, "created" in two readings, and where
+  homogeneity enters. No claim.
+- The minimum wage by hours and by persons (`ApodicticDraft.Wage`),
+  with toys for Seattle's pattern, monopsony and an uncovered sector.
+  No claim.
 -/
