@@ -9,6 +9,7 @@ import ApodicticDraft.NoMoneyLabel
 import ApodicticDraft.ChristmasClubToy
 import ApodicticDraft.ValuedAlike
 import ApodicticDraft.RankedAlikeScoped
+import ApodicticDraft.ClearedPaired
 
 /-!
 # ApodicticDraft
@@ -57,4 +58,8 @@ Current content:
   whose valuations change, which refutes the undated claim.
 - The library's scoped `RankedAlikeNowOf` against the stock-wide rival
   (`ApodicticDraft.RankedAlikeScoped`). No claim.
+- The cleared market read as "all who are willing can exchange"
+  (`ApodicticDraft.ClearedPaired`), against the library's equal counts:
+  the pairing gives the counts, the counts and homogeneous units give
+  the pairing, and a toy with equal counts and no pairing. No claim.
 -/
