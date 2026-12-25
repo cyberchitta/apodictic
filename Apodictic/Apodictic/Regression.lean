@@ -383,6 +383,9 @@ back to a commodity in barter)".
   is found, not the first one. It is `direct_acquisition_before`
   applied to the counter-good, and it costs the claim and the
   conditions for that good too.
+- `no_direct_acquisition_of_no_exchange`: where the good did not change
+  hands before day `n`, nobody had acquired it before then for an end
+  other than passing it on. No claim.
 
 ### What the variant does NOT weaken
 
@@ -469,6 +472,21 @@ theorem prior_money_relates_back {praxis : MediumFrame}
   exact direct_acquisition_before history g k (twoDemands g) (appraisal g) (begins g)
     (purposive_mono (Nat.le_of_lt hk) (purposive g)) hmoney
 
+/-- **No exchange, no direct acquisition** — say the good did not change
+hands on any day before day `n`. Then nobody had acquired it before day
+`n` for an end other than passing it on. An acquisition is itself an
+exchange. No claim is carried. -/
+theorem no_direct_acquisition_of_no_exchange {praxis : MediumFrame}
+    (history : History praxis) (m : praxis.Means) (n : ℕ)
+    (untraded : ∀ k < n, ¬ history.ExchangedOn k m) :
+    ¬ ∃ k < n, history.DirectAcquisitionAt k m := by
+  rintro ⟨k, hk, _, _, ⟨x, hx, hside⟩, _⟩
+  apply untraded k hk
+  refine ⟨x, hx, ?_⟩
+  cases hside with
+  | inl h => exact Or.inl h.2.1
+  | inr h => exact Or.inr (x.swap_gives.symm.trans h.2.1)
+
 #print axioms servedBy_singleton
 #print axioms indirect_ranks_onward_ends
 #print axioms partial_demands_within
@@ -486,6 +504,7 @@ theorem prior_money_relates_back {praxis : MediumFrame}
 #print axioms barter_origin
 #print axioms no_medium_without_barter_acquisition
 #print axioms prior_money_relates_back
+#print axioms no_direct_acquisition_of_no_exchange
 
 end Regression
 end Apodictic

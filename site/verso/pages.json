@@ -726,7 +726,32 @@
     "level": null,
     "html": "<code>ownPastPrice_of_claim</code>",
     "dest":
-    "/Regression-theorem/#Apodictic___Regression___ownPastPrice_of_claim"}],
+    "/Regression-theorem/#Apodictic___Regression___ownPastPrice_of_claim"},
+   {"numbering": null,
+    "level": null,
+    "html": "<code>not_appraisalFromPast</code>",
+    "dest":
+    "/Regression-theorem/#Apodictic___Model___NoPastMedium___not_appraisalFromPast"},
+   {"numbering": null,
+    "level": null,
+    "html": "<code>no_direct_acquisition_before</code>",
+    "dest":
+    "/Regression-theorem/#Apodictic___Model___NoPastMedium___no_direct_acquisition_before"},
+   {"numbering": null,
+    "level": null,
+    "html": "<code>conclusion_fails_day_one</code>",
+    "dest":
+    "/Regression-theorem/#Apodictic___Model___MixedMotives___conclusion_fails_day_one"},
+   {"numbering": null,
+    "level": null,
+    "html": "<code>conclusion_holds_later</code>",
+    "dest":
+    "/Regression-theorem/#Apodictic___Model___MixedMotives___conclusion_holds_later"},
+   {"numbering": null,
+    "level": null,
+    "html": "<code>no_direct_acquisition_of_no_exchange</code>",
+    "dest":
+    "/Regression-theorem/#Apodictic___Regression___no_direct_acquisition_of_no_exchange"}],
   "id": "regression",
   "fragment": "pages/Regression-theorem.html",
   "depth": 1},

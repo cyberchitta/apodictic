@@ -1480,6 +1480,294 @@ theorem toy_narrow : ∃ k < 1, history.NarrowAcquisitionAt (fun e => e = false)
 end Barter
 
 /-!
+## The regression theorem: a medium with no past in the record
+
+One frame and one record in which a good is appraised as a medium on a
+day with no earlier exchange of it. The claim `AppraisalFromPast` fails.
+The other premises of `Regression.direct_acquisition_before` hold, and
+its conclusion fails on every day the good is a medium. So those
+premises do not give the conclusion without the claim.
+
+Two parties, two goods, two ends. From day 1 on, everyone believes the
+coin serves spending. Nobody ever believes it serves anything else. On
+day 0 nobody believes anything of the coin, and nothing is exchanged.
+On every later day the holder buys a coin from the issuer for a dollar.
+
+The case does not model what backs the coin: no redemption, and no
+belief about the issuer. It has no quantities, so no peg. The dollar is
+a good believed to serve consuming, and is not itself a medium here.
+-/
+
+namespace NoPastMedium
+
+/-- The two parties. -/
+inductive Party
+  | holder | issuer
+
+/-- The two goods. -/
+inductive Good
+  | coin | dollar
+
+/-- The two ends: spending a good onward, and using it up. -/
+inductive Want
+  | spend | consume
+
+/-- The frame. The coin is believed, from day 1 on, to serve spending
+and nothing else; the dollar is believed to serve consuming. -/
+def frame : MediumFrame where
+  Agent := Party
+  End := Want
+  Means := Good
+  Time := ℕ
+  Believes := fun _ t g e =>
+    (g = Good.coin ∧ 0 < t ∧ e = Want.spend) ∨ (g = Good.dollar ∧ e = Want.consume)
+  Prefers := fun _ _ _ _ => False
+  Onward := fun g e => g = Good.coin ∧ e = Want.spend
+
+/-- The day's issue: the holder gives a dollar and gets a coin. -/
+def issue (k : ℕ) : Exchange frame.toActionFrame where
+  first := ⟨Party.holder, k, Good.dollar, Good.coin, ∅, ∅⟩
+  second := ⟨Party.issuer, k, Good.coin, Good.dollar, ∅, ∅⟩
+  swap_gives := rfl
+  swap_gets := rfl
+
+/-- The record: nothing on day 0, one issue on each later day. -/
+def history : History frame where
+  date := fun k => k
+  exchanges := fun k => {x | 0 < k ∧ x = issue k}
+
+/-- The coin is appraised as a medium on every day after day 0. -/
+theorem medium (n : ℕ) (hn : 0 < n) : history.MediumAt n Good.coin :=
+  ⟨Party.holder, Want.spend, ⟨rfl, rfl⟩, Or.inl ⟨rfl, hn, rfl⟩⟩
+
+/-- Nothing was exchanged on day 0. -/
+theorem not_exchanged_day_zero (m : Good) : ¬ history.ExchangedOn 0 m := by
+  rintro ⟨x, ⟨hpos, _⟩, _⟩
+  exact Nat.lt_irrefl 0 hpos
+
+/-- **The failing premise** — the claim `AppraisalFromPast` is false of
+this record and the coin. On day 1 the coin is appraised as a medium,
+and it did not change hands on day 0. -/
+theorem not_appraisalFromPast : ¬ AppraisalFromPast history Good.coin := by
+  intro h
+  obtain ⟨k, hk, hexchanged⟩ := h.fromPast 0 Party.holder
+    ⟨Want.spend, ⟨rfl, rfl⟩, Or.inl ⟨rfl, Nat.zero_lt_one, rfl⟩⟩
+  have hk0 : k = 0 := Nat.le_zero.mp hk
+  rw [hk0] at hexchanged
+  exact not_exchanged_day_zero Good.coin hexchanged
+
+/-- Every end is onward for the coin, or not. -/
+theorem twoDemands : TwoPartialDemands frame Good.coin :=
+  ⟨fun e => by
+    cases e with
+    | spend => exact Or.inl ⟨rfl, rfl⟩
+    | consume => exact Or.inr (fun h => Want.noConfusion h.2)⟩
+
+/-- On day 0 nobody appraises the coin as a medium. -/
+theorem begins : history.BeginsBeforeMedium Good.coin := by
+  rintro ⟨_, _, _, ⟨_, hpos, _⟩ | ⟨hg, _⟩⟩
+  · exact Nat.lt_irrefl 0 hpos
+  · exact Good.noConfusion hg
+
+/-- Whoever acquired the coin believed, that day, that it serves an
+end: spending it. -/
+theorem purposive (n : ℕ) : history.AcquisitionsPurposive Good.coin n := by
+  rintro k _ _ _ ⟨_, ⟨hpos, _⟩, _⟩
+  exact ⟨Want.spend, Or.inl ⟨rfl, hpos, rfl⟩⟩
+
+/-- The coin is acquired on day 1, so `purposive` speaks of an
+acquisition from day 2 on. -/
+theorem acquired_day_one :
+    history.AcquiredAgainst 1 Good.coin Party.holder Good.dollar :=
+  ⟨issue 1, ⟨Nat.zero_lt_one, rfl⟩, Or.inl ⟨rfl, rfl, rfl⟩⟩
+
+/-- No acquisition of the coin, on any day, was for an end other than
+passing it on. -/
+theorem no_direct_acquisition (k : ℕ) : ¬ history.DirectAcquisitionAt k Good.coin := by
+  rintro ⟨_, _, _, _, hnot, ⟨_, _, he⟩ | ⟨hg, _⟩⟩
+  · exact hnot ⟨rfl, he⟩
+  · exact Good.noConfusion hg
+
+/-- **The conclusion fails** — the coin is a medium on day 1, with no
+acquisition of it for an end other than passing it on before that
+day. -/
+theorem medium_without_direct_acquisition :
+    history.MediumAt 1 Good.coin ∧ ∀ k < 1, ¬ history.DirectAcquisitionAt k Good.coin :=
+  ⟨medium 1 Nat.zero_lt_one, fun k _ => no_direct_acquisition k⟩
+
+/-- **The conclusion fails on every day** — before no day `n` had anyone
+acquired the coin for an end other than passing it on. So on every day
+the coin is a medium, the conclusion of
+`Regression.direct_acquisition_before` is false of it. -/
+theorem no_direct_acquisition_before (n : ℕ) :
+    ¬ ∃ k < n, history.DirectAcquisitionAt k Good.coin := by
+  rintro ⟨k, _, hdirect⟩
+  exact no_direct_acquisition k hdirect
+
+/-- **The failing premise, found by the theorem** — the four premises
+that hold, handed to `Regression.direct_acquisition_before` with the
+claim, give an acquisition the case does not have. -/
+theorem not_appraisalFromPast_by_regress : ¬ AppraisalFromPast history Good.coin := by
+  intro h
+  exact no_direct_acquisition_before 1
+    (Regression.direct_acquisition_before history Good.coin 1 twoDemands h begins
+      (purposive 1) (medium 1 Nat.zero_lt_one))
+
+/-- The condition "own past price" fails of the coin from day 2 on. -/
+theorem not_ownPastPrice (n : ℕ) (hn : 1 < n) : ¬ history.OwnPastPrice Good.coin n := by
+  intro h
+  obtain ⟨k, hk, hexchanged⟩ := h 0 hn Party.holder
+    ⟨Want.spend, ⟨rfl, rfl⟩, Or.inl ⟨rfl, Nat.zero_lt_one, rfl⟩⟩
+  have hk0 : k = 0 := Nat.le_zero.mp hk
+  rw [hk0] at hexchanged
+  exact not_exchanged_day_zero Good.coin hexchanged
+
+#print axioms medium
+#print axioms not_exchanged_day_zero
+#print axioms not_appraisalFromPast
+#print axioms twoDemands
+#print axioms begins
+#print axioms purposive
+#print axioms acquired_day_one
+#print axioms no_direct_acquisition
+#print axioms medium_without_direct_acquisition
+#print axioms no_direct_acquisition_before
+#print axioms not_appraisalFromPast_by_regress
+#print axioms not_ownPastPrice
+
+end NoPastMedium
+
+/-!
+## The regression theorem: a bet beside a direct use
+
+One frame and one record in which the claim `AppraisalFromPast` fails,
+the other premises of `Regression.direct_acquisition_before` hold, and
+the conclusion is false on day 1 and true on every later day.
+
+Three parties. From day 1 on, the bettor believes the coin serves
+passing on, and he makes no trade. From day 1 on, the tester
+believes it serves a test, and never that it serves passing on. The
+issuer believes nothing of the coin. The record of day 0 is empty. On
+every later day the tester buys a coin from the issuer for a dollar.
+
+The dollar is a good believed to serve consuming, and is not itself a
+medium here. The case does not model making a coin rather than buying one. Only
+exchanges are recorded, so a coin made and kept leaves no trace.
+-/
+
+namespace MixedMotives
+
+/-- The three parties. -/
+inductive Party
+  | bettor | tester | issuer
+
+/-- The two goods. -/
+inductive Good
+  | coin | dollar
+
+/-- The three ends. -/
+inductive Want
+  | passOn | test | consume
+
+/-- The frame. From day 1 on the bettor believes the coin serves
+passing on, and the tester that it serves a test. Everyone believes the
+dollar serves consuming. -/
+def frame : MediumFrame where
+  Agent := Party
+  End := Want
+  Means := Good
+  Time := ℕ
+  Believes := fun a t g e =>
+    (a = Party.bettor ∧ g = Good.coin ∧ 0 < t ∧ e = Want.passOn) ∨
+    (a = Party.tester ∧ g = Good.coin ∧ 0 < t ∧ e = Want.test) ∨
+    (g = Good.dollar ∧ e = Want.consume)
+  Prefers := fun _ _ _ _ => False
+  Onward := fun g e => g = Good.coin ∧ e = Want.passOn
+
+/-- The day's sale: the tester gives a dollar and gets a coin. -/
+def sale (k : ℕ) : Exchange frame.toActionFrame where
+  first := ⟨Party.tester, k, Good.dollar, Good.coin, ∅, ∅⟩
+  second := ⟨Party.issuer, k, Good.coin, Good.dollar, ∅, ∅⟩
+  swap_gives := rfl
+  swap_gets := rfl
+
+/-- The record: nothing on day 0, one sale on each later day. -/
+def history : History frame where
+  date := fun k => k
+  exchanges := fun k => {x | 0 < k ∧ x = sale k}
+
+/-- The bettor appraises the coin as a medium on every day after day 0. -/
+theorem medium (n : ℕ) (hn : 0 < n) : history.MediumAt n Good.coin :=
+  ⟨Party.bettor, Want.passOn, ⟨rfl, rfl⟩, Or.inl ⟨rfl, rfl, hn, rfl⟩⟩
+
+/-- The coin did not change hands before day 1. -/
+theorem untraded_before_one : ∀ k < 1, ¬ history.ExchangedOn k Good.coin := by
+  rintro k hk ⟨_, ⟨hpos, _⟩, _⟩
+  exact Nat.lt_irrefl 0 (Nat.lt_of_lt_of_le hpos (Nat.le_of_lt_succ hk))
+
+/-- The claim `AppraisalFromPast` is false of this record and the coin. -/
+theorem not_appraisalFromPast : ¬ AppraisalFromPast history Good.coin := by
+  intro h
+  obtain ⟨k, hk, hexchanged⟩ := h.fromPast 0 Party.bettor
+    ⟨Want.passOn, ⟨rfl, rfl⟩, Or.inl ⟨rfl, rfl, Nat.zero_lt_one, rfl⟩⟩
+  exact untraded_before_one k (Nat.lt_succ_of_le hk) hexchanged
+
+/-- Every end is onward for the coin, or not. -/
+theorem twoDemands : TwoPartialDemands frame Good.coin :=
+  ⟨fun e => by
+    cases e with
+    | passOn => exact Or.inl ⟨rfl, rfl⟩
+    | test => exact Or.inr (fun h => Want.noConfusion h.2)
+    | consume => exact Or.inr (fun h => Want.noConfusion h.2)⟩
+
+/-- On day 0 nobody appraises the coin as a medium. -/
+theorem begins : history.BeginsBeforeMedium Good.coin := by
+  rintro ⟨_, _, _, ⟨_, _, hpos, _⟩ | ⟨_, _, hpos, _⟩ | ⟨hg, _⟩⟩
+  · exact Nat.lt_irrefl 0 hpos
+  · exact Nat.lt_irrefl 0 hpos
+  · exact Good.noConfusion hg
+
+/-- Whoever acquired the coin believed, that day, that it serves an
+end: the test. -/
+theorem purposive (n : ℕ) : history.AcquisitionsPurposive Good.coin n := by
+  rintro k _ agent g ⟨x, ⟨hpos, hx⟩, hside⟩
+  subst hx
+  cases hside with
+  | inl h => exact ⟨Want.test, Or.inr (Or.inl ⟨h.1.symm, rfl, hpos, rfl⟩)⟩
+  | inr h => exact Good.noConfusion h.2.1
+
+/-- On every day after day 0 the tester acquires the coin for the test. -/
+theorem direct_acquisition (k : ℕ) (hk : 0 < k) :
+    history.DirectAcquisitionAt k Good.coin :=
+  ⟨Party.tester, Good.dollar, ⟨sale k, ⟨hk, rfl⟩, Or.inl ⟨rfl, rfl, rfl⟩⟩,
+    Want.test, fun h => Want.noConfusion h.2, Or.inr (Or.inl ⟨rfl, rfl, hk, rfl⟩)⟩
+
+/-- **The conclusion fails on day 1** — the coin is a medium that day,
+and nobody had acquired it on an earlier day for an end other than
+passing it on. -/
+theorem conclusion_fails_day_one :
+    history.MediumAt 1 Good.coin ∧ ¬ ∃ k < 1, history.DirectAcquisitionAt k Good.coin :=
+  ⟨medium 1 Nat.zero_lt_one,
+    Regression.no_direct_acquisition_of_no_exchange history Good.coin 1 untraded_before_one⟩
+
+/-- **The conclusion holds after day 1** — on every day after day 1 the
+coin is a medium, and on an earlier day someone had acquired it for an
+end other than passing it on. The claim `AppraisalFromPast` is false of
+this record all the same (`not_appraisalFromPast`). -/
+theorem conclusion_holds_later (n : ℕ) (hn : 1 < n) :
+    history.MediumAt n Good.coin ∧ ∃ k < n, history.DirectAcquisitionAt k Good.coin :=
+  ⟨medium n (Nat.lt_trans Nat.zero_lt_one hn), 1, hn, direct_acquisition 1 Nat.zero_lt_one⟩
+
+#print axioms not_appraisalFromPast
+#print axioms twoDemands
+#print axioms begins
+#print axioms purposive
+#print axioms conclusion_fails_day_one
+#print axioms conclusion_holds_later
+
+end MixedMotives
+
+/-!
 ## Pure interest: a lender at a positive rate
 
 One frame in which the claim `MoreMoneyPreferredWhenSpent`, asymmetry,

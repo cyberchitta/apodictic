@@ -433,8 +433,8 @@ is the claim again (`Regression.ownPastPrice_of_claim`).
 
 {docstring Apodictic.Regression.ownPastPrice_of_claim}
 
-*A frame with a medium.* The library builds one frame to test this
-on. In it, a good is first believed fit only for eating. From the next
+*A frame with a medium.* The library builds one frame to test that
+the hypotheses can hold together. In it, a good is first believed fit only for eating. From the next
 day, it is also believed fit for passing on. In this frame both claims
 hold. So does every condition of three positive forms, for the second day:
 the broad one, the barter one and the narrow one. And on the second day someone
@@ -491,6 +491,95 @@ Buying a good to resell it is not on that list as an escape. A man who
 holds a good in order to sell it believes it serves an onward end. So
 he already appraises it as a medium. And the regress asks for an
 acquisition earlier than his.
+
+*Two cases where the first claim fails.* The library builds two small
+frames, each with a record, in which the first claim
+(`AppraisalFromPast`) fails. Both are invented. Neither is a report of a
+real coin. Days are numbered as the Lean numbers them, from day 0. The
+positive form's other hypotheses hold in both, on every day from day 1:
+
+- The second claim (`TwoPartialDemands`) holds. Each end in the frame is
+  onward for the coin or is not.
+- On day 0 nobody believes the coin serves any end. So nobody appraises
+  it as a medium that day (`History.BeginsBeforeMedium`).
+- Whoever buys the coin believes, that day, that it serves some end
+  (`History.AcquisitionsPurposive`).
+- From day 1 on, someone appraises the coin as a medium
+  (`History.MediumAt`).
+
+So the first claim is the only hypothesis that fails. In both frames the
+coin is paid for in dollars. But there the dollar is only a good wanted for
+using up. Nobody appraises it as a medium. So neither frame shows a coin
+bought with money.
+
+*A coin wanted only for passing on.* On day 0 nothing is traded. From
+day 1 on, everyone believes
+the coin serves passing on, and nothing else. On each of those days a
+holder buys a coin from the issuer for a dollar.
+
+- The coin is a medium on day 1. It had not changed hands before then.
+  So the first claim fails.
+- Nobody ever acquires the coin for an end other than passing it on. So
+  the conclusion of the positive form is false on every day the coin is
+  a medium.
+
+{docstring Apodictic.Model.NoPastMedium.not_appraisalFromPast}
+
+{docstring Apodictic.Model.NoPastMedium.no_direct_acquisition_before}
+
+Take a new stablecoin: a coin its issuer promises to redeem for a
+dollar. It would be such a case if everyone who bought it, from the
+first sale on, wanted it only for passing on. The frame leaves the
+promise out. The vocabulary for media of exchange (`MediumFrame`) has no
+term that says one good is a promise of another.
+
+There is an Austrian-flavored reply, given here in our words. It says
+the doctrine was never about promises of an existing money. Such a coin borrows the
+dollar's past: the dollar changed hands before, and the coin is a
+promise of dollars. But the claim in the library
+(`AppraisalFromPast`) covers every medium of exchange, promises
+included. To take the reply up, the theorem would carry a further
+condition: that the good is not such a promise. The condition would need
+a new term in the vocabulary, and it would show in the signature.
+
+*A bet beside a direct use.* From day 1 on, a bettor believes the coin
+serves passing on: he would get one in order to sell it later. He makes no trade. The
+claim is about what a man believes, so he need not hold a coin. From the same day a tester wants
+the coin for a test, and for nothing else. Each day he buys one from
+the issuer for a dollar. On day 0 nothing is traded.
+
+- The bettor appraises the coin as a medium on day 1. It had not
+  changed hands before then. So the first claim fails again.
+- On day 1 the conclusion of the positive form is false. Nobody had
+  acquired the coin on an earlier day.
+- From day 2 on the conclusion is true. The tester acquired the coin on
+  day 1, for the test. The first claim is false of this record all the
+  same. So a true conclusion does not show that the claim held.
+
+{docstring Apodictic.Model.MixedMotives.conclusion_fails_day_one}
+
+{docstring Apodictic.Model.MixedMotives.conclusion_holds_later}
+
+So a direct use of the good does not by itself make the first claim
+hold. The claim asks for an exchange on an earlier day. In this case the
+direct use first led to an exchange on day 1. The bettor already
+appraised the coin as a medium that day. So the exchange came too late.
+
+The conclusion's failure on day 1 is no accident of this case. In any
+record, an acquisition is itself an exchange. So where a good has not
+changed hands, nobody has acquired it for an end other than passing it
+on:
+
+{docstring Apodictic.Regression.no_direct_acquisition_of_no_exchange}
+
+Now say someone appraises the good as a medium on a day after the first,
+and it changed hands on no earlier day. Then the first claim fails. And
+the conclusion is false of that day too.
+
+One limit applies to both cases, and to any real record. The record
+holds exchanges only. A man who makes a coin and keeps it, for a test or
+for a bet, leaves nothing in it. So the theorem cannot count his use as
+an earlier acquisition.
 
 For a medium whose first buyers paid money, the versions come apart:
 

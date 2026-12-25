@@ -2,7 +2,6 @@ import ApodicticDraft.Money
 import ApodicticDraft.Claims
 import ApodicticDraft.Interest
 import ApodicticDraft.Toy
-import ApodicticDraft.NoPastMedium
 import ApodicticDraft.KeptGiven
 import ApodicticDraft.Satiation
 import ApodicticDraft.NoMoneyLabel
@@ -33,8 +32,8 @@ Current content:
   availability reading (`ApodicticDraft.Interest`, on
   `MoreMoneyPreferred` in `ApodicticDraft.Claims`); the toy in
   `ApodicticDraft.Toy`.
-- A medium with no past in the record (`ApodicticDraft.NoPastMedium`),
-  a case against the regression theorem's premises. No claim.
+- A medium with no past in the record: promoted
+  (`Apodictic.Model.NoPastMedium`). No claim.
 - Price controls, link 1: promoted (`Apodictic.Market`,
   `Apodictic.PriceControl`, the toy markets in
   `Apodictic.Model.PriceControl`). No claim left here.
