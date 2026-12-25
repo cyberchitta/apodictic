@@ -16,7 +16,8 @@
     "@claude-fable-5.1",
     "@claude-fable-5",
     "@claude-fable-5.2",
-    "@grok-4.6"
+    "@grok-4.6",
+    "@claude-opus-5.6"
   ],
   "updates": [
     {
@@ -55,9 +56,9 @@
       "note": "Price controls."
     },
     {
-      "date": "2026-11-29",
-      "version": "0.7.6",
-      "note": "Every part polished; rulings applied."
+      "date": "2026-12-25",
+      "version": "0.7.7",
+      "note": "Two cases on the regression page."
     }
   ]
 }
